@@ -1,0 +1,7710 @@
+{
+ "generated": "2026-11-04T14:22:08.371664+00:00",
+ "window_hours": 24,
+ "weights": {
+  "groups": 40,
+  "outlets": 15,
+  "articles": 10,
+  "damage": 30,
+  "japan": 5
+ },
+ "feeds": [
+  {
+   "outlet": "NYT",
+   "group": "米国・リベラル",
+   "items": 54,
+   "in_window": 31
+  },
+  {
+   "outlet": "NPR",
+   "status": "ERR HTTPError"
+  },
+  {
+   "outlet": "Fox",
+   "group": "米国・保守",
+   "items": 25,
+   "in_window": 1
+  },
+  {
+   "outlet": "BBC",
+   "group": "英国",
+   "items": 25,
+   "in_window": 20
+  },
+  {
+   "outlet": "Guardian",
+   "group": "英国",
+   "items": 45,
+   "in_window": 26
+  },
+  {
+   "outlet": "DW",
+   "group": "欧州大陸",
+   "items": 124,
+   "in_window": 22
+  },
+  {
+   "outlet": "France24",
+   "group": "欧州大陸",
+   "items": 24,
+   "in_window": 24
+  },
+  {
+   "outlet": "AlJazeera",
+   "group": "中東",
+   "items": 25,
+   "in_window": 25
+  },
+  {
+   "outlet": "SCMP",
+   "group": "アジア",
+   "items": 50,
+   "in_window": 50
+  },
+  {
+   "outlet": "TimesOfIndia",
+   "group": "アジア",
+   "items": 20,
+   "in_window": 20
+  },
+  {
+   "outlet": "TASS",
+   "group": "ロシア国営",
+   "items": 100,
+   "in_window": 100
+  }
+ ],
+ "disabled": {
+  "WSJ": "RSS 更新停止(最新 2025-01-27)",
+  "Xinhua": "RSS 更新停止(最新 2018-01-24)",
+  "NHK": "RSS 更新停止(最新 2026-08-08)",
+  "Telegraph": "HTTP 402",
+  "CNN": "DNS 解決不可"
+ },
+ "n_articles": 319,
+ "top10": [
+  {
+   "headline": "US midterm elections 2026 live updates: Democrats take control of Congress in major setback for Trump",
+   "rep_outlet": "Guardian",
+   "n_articles": 31,
+   "n_outlets": 8,
+   "n_groups": 6,
+   "groups": [
+    "アジア",
+    "ロシア国営",
+    "中東",
+    "欧州大陸",
+    "米国・リベラル",
+    "英国"
+   ],
+   "outlets": [
+    "AlJazeera",
+    "DW",
+    "France24",
+    "Guardian",
+    "NYT",
+    "SCMP",
+    "TASS",
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 55.2,
+   "parts": {
+    "groups": 34.3,
+    "outlets": 10.9,
+    "articles": 10,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Countries Weigh, and Worry About, What Trump Will Do After Midterm Defeat",
+    "NYT: As Trump’s Midterm Deadline Looms, Gulf Countries Brace for Possible Renewal of Iran War",
+    "NYT: Why Trump Often Mentioned Iran in the Midterm Campaign",
+    "Guardian: US midterm elections 2026: live results from Senate, House and governor races in all 50 states",
+    "Guardian: US midterm elections 2026 live updates: Democrats take control of Congress in major setback for Trump",
+    "DW: US midterms: Democrats win House and Senate from Republicans",
+    "DW: US midterm election results: Democrats flip House and Senate. Here's what else the data tell us",
+    "France24: What consequences for Israel as Democrats win the US midterm elections?",
+    "France24: US midterms: Trump reacts to the Democrats’ sweeping victory",
+    "France24: Midterms: Trump acknowledges role of Iran war, congratulates Dems",
+    "France24: Markets react with caution to Democrats' victory in US midterms",
+    "France24: Why the Democrats routed the Republicans in the US midterm elections"
+   ],
+   "theme": "US midterm elections 2026 live updates: Democrats take control of Congress in major setback for Trump"
+  },
+  {
+   "headline": "Spanish transport minister resigns days after deadly train crash",
+   "rep_outlet": "BBC",
+   "n_articles": 4,
+   "n_outlets": 4,
+   "n_groups": 4,
+   "groups": [
+    "中東",
+    "欧州大陸",
+    "米国・リベラル",
+    "英国"
+   ],
+   "outlets": [
+    "AlJazeera",
+    "BBC",
+    "DW",
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 33.3,
+   "parts": {
+    "groups": 22.9,
+    "outlets": 5.5,
+    "articles": 5.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Spain’s Transport Minister Resigns After Deadly High-Speed Rail Crash",
+    "BBC: Spanish transport minister resigns days after deadly train crash",
+    "DW: Spain transport minister offers resignation in wake of train accident",
+    "AlJazeera: Spanish Transport Minister resigns over train crash disasters"
+   ],
+   "theme": "Spanish transport minister resigns days after deadly train crash"
+  },
+  {
+   "headline": "GDACS Tropical Cyclone MURASU-26 (India)",
+   "n_articles": 0,
+   "n_outlets": 0,
+   "n_groups": 0,
+   "groups": [],
+   "outlets": [],
+   "gdacs": [
+    {
+     "alert": 3,
+     "name": "Tropical Cyclone MURASU-26",
+     "eventname": "murasu-26",
+     "country": "India",
+     "type": "TC",
+     "severity": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)"
+    }
+   ],
+   "deaths_in_headlines_max": null,
+   "score": 30.0,
+   "parts": {
+    "damage": 30.0
+   },
+   "titles": [],
+   "theme": "GDACS Tropical Cyclone MURASU-26 (India)"
+  },
+  {
+   "headline": "Abdul El-Sayed set to become first Muslim senator after win in Michigan",
+   "rep_outlet": "France24",
+   "n_articles": 3,
+   "n_outlets": 3,
+   "n_groups": 3,
+   "groups": [
+    "中東",
+    "欧州大陸",
+    "英国"
+   ],
+   "outlets": [
+    "AlJazeera",
+    "BBC",
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 25.2,
+   "parts": {
+    "groups": 17.1,
+    "outlets": 4.1,
+    "articles": 4.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Left-wing Democrat Abdul El-Sayed wins in Michigan to become first Muslim senator",
+    "France24: Abdul El-Sayed set to become first Muslim senator after win in Michigan",
+    "AlJazeera: ‘Call me senator’: How Abdul El-Sayed beat Trump’s hate to create history"
+   ],
+   "theme": "Abdul El-Sayed set to become first Muslim senator after win in Michigan"
+  },
+  {
+   "headline": "Israel’s election commission rejects Netanyahu claims of voting fraud",
+   "rep_outlet": "Guardian",
+   "n_articles": 3,
+   "n_outlets": 3,
+   "n_groups": 3,
+   "groups": [
+    "アジア",
+    "中東",
+    "英国"
+   ],
+   "outlets": [
+    "AlJazeera",
+    "Guardian",
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 25.2,
+   "parts": {
+    "groups": 17.1,
+    "outlets": 4.1,
+    "articles": 4.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Israel’s election commission rejects Netanyahu claims of voting fraud",
+    "AlJazeera: Israel vote results confirmed as election commission rejects fraud claims",
+    "SCMP: Blow for Netanyahu as Israeli election body rejects claims of Arab party fraud"
+   ],
+   "theme": "Israel’s election commission rejects Netanyahu claims of voting fraud"
+  },
+  {
+   "headline": "South Africans vote in local elections in test for ANC",
+   "rep_outlet": "DW",
+   "n_articles": 4,
+   "n_outlets": 3,
+   "n_groups": 2,
+   "groups": [
+    "欧州大陸",
+    "英国"
+   ],
+   "outlets": [
+    "DW",
+    "France24",
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 20.5,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 4.1,
+    "articles": 5.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: ANC faces anger over poor services as South Africans vote in local elections",
+    "DW: South Africans vote in local elections in test for ANC",
+    "DW: Why South Africa's local elections matter",
+    "France24: 30 million South Africans registered to vote across nine provinces"
+   ],
+   "theme": "South Africans vote in local elections in test for ANC"
+  },
+  {
+   "headline": "U.K. Supreme Court Hears Challenge to Ban on Palestine Action: What to Know",
+   "rep_outlet": "NYT",
+   "n_articles": 3,
+   "n_outlets": 2,
+   "n_groups": 2,
+   "groups": [
+    "中東",
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "AlJazeera",
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 18.1,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 2.7,
+    "articles": 4.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: U.K. Supreme Court Hears Challenge to Ban on Palestine Action: What to Know",
+    "NYT: Australian Court Hears Challenge to Social Media Ban",
+    "AlJazeera: UK Supreme Court hears appeal against Palestine Action’s proscription"
+   ],
+   "theme": "U.K. Supreme Court Hears Challenge to Ban on Palestine Action: What to Know"
+  },
+  {
+   "headline": "Israel’s President Will Start Talks on Whether Netanyahu or Eisenkot Can Form a Government",
+   "rep_outlet": "NYT",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 2,
+   "groups": [
+    "米国・リベラル",
+    "米国・保守"
+   ],
+   "outlets": [
+    "Fox",
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 16.7,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 2.7,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Israel’s President Will Start Talks on Whether Netanyahu or Eisenkot Can Form a Government",
+    "Fox: Netanyahu faces coalition showdown as rivals maneuver to form Israel's next government"
+   ],
+   "theme": "Israel’s President Will Start Talks on Whether Netanyahu or Eisenkot Can Form a Government"
+  },
+  {
+   "headline": "Bomb Threats Disrupt Several Flights Across Europe",
+   "rep_outlet": "NYT",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 2,
+   "groups": [
+    "ロシア国営",
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT",
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 16.7,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 2.7,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Bomb Threats Disrupt Several Flights Across Europe",
+    "TASS: Seven planes in Europe receive bomb threats — media"
+   ],
+   "theme": "Bomb Threats Disrupt Several Flights Across Europe"
+  },
+  {
+   "headline": "King Charles Says U.K.’s Role in Slave Trade ‘Fills My Heart With Horror’",
+   "rep_outlet": "NYT",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 2,
+   "groups": [
+    "欧州大陸",
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "DW",
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 16.7,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 2.7,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: King Charles Says U.K.’s Role in Slave Trade ‘Fills My Heart With Horror’",
+    "DW: UK's King Charles III decries 'monstrous injustice' of slave trade"
+   ],
+   "theme": "King Charles Says U.K.’s Role in Slave Trade ‘Fills My Heart With Horror’"
+  }
+ ],
+ "final5": [
+  {
+   "headline": "US midterm elections 2026 live updates: Democrats take control of Congress in major setback for Trump",
+   "rep_outlet": "Guardian",
+   "n_articles": 31,
+   "n_outlets": 8,
+   "n_groups": 6,
+   "groups": [
+    "アジア",
+    "ロシア国営",
+    "中東",
+    "欧州大陸",
+    "米国・リベラル",
+    "英国"
+   ],
+   "outlets": [
+    "AlJazeera",
+    "DW",
+    "France24",
+    "Guardian",
+    "NYT",
+    "SCMP",
+    "TASS",
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 55.2,
+   "parts": {
+    "groups": 34.3,
+    "outlets": 10.9,
+    "articles": 10,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Countries Weigh, and Worry About, What Trump Will Do After Midterm Defeat",
+    "NYT: As Trump’s Midterm Deadline Looms, Gulf Countries Brace for Possible Renewal of Iran War",
+    "NYT: Why Trump Often Mentioned Iran in the Midterm Campaign",
+    "Guardian: US midterm elections 2026: live results from Senate, House and governor races in all 50 states",
+    "Guardian: US midterm elections 2026 live updates: Democrats take control of Congress in major setback for Trump",
+    "DW: US midterms: Democrats win House and Senate from Republicans",
+    "DW: US midterm election results: Democrats flip House and Senate. Here's what else the data tell us",
+    "France24: What consequences for Israel as Democrats win the US midterm elections?",
+    "France24: US midterms: Trump reacts to the Democrats’ sweeping victory",
+    "France24: Midterms: Trump acknowledges role of Iran war, congratulates Dems",
+    "France24: Markets react with caution to Democrats' victory in US midterms",
+    "France24: Why the Democrats routed the Republicans in the US midterm elections"
+   ],
+   "theme": "US midterm elections 2026 live updates: Democrats take control of Congress in major setback for Trump"
+  },
+  {
+   "headline": "Spanish transport minister resigns days after deadly train crash",
+   "rep_outlet": "BBC",
+   "n_articles": 4,
+   "n_outlets": 4,
+   "n_groups": 4,
+   "groups": [
+    "中東",
+    "欧州大陸",
+    "米国・リベラル",
+    "英国"
+   ],
+   "outlets": [
+    "AlJazeera",
+    "BBC",
+    "DW",
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 33.3,
+   "parts": {
+    "groups": 22.9,
+    "outlets": 5.5,
+    "articles": 5.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Spain’s Transport Minister Resigns After Deadly High-Speed Rail Crash",
+    "BBC: Spanish transport minister resigns days after deadly train crash",
+    "DW: Spain transport minister offers resignation in wake of train accident",
+    "AlJazeera: Spanish Transport Minister resigns over train crash disasters"
+   ],
+   "theme": "Spanish transport minister resigns days after deadly train crash"
+  },
+  {
+   "headline": "GDACS Tropical Cyclone MURASU-26 (India)",
+   "n_articles": 0,
+   "n_outlets": 0,
+   "n_groups": 0,
+   "groups": [],
+   "outlets": [],
+   "gdacs": [
+    {
+     "alert": 3,
+     "name": "Tropical Cyclone MURASU-26",
+     "eventname": "murasu-26",
+     "country": "India",
+     "type": "TC",
+     "severity": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)"
+    }
+   ],
+   "deaths_in_headlines_max": null,
+   "score": 30.0,
+   "parts": {
+    "damage": 30.0
+   },
+   "titles": [],
+   "theme": "GDACS Tropical Cyclone MURASU-26 (India)"
+  },
+  {
+   "headline": "Abdul El-Sayed set to become first Muslim senator after win in Michigan",
+   "rep_outlet": "France24",
+   "n_articles": 3,
+   "n_outlets": 3,
+   "n_groups": 3,
+   "groups": [
+    "中東",
+    "欧州大陸",
+    "英国"
+   ],
+   "outlets": [
+    "AlJazeera",
+    "BBC",
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 25.2,
+   "parts": {
+    "groups": 17.1,
+    "outlets": 4.1,
+    "articles": 4.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Left-wing Democrat Abdul El-Sayed wins in Michigan to become first Muslim senator",
+    "France24: Abdul El-Sayed set to become first Muslim senator after win in Michigan",
+    "AlJazeera: ‘Call me senator’: How Abdul El-Sayed beat Trump’s hate to create history"
+   ],
+   "theme": "Abdul El-Sayed set to become first Muslim senator after win in Michigan"
+  },
+  {
+   "headline": "Israel’s election commission rejects Netanyahu claims of voting fraud",
+   "rep_outlet": "Guardian",
+   "n_articles": 3,
+   "n_outlets": 3,
+   "n_groups": 3,
+   "groups": [
+    "アジア",
+    "中東",
+    "英国"
+   ],
+   "outlets": [
+    "AlJazeera",
+    "Guardian",
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 25.2,
+   "parts": {
+    "groups": 17.1,
+    "outlets": 4.1,
+    "articles": 4.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Israel’s election commission rejects Netanyahu claims of voting fraud",
+    "AlJazeera: Israel vote results confirmed as election commission rejects fraud claims",
+    "SCMP: Blow for Netanyahu as Israeli election body rejects claims of Arab party fraud"
+   ],
+   "theme": "Israel’s election commission rejects Netanyahu claims of voting fraud"
+  }
+ ],
+ "all": [
+  {
+   "headline": "US midterm elections 2026 live updates: Democrats take control of Congress in major setback for Trump",
+   "rep_outlet": "Guardian",
+   "n_articles": 31,
+   "n_outlets": 8,
+   "n_groups": 6,
+   "groups": [
+    "アジア",
+    "ロシア国営",
+    "中東",
+    "欧州大陸",
+    "米国・リベラル",
+    "英国"
+   ],
+   "outlets": [
+    "AlJazeera",
+    "DW",
+    "France24",
+    "Guardian",
+    "NYT",
+    "SCMP",
+    "TASS",
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 55.2,
+   "parts": {
+    "groups": 34.3,
+    "outlets": 10.9,
+    "articles": 10,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Countries Weigh, and Worry About, What Trump Will Do After Midterm Defeat",
+    "NYT: As Trump’s Midterm Deadline Looms, Gulf Countries Brace for Possible Renewal of Iran War",
+    "NYT: Why Trump Often Mentioned Iran in the Midterm Campaign",
+    "Guardian: US midterm elections 2026: live results from Senate, House and governor races in all 50 states",
+    "Guardian: US midterm elections 2026 live updates: Democrats take control of Congress in major setback for Trump",
+    "DW: US midterms: Democrats win House and Senate from Republicans",
+    "DW: US midterm election results: Democrats flip House and Senate. Here's what else the data tell us",
+    "France24: What consequences for Israel as Democrats win the US midterm elections?",
+    "France24: US midterms: Trump reacts to the Democrats’ sweeping victory",
+    "France24: Midterms: Trump acknowledges role of Iran war, congratulates Dems",
+    "France24: Markets react with caution to Democrats' victory in US midterms",
+    "France24: Why the Democrats routed the Republicans in the US midterm elections"
+   ],
+   "theme": "US midterm elections 2026 live updates: Democrats take control of Congress in major setback for Trump"
+  },
+  {
+   "headline": "Spanish transport minister resigns days after deadly train crash",
+   "rep_outlet": "BBC",
+   "n_articles": 4,
+   "n_outlets": 4,
+   "n_groups": 4,
+   "groups": [
+    "中東",
+    "欧州大陸",
+    "米国・リベラル",
+    "英国"
+   ],
+   "outlets": [
+    "AlJazeera",
+    "BBC",
+    "DW",
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 33.3,
+   "parts": {
+    "groups": 22.9,
+    "outlets": 5.5,
+    "articles": 5.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Spain’s Transport Minister Resigns After Deadly High-Speed Rail Crash",
+    "BBC: Spanish transport minister resigns days after deadly train crash",
+    "DW: Spain transport minister offers resignation in wake of train accident",
+    "AlJazeera: Spanish Transport Minister resigns over train crash disasters"
+   ],
+   "theme": "Spanish transport minister resigns days after deadly train crash"
+  },
+  {
+   "headline": "GDACS Tropical Cyclone MURASU-26 (India)",
+   "n_articles": 0,
+   "n_outlets": 0,
+   "n_groups": 0,
+   "groups": [],
+   "outlets": [],
+   "gdacs": [
+    {
+     "alert": 3,
+     "name": "Tropical Cyclone MURASU-26",
+     "eventname": "murasu-26",
+     "country": "India",
+     "type": "TC",
+     "severity": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)"
+    }
+   ],
+   "deaths_in_headlines_max": null,
+   "score": 30.0,
+   "parts": {
+    "damage": 30.0
+   },
+   "titles": [],
+   "theme": "GDACS Tropical Cyclone MURASU-26 (India)"
+  },
+  {
+   "headline": "Abdul El-Sayed set to become first Muslim senator after win in Michigan",
+   "rep_outlet": "France24",
+   "n_articles": 3,
+   "n_outlets": 3,
+   "n_groups": 3,
+   "groups": [
+    "中東",
+    "欧州大陸",
+    "英国"
+   ],
+   "outlets": [
+    "AlJazeera",
+    "BBC",
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 25.2,
+   "parts": {
+    "groups": 17.1,
+    "outlets": 4.1,
+    "articles": 4.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Left-wing Democrat Abdul El-Sayed wins in Michigan to become first Muslim senator",
+    "France24: Abdul El-Sayed set to become first Muslim senator after win in Michigan",
+    "AlJazeera: ‘Call me senator’: How Abdul El-Sayed beat Trump’s hate to create history"
+   ],
+   "theme": "Abdul El-Sayed set to become first Muslim senator after win in Michigan"
+  },
+  {
+   "headline": "Israel’s election commission rejects Netanyahu claims of voting fraud",
+   "rep_outlet": "Guardian",
+   "n_articles": 3,
+   "n_outlets": 3,
+   "n_groups": 3,
+   "groups": [
+    "アジア",
+    "中東",
+    "英国"
+   ],
+   "outlets": [
+    "AlJazeera",
+    "Guardian",
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 25.2,
+   "parts": {
+    "groups": 17.1,
+    "outlets": 4.1,
+    "articles": 4.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Israel’s election commission rejects Netanyahu claims of voting fraud",
+    "AlJazeera: Israel vote results confirmed as election commission rejects fraud claims",
+    "SCMP: Blow for Netanyahu as Israeli election body rejects claims of Arab party fraud"
+   ],
+   "theme": "Israel’s election commission rejects Netanyahu claims of voting fraud"
+  },
+  {
+   "headline": "South Africans vote in local elections in test for ANC",
+   "rep_outlet": "DW",
+   "n_articles": 4,
+   "n_outlets": 3,
+   "n_groups": 2,
+   "groups": [
+    "欧州大陸",
+    "英国"
+   ],
+   "outlets": [
+    "DW",
+    "France24",
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 20.5,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 4.1,
+    "articles": 5.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: ANC faces anger over poor services as South Africans vote in local elections",
+    "DW: South Africans vote in local elections in test for ANC",
+    "DW: Why South Africa's local elections matter",
+    "France24: 30 million South Africans registered to vote across nine provinces"
+   ],
+   "theme": "South Africans vote in local elections in test for ANC"
+  },
+  {
+   "headline": "U.K. Supreme Court Hears Challenge to Ban on Palestine Action: What to Know",
+   "rep_outlet": "NYT",
+   "n_articles": 3,
+   "n_outlets": 2,
+   "n_groups": 2,
+   "groups": [
+    "中東",
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "AlJazeera",
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 18.1,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 2.7,
+    "articles": 4.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: U.K. Supreme Court Hears Challenge to Ban on Palestine Action: What to Know",
+    "NYT: Australian Court Hears Challenge to Social Media Ban",
+    "AlJazeera: UK Supreme Court hears appeal against Palestine Action’s proscription"
+   ],
+   "theme": "U.K. Supreme Court Hears Challenge to Ban on Palestine Action: What to Know"
+  },
+  {
+   "headline": "Israel’s President Will Start Talks on Whether Netanyahu or Eisenkot Can Form a Government",
+   "rep_outlet": "NYT",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 2,
+   "groups": [
+    "米国・リベラル",
+    "米国・保守"
+   ],
+   "outlets": [
+    "Fox",
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 16.7,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 2.7,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Israel’s President Will Start Talks on Whether Netanyahu or Eisenkot Can Form a Government",
+    "Fox: Netanyahu faces coalition showdown as rivals maneuver to form Israel's next government"
+   ],
+   "theme": "Israel’s President Will Start Talks on Whether Netanyahu or Eisenkot Can Form a Government"
+  },
+  {
+   "headline": "Bomb Threats Disrupt Several Flights Across Europe",
+   "rep_outlet": "NYT",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 2,
+   "groups": [
+    "ロシア国営",
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT",
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 16.7,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 2.7,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Bomb Threats Disrupt Several Flights Across Europe",
+    "TASS: Seven planes in Europe receive bomb threats — media"
+   ],
+   "theme": "Bomb Threats Disrupt Several Flights Across Europe"
+  },
+  {
+   "headline": "King Charles Says U.K.’s Role in Slave Trade ‘Fills My Heart With Horror’",
+   "rep_outlet": "NYT",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 2,
+   "groups": [
+    "欧州大陸",
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "DW",
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 16.7,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 2.7,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: King Charles Says U.K.’s Role in Slave Trade ‘Fills My Heart With Horror’",
+    "DW: UK's King Charles III decries 'monstrous injustice' of slave trade"
+   ],
+   "theme": "King Charles Says U.K.’s Role in Slave Trade ‘Fills My Heart With Horror’"
+  },
+  {
+   "headline": "Democrats Win Big",
+   "rep_outlet": "NYT",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 2,
+   "groups": [
+    "欧州大陸",
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "France24",
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 16.7,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 2.7,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Democrats Win Big",
+    "France24: From Kansas to Texas, Democrats win big in Republican heartlands"
+   ],
+   "theme": "Democrats Win Big"
+  },
+  {
+   "headline": "Iran's chief negotiator says Americans voted 'no to war'",
+   "rep_outlet": "BBC",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 2,
+   "groups": [
+    "ロシア国営",
+    "英国"
+   ],
+   "outlets": [
+    "BBC",
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 16.7,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 2.7,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Iran's chief negotiator says Americans voted 'no to war'",
+    "TASS: Americans said no to war with Iran as they voted in midterms — parliament speaker"
+   ],
+   "theme": "Iran's chief negotiator says Americans voted 'no to war'"
+  },
+  {
+   "headline": "Sharp objects found in Halloween sweets in three European nations",
+   "rep_outlet": "BBC",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 2,
+   "groups": [
+    "アジア",
+    "英国"
+   ],
+   "outlets": [
+    "BBC",
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 16.7,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 2.7,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Sharp objects found in Halloween sweets in three European nations",
+    "SCMP: Needles, nails, pins found in Halloween sweets across Austria, Germany"
+   ],
+   "theme": "Sharp objects found in Halloween sweets in three European nations"
+  },
+  {
+   "headline": "Iran unveils ‘We will kill Trump’ banner – but US president may now be tempted to resume bombing",
+   "rep_outlet": "Guardian",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 2,
+   "groups": [
+    "ロシア国営",
+    "英国"
+   ],
+   "outlets": [
+    "Guardian",
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 16.7,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 2.7,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Iran unveils ‘We will kill Trump’ banner – but US president may now be tempted to resume bombing",
+    "TASS: Trump says not looking to kill many people in Iran"
+   ],
+   "theme": "Iran unveils ‘We will kill Trump’ banner – but US president may now be tempted to resume bombing"
+  },
+  {
+   "headline": "Trump claims US will end military aid to Israel by end of this year",
+   "rep_outlet": "Guardian",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 2,
+   "groups": [
+    "欧州大陸",
+    "英国"
+   ],
+   "outlets": [
+    "DW",
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 16.7,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 2.7,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Trump claims US will end military aid to Israel by end of this year",
+    "DW: US to cut nearly $4 billion in Israel military aid, Trump says"
+   ],
+   "theme": "Trump claims US will end military aid to Israel by end of this year"
+  },
+  {
+   "headline": "Police say explosive devices found in Belfast are linked to ‘rightwing terrorism’",
+   "rep_outlet": "Guardian",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 2,
+   "groups": [
+    "アジア",
+    "英国"
+   ],
+   "outlets": [
+    "Guardian",
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 16.7,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 2.7,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Police say explosive devices found in Belfast are linked to ‘rightwing terrorism’",
+    "SCMP: Philippine police find child sex abuse material on devices linked to Thomas Markle"
+   ],
+   "theme": "Police say explosive devices found in Belfast are linked to ‘rightwing terrorism’"
+  },
+  {
+   "headline": "Greenland's parliament ratifies Trump's US security agreement",
+   "rep_outlet": "DW",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 2,
+   "groups": [
+    "ロシア国営",
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW",
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 16.7,
+   "parts": {
+    "groups": 11.4,
+    "outlets": 2.7,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: Greenland's parliament ratifies Trump's US security agreement",
+    "TASS: Greenland’s parliament approves security agreement with US"
+   ],
+   "theme": "Greenland's parliament ratifies Trump's US security agreement"
+  },
+  {
+   "headline": "Zaporozhye NPP says Ukrainian troops deliberately target its employees",
+   "rep_outlet": "TASS",
+   "n_articles": 4,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 12.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 5.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Ukrainian troops deliberately target Zaporozhye NPP employees — Russian diplomat",
+    "TASS: Zaporozhye NPP’s safety inseparable from safety its employees",
+    "TASS: Zaporozhye NPP says Ukrainian troops deliberately target its employees",
+    "TASS: Zaporozhye NPP to notify IAEA about employee who died in Ukrainian drone attack"
+   ],
+   "theme": "Zaporozhye NPP says Ukrainian troops deliberately target its employees"
+  },
+  {
+   "headline": "James Talarico becomes first Democrat to win Texas Senate seat since 1988",
+   "rep_outlet": "BBC",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC",
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 10.9,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 2.7,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: James Talarico becomes first Democrat to win Texas Senate seat since 1988",
+    "Guardian: Democrat Annie Andrews flips South Carolina Senate seat held by Republicans since 1998"
+   ],
+   "theme": "James Talarico becomes first Democrat to win Texas Senate seat since 1988"
+  },
+  {
+   "headline": "Blue wave sweeps across America: 'In 1974, we had Watergate babies, now we have Iran War babies'",
+   "rep_outlet": "France24",
+   "n_articles": 2,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 9.6,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "France24: Blue wave sweeps across America: 'In 1974, we had Watergate babies, now we have Iran War babies'",
+    "France24: 'A generational win' for Dems as blue wave sweeps midterms"
+   ],
+   "theme": "Blue wave sweeps across America: 'In 1974, we had Watergate babies, now we have Iran War babies'"
+  },
+  {
+   "headline": "Israel taken by surprise by Trump’s statement about cutting financing — radio",
+   "rep_outlet": "TASS",
+   "n_articles": 2,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 9.6,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Israel taken by surprise by Trump’s statement about cutting financing — radio",
+    "TASS: Trump says US to stop financing Israel by year-end"
+   ],
+   "theme": "Israel taken by surprise by Trump’s statement about cutting financing — radio"
+  },
+  {
+   "headline": "No discussion in EU on potential Russia negotiator — source",
+   "rep_outlet": "TASS",
+   "n_articles": 2,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 9.6,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: No discussion in EU on potential Russia negotiator — source",
+    "TASS: EU debate on Russia negotiator hinges on US election outcome — source"
+   ],
+   "theme": "No discussion in EU on potential Russia negotiator — source"
+  },
+  {
+   "headline": "Zelensky left Ukraine because of protests around secret prison near Kiev — Rada deputy",
+   "rep_outlet": "TASS",
+   "n_articles": 2,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 9.6,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 2.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Zelensky left Ukraine because of protests around secret prison near Kiev — Rada deputy",
+    "TASS: SBU initiates criminal cases against participants in protest near secret prison near Kiev"
+   ],
+   "theme": "Zelensky left Ukraine because of protests around secret prison near Kiev — Rada deputy"
+  },
+  {
+   "headline": "Why Doctors in Thailand Fear KFC",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Why Doctors in Thailand Fear KFC"
+   ],
+   "theme": "Why Doctors in Thailand Fear KFC"
+  },
+  {
+   "headline": "Israel’s President Could Play Key Role in Breaking Post-Election Deadlock",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Israel’s President Could Play Key Role in Breaking Post-Election Deadlock"
+   ],
+   "theme": "Israel’s President Could Play Key Role in Breaking Post-Election Deadlock"
+  },
+  {
+   "headline": "Helen Zille Is Running for Mayor of Johannesburg and Needling the ANC",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Helen Zille Is Running for Mayor of Johannesburg and Needling the ANC"
+   ],
+   "theme": "Helen Zille Is Running for Mayor of Johannesburg and Needling the ANC"
+  },
+  {
+   "headline": "More Iranians Call for Nuclear Weapons After War With U.S.",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: More Iranians Call for Nuclear Weapons After War With U.S."
+   ],
+   "theme": "More Iranians Call for Nuclear Weapons After War With U.S."
+  },
+  {
+   "headline": "West Bank Property Sales Tactics Face a Challenge in Canada",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: West Bank Property Sales Tactics Face a Challenge in Canada"
+   ],
+   "theme": "West Bank Property Sales Tactics Face a Challenge in Canada"
+  },
+  {
+   "headline": "Poland Beefs Up Security at Border With Russia",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Poland Beefs Up Security at Border With Russia"
+   ],
+   "theme": "Poland Beefs Up Security at Border With Russia"
+  },
+  {
+   "headline": "Afghan Woman Is Among Dozens to Be Deported to Afghanistan",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Afghan Woman Is Among Dozens to Be Deported to Afghanistan"
+   ],
+   "theme": "Afghan Woman Is Among Dozens to Be Deported to Afghanistan"
+  },
+  {
+   "headline": "Under Patagonian Spires: Where Pumas, Sheep Herding and Fine Dining Collide",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Under Patagonian Spires: Where Pumas, Sheep Herding and Fine Dining Collide"
+   ],
+   "theme": "Under Patagonian Spires: Where Pumas, Sheep Herding and Fine Dining Collide"
+  },
+  {
+   "headline": "Could a Viral Video Save Her Mom’s Chinese Restaurant?",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Could a Viral Video Save Her Mom’s Chinese Restaurant?"
+   ],
+   "theme": "Could a Viral Video Save Her Mom’s Chinese Restaurant?"
+  },
+  {
+   "headline": "Anthrax Outbreak in Africa’s Oldest National Park Is Killing Hippos",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Anthrax Outbreak in Africa’s Oldest National Park Is Killing Hippos"
+   ],
+   "theme": "Anthrax Outbreak in Africa’s Oldest National Park Is Killing Hippos"
+  },
+  {
+   "headline": "Helicopters Collide Over Everest Trail, Killing 1 and Injuring 3 Others",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Helicopters Collide Over Everest Trail, Killing 1 and Injuring 3 Others"
+   ],
+   "theme": "Helicopters Collide Over Everest Trail, Killing 1 and Injuring 3 Others"
+  },
+  {
+   "headline": "How Will the Midterms Play Out? These Races May Provide Early Clues.",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: How Will the Midterms Play Out? These Races May Provide Early Clues."
+   ],
+   "theme": "How Will the Midterms Play Out? These Races May Provide Early Clues."
+  },
+  {
+   "headline": "U.S. Assisted Venezuela in Deadly Drone Strike, Officials Say",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: U.S. Assisted Venezuela in Deadly Drone Strike, Officials Say"
+   ],
+   "theme": "U.S. Assisted Venezuela in Deadly Drone Strike, Officials Say"
+  },
+  {
+   "headline": "Trump Pushes Venezuela for Agreement Allowing U.S. Troops to Stay",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Trump Pushes Venezuela for Agreement Allowing U.S. Troops to Stay"
+   ],
+   "theme": "Trump Pushes Venezuela for Agreement Allowing U.S. Troops to Stay"
+  },
+  {
+   "headline": "Israeli Claims of Iranian Chemical Weapons Divide U.S. Officials",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Israeli Claims of Iranian Chemical Weapons Divide U.S. Officials"
+   ],
+   "theme": "Israeli Claims of Iranian Chemical Weapons Divide U.S. Officials"
+  },
+  {
+   "headline": "An 80-Cent Plastic Pouch Is Saving Thousands of Women From Dying in Childbirth",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: An 80-Cent Plastic Pouch Is Saving Thousands of Women From Dying in Childbirth"
+   ],
+   "theme": "An 80-Cent Plastic Pouch Is Saving Thousands of Women From Dying in Childbirth"
+  },
+  {
+   "headline": "Strike on Ukraine Humanitarian Hub Is Feared to Be Among War’s Deadliest",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Strike on Ukraine Humanitarian Hub Is Feared to Be Among War’s Deadliest"
+   ],
+   "theme": "Strike on Ukraine Humanitarian Hub Is Feared to Be Among War’s Deadliest"
+  },
+  {
+   "headline": "A Test for Israeli Democracy: Should Jews Ask Arabs to Join the Government?",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: A Test for Israeli Democracy: Should Jews Ask Arabs to Join the Government?"
+   ],
+   "theme": "A Test for Israeli Democracy: Should Jews Ask Arabs to Join the Government?"
+  },
+  {
+   "headline": "A 31,000-Mile Walk Ends in England, at Mom’s House",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: A 31,000-Mile Walk Ends in England, at Mom’s House"
+   ],
+   "theme": "A 31,000-Mile Walk Ends in England, at Mom’s House"
+  },
+  {
+   "headline": "Iran Says It Would Reopen Strait of Hormuz in 2 Days as Part of U.S. Deal",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Iran Says It Would Reopen Strait of Hormuz in 2 Days as Part of U.S. Deal"
+   ],
+   "theme": "Iran Says It Would Reopen Strait of Hormuz in 2 Days as Part of U.S. Deal"
+  },
+  {
+   "headline": "‘This Hour Has 22 Minutes,’ a Canadian Sketch Show, Beats American Late Night to the Punchline",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: ‘This Hour Has 22 Minutes,’ a Canadian Sketch Show, Beats American Late Night to the Punchline"
+   ],
+   "theme": "‘This Hour Has 22 Minutes,’ a Canadian Sketch Show, Beats American Late Night to the Punchline"
+  },
+  {
+   "headline": "'This is a disaster': Angry Republicans blame Trump for midterms defeat",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: 'This is a disaster': Angry Republicans blame Trump for midterms defeat"
+   ],
+   "theme": "'This is a disaster': Angry Republicans blame Trump for midterms defeat"
+  },
+  {
+   "headline": "Florida Republicans fend off Democrats as state elects first black governor",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Florida Republicans fend off Democrats as state elects first black governor"
+   ],
+   "theme": "Florida Republicans fend off Democrats as state elects first black governor"
+  },
+  {
+   "headline": "Delhi air quality worsens ahead of Diwali as firework restrictions enter force",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Delhi air quality worsens ahead of Diwali as firework restrictions enter force"
+   ],
+   "theme": "Delhi air quality worsens ahead of Diwali as firework restrictions enter force"
+  },
+  {
+   "headline": "ANC under pressure to reverse South Africa decline",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: ANC under pressure to reverse South Africa decline"
+   ],
+   "theme": "South Africans vote in local elections in test for ANC"
+  },
+  {
+   "headline": "Rwanda's army team removed from Africa league after US sanctions, NBA says",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Rwanda's army team removed from Africa league after US sanctions, NBA says"
+   ],
+   "theme": "Rwanda's army team removed from Africa league after US sanctions, NBA says"
+  },
+  {
+   "headline": "Killer who escaped Tennessee prison captured after week-long manhunt",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Killer who escaped Tennessee prison captured after week-long manhunt"
+   ],
+   "theme": "Killer who escaped Tennessee prison captured after week-long manhunt"
+  },
+  {
+   "headline": "Weapon or wine bottle? China disputes reports of artillery shell in Papua New Guinea",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Weapon or wine bottle? China disputes reports of artillery shell in Papua New Guinea"
+   ],
+   "theme": "Weapon or wine bottle? China disputes reports of artillery shell in Papua New Guinea"
+  },
+  {
+   "headline": "US contractor gave Ethiopia secrets to help kill Tigray fighters",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: US contractor gave Ethiopia secrets to help kill Tigray fighters"
+   ],
+   "theme": "US contractor gave Ethiopia secrets to help kill Tigray fighters"
+  },
+  {
+   "headline": "'I'm not a quitter': Kim Kardashian on retaking the bar exam",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: 'I'm not a quitter': Kim Kardashian on retaking the bar exam"
+   ],
+   "theme": "'I'm not a quitter': Kim Kardashian on retaking the bar exam"
+  },
+  {
+   "headline": "How America voted in maps and charts",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: How America voted in maps and charts"
+   ],
+   "theme": "How America voted in maps and charts"
+  },
+  {
+   "headline": "Everything you need to know from the US midterm elections",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Everything you need to know from the US midterm elections"
+   ],
+   "theme": "Everything you need to know from the US midterm elections"
+  },
+  {
+   "headline": "Anthony Zurcher: Democrats push deep into Trump heartland on historic night",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Anthony Zurcher: Democrats push deep into Trump heartland on historic night"
+   ],
+   "theme": "Anthony Zurcher: Democrats push deep into Trump heartland on historic night"
+  },
+  {
+   "headline": "Tears, celebrations and selfies: US midterms in pictures",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Tears, celebrations and selfies: US midterms in pictures"
+   ],
+   "theme": "Tears, celebrations and selfies: US midterms in pictures"
+  },
+  {
+   "headline": "Why Kim Kardashian came back to 'the worst TV drama ever'",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Why Kim Kardashian came back to 'the worst TV drama ever'"
+   ],
+   "theme": "Why Kim Kardashian came back to 'the worst TV drama ever'"
+  },
+  {
+   "headline": "How sporting events are being affected by Middle East conflict",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: How sporting events are being affected by Middle East conflict"
+   ],
+   "theme": "How sporting events are being affected by Middle East conflict"
+  },
+  {
+   "headline": "One dead and another missing in suspected grizzly bear attack in Canada",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: One dead and another missing in suspected grizzly bear attack in Canada"
+   ],
+   "theme": "One dead and another missing in suspected grizzly bear attack in Canada"
+  },
+  {
+   "headline": "Endangered giant burrowing frog returns to wild after tadpoles rescued from ashes of black summer fires",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Endangered giant burrowing frog returns to wild after tadpoles rescued from ashes of black summer fires"
+   ],
+   "theme": "Endangered giant burrowing frog returns to wild after tadpoles rescued from ashes of black summer fires"
+  },
+  {
+   "headline": "Albanese government warned it’s ‘sleepwalking into another robodebt scenario’ over use of algorithms and AI",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Albanese government warned it’s ‘sleepwalking into another robodebt scenario’ over use of algorithms and AI"
+   ],
+   "theme": "Albanese government warned it’s ‘sleepwalking into another robodebt scenario’ over use of algorithms and AI"
+  },
+  {
+   "headline": "Australia has an especially bad inflation problem. So why are we only middle-of-the pack on the misery index?",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Australia has an especially bad inflation problem. So why are we only middle-of-the pack on the misery index?"
+   ],
+   "theme": "Australia has an especially bad inflation problem. So why are we only middle-of-the pack on the misery index?"
+  },
+  {
+   "headline": "‘Discontent and distrust’: annual social cohesion checkup shows exactly what’s making Australia angry",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: ‘Discontent and distrust’: annual social cohesion checkup shows exactly what’s making Australia angry"
+   ],
+   "theme": "‘Discontent and distrust’: annual social cohesion checkup shows exactly what’s making Australia angry"
+  },
+  {
+   "headline": "Muslim Votes Matter softens anti-Labor stance ahead of Victorian election in bid to defeat One Nation in at-risk seats",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Muslim Votes Matter softens anti-Labor stance ahead of Victorian election in bid to defeat One Nation in at-risk seats"
+   ],
+   "theme": "Muslim Votes Matter softens anti-Labor stance ahead of Victorian election in bid to defeat One Nation in at-risk seats"
+  },
+  {
+   "headline": "Zelenskyy says 40 now confirmed dead after ‘insane’ Russian attack on school – Europe live",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Zelenskyy says 40 now confirmed dead after ‘insane’ Russian attack on school – Europe live"
+   ],
+   "theme": "Zelenskyy says 40 now confirmed dead after ‘insane’ Russian attack on school – Europe live"
+  },
+  {
+   "headline": "French blood banks hacked in latest cyber-attack on Europe",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: French blood banks hacked in latest cyber-attack on Europe"
+   ],
+   "theme": "French blood banks hacked in latest cyber-attack on Europe"
+  },
+  {
+   "headline": "More than 900 academics urge UK to reverse decision to bar Andreas Malm",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: More than 900 academics urge UK to reverse decision to bar Andreas Malm"
+   ],
+   "theme": "More than 900 academics urge UK to reverse decision to bar Andreas Malm"
+  },
+  {
+   "headline": "BMW warns on profits as it counts cost of plan for 8,000 job cuts",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: BMW warns on profits as it counts cost of plan for 8,000 job cuts"
+   ],
+   "theme": "BMW warns on profits as it counts cost of plan for 8,000 job cuts"
+  },
+  {
+   "headline": "‘The point was to dehumanise’: London Holocaust archive examines world’s first ‘viral’ antisemitism scandal",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: ‘The point was to dehumanise’: London Holocaust archive examines world’s first ‘viral’ antisemitism scandal"
+   ],
+   "theme": "‘The point was to dehumanise’: London Holocaust archive examines world’s first ‘viral’ antisemitism scandal"
+  },
+  {
+   "headline": "The private creative world of Rabindranath Tagore, the man Yeats called ‘greater than any of us’",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: The private creative world of Rabindranath Tagore, the man Yeats called ‘greater than any of us’"
+   ],
+   "theme": "The private creative world of Rabindranath Tagore, the man Yeats called ‘greater than any of us’"
+  },
+  {
+   "headline": "Burnham says US midterm results have created ‘opportunity’ for world to focus on cost of living and ending Iran war – UK politics live",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Burnham says US midterm results have created ‘opportunity’ for world to focus on cost of living and ending Iran war – UK politics live"
+   ],
+   "theme": "Burnham says US midterm results have created ‘opportunity’ for world to focus on cost of living and ending Iran war – UK politics live"
+  },
+  {
+   "headline": "Fleabag creator donates flat to help early-career writers live in London",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Fleabag creator donates flat to help early-career writers live in London"
+   ],
+   "theme": "Fleabag creator donates flat to help early-career writers live in London"
+  },
+  {
+   "headline": "UNHCR criticises UK’s 30-year ‘earned settlement’ plans for refugees",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: UNHCR criticises UK’s 30-year ‘earned settlement’ plans for refugees"
+   ],
+   "theme": "UNHCR criticises UK’s 30-year ‘earned settlement’ plans for refugees"
+  },
+  {
+   "headline": "M&S boss bemoans last week’s budget as ‘whole lot of nothing’",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: M&S boss bemoans last week’s budget as ‘whole lot of nothing’"
+   ],
+   "theme": "M&S boss bemoans last week’s budget as ‘whole lot of nothing’"
+  },
+  {
+   "headline": "US midterms voters said: enough is enough. Is this the beginning of the end for Trump?",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: US midterms voters said: enough is enough. Is this the beginning of the end for Trump?"
+   ],
+   "theme": "US midterms voters said: enough is enough. Is this the beginning of the end for Trump?"
+  },
+  {
+   "headline": "Investigators say they found tail pieces of Learjet that crashed in Florida, killing nine",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Investigators say they found tail pieces of Learjet that crashed in Florida, killing nine"
+   ],
+   "theme": "Investigators say they found tail pieces of Learjet that crashed in Florida, killing nine"
+  },
+  {
+   "headline": "Leading ice hockey nations, sponsors oppose Russia's return",
+   "rep_outlet": "DW",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: Leading ice hockey nations, sponsors oppose Russia's return"
+   ],
+   "theme": "Leading ice hockey nations, sponsors oppose Russia's return"
+  },
+  {
+   "headline": "Germany news: Commerce chief calls for stable US trade relations after midterms, warning that uncertainty over Trump's tariff policies remains",
+   "rep_outlet": "DW",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: Germany news: Commerce chief calls for stable US trade relations after midterms, warning that uncertainty over Trump's tariff policies remains"
+   ],
+   "theme": "Germany news: Commerce chief calls for stable US trade relations after midterms, warning that uncertainty over Trump's tariff policies remains"
+  },
+  {
+   "headline": "Indonesia deploys troops to Jakarta after wiretapping allegations",
+   "rep_outlet": "DW",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: Indonesia deploys troops to Jakarta after wiretapping allegations"
+   ],
+   "theme": "Indonesia deploys troops to Jakarta after wiretapping allegations"
+  },
+  {
+   "headline": "Hungary opens communist-era secret police files identifying informants",
+   "rep_outlet": "DW",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: Hungary opens communist-era secret police files identifying informants"
+   ],
+   "theme": "Hungary opens communist-era secret police files identifying informants"
+  },
+  {
+   "headline": "Wawira Njirum, Kenya's school feeder and German Africa Prize recipient",
+   "rep_outlet": "DW",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: Wawira Njirum, Kenya's school feeder and German Africa Prize recipient"
+   ],
+   "theme": "Wawira Njirum, Kenya's school feeder and German Africa Prize recipient"
+  },
+  {
+   "headline": "BMW reports lower Q3 earnings as China woes mount",
+   "rep_outlet": "DW",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: BMW reports lower Q3 earnings as China woes mount"
+   ],
+   "theme": "BMW reports lower Q3 earnings as China woes mount"
+  },
+  {
+   "headline": "Germany's celebrated children's author Janosch has died",
+   "rep_outlet": "DW",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: Germany's celebrated children's author Janosch has died"
+   ],
+   "theme": "Germany's celebrated children's author Janosch has died"
+  },
+  {
+   "headline": "What US midterm elections mean for Ukraine, Iran and elsewhere",
+   "rep_outlet": "DW",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: What US midterm elections mean for Ukraine, Iran and elsewhere"
+   ],
+   "theme": "What US midterm elections mean for Ukraine, Iran and elsewhere"
+  },
+  {
+   "headline": "India news: Election body opens door for voter reinclusion",
+   "rep_outlet": "DW",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: India news: Election body opens door for voter reinclusion"
+   ],
+   "theme": "India news: Election body opens door for voter reinclusion"
+  },
+  {
+   "headline": "From rotten food to political opponents: Researchers explore how disgust relates to our beliefs, and why the connection is complicated",
+   "rep_outlet": "DW",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: From rotten food to political opponents: Researchers explore how disgust relates to our beliefs, and why the connection is complicated"
+   ],
+   "theme": "From rotten food to political opponents: Researchers explore how disgust relates to our beliefs, and why the connection is complicated"
+  },
+  {
+   "headline": "Ukraine war: Merz doubts Russia is serious about a truce",
+   "rep_outlet": "DW",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: Ukraine war: Merz doubts Russia is serious about a truce"
+   ],
+   "theme": "Ukraine war: Merz doubts Russia is serious about a truce"
+  },
+  {
+   "headline": "China and India achieved diplomatic thaw. Now the border is flaring up",
+   "rep_outlet": "DW",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: China and India achieved diplomatic thaw. Now the border is flaring up"
+   ],
+   "theme": "China and India achieved diplomatic thaw. Now the border is flaring up"
+  },
+  {
+   "headline": "How Berlin's Arab queers are building their community",
+   "rep_outlet": "DW",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: How Berlin's Arab queers are building their community"
+   ],
+   "theme": "How Berlin's Arab queers are building their community"
+  },
+  {
+   "headline": "Cyprus: From ties with Russia to a strategic alignment with the US",
+   "rep_outlet": "DW",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: Cyprus: From ties with Russia to a strategic alignment with the US"
+   ],
+   "theme": "Cyprus: From ties with Russia to a strategic alignment with the US"
+  },
+  {
+   "headline": "Ukrainian's 'not expecting drastic change in US policy' after midterms",
+   "rep_outlet": "France24",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "France24: Ukrainian's 'not expecting drastic change in US policy' after midterms"
+   ],
+   "theme": "Ukrainian's 'not expecting drastic change in US policy' after midterms"
+  },
+  {
+   "headline": "A look back at how Trump's political decisions saw his approval rating plummet",
+   "rep_outlet": "France24",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "France24: A look back at how Trump's political decisions saw his approval rating plummet"
+   ],
+   "theme": "A look back at how Trump's political decisions saw his approval rating plummet"
+  },
+  {
+   "headline": "'Like a cancer': How data centres became a key issue at midterms",
+   "rep_outlet": "France24",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "France24: 'Like a cancer': How data centres became a key issue at midterms"
+   ],
+   "theme": "'Like a cancer': How data centres became a key issue at midterms"
+  },
+  {
+   "headline": "Ethiopia expands hydropower ambitions",
+   "rep_outlet": "France24",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "France24: Ethiopia expands hydropower ambitions"
+   ],
+   "theme": "Ethiopia expands hydropower ambitions"
+  },
+  {
+   "headline": "US midterms bring surge of historic firsts for women and minorities",
+   "rep_outlet": "France24",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "France24: US midterms bring surge of historic firsts for women and minorities"
+   ],
+   "theme": "US midterms bring surge of historic firsts for women and minorities"
+  },
+  {
+   "headline": "South Korea pushes digital detox for young people addicted to screens",
+   "rep_outlet": "France24",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "France24: South Korea pushes digital detox for young people addicted to screens"
+   ],
+   "theme": "South Korea pushes digital detox for young people addicted to screens"
+  },
+  {
+   "headline": "US voters back abortion rights and reject Trump's gerrymandering in state ballot measures",
+   "rep_outlet": "France24",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "France24: US voters back abortion rights and reject Trump's gerrymandering in state ballot measures"
+   ],
+   "theme": "US voters back abortion rights and reject Trump's gerrymandering in state ballot measures"
+  },
+  {
+   "headline": "Champions League: Paris Saint-Germain make easy work of Villarreal",
+   "rep_outlet": "France24",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "France24: Champions League: Paris Saint-Germain make easy work of Villarreal"
+   ],
+   "theme": "Champions League: Paris Saint-Germain make easy work of Villarreal"
+  },
+  {
+   "headline": "DR Congo residents sue Chinese mining giant for widespread pollution",
+   "rep_outlet": "France24",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "France24: DR Congo residents sue Chinese mining giant for widespread pollution"
+   ],
+   "theme": "DR Congo residents sue Chinese mining giant for widespread pollution"
+  },
+  {
+   "headline": "Sudanese Arab refugees face hostility and distrust after fleeing to Chad",
+   "rep_outlet": "France24",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "France24: Sudanese Arab refugees face hostility and distrust after fleeing to Chad"
+   ],
+   "theme": "Sudanese Arab refugees face hostility and distrust after fleeing to Chad"
+  },
+  {
+   "headline": "Washington excludes South Africa and Rwanda from US duty-free trade deal",
+   "rep_outlet": "France24",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "France24: Washington excludes South Africa and Rwanda from US duty-free trade deal"
+   ],
+   "theme": "Washington excludes South Africa and Rwanda from US duty-free trade deal"
+  },
+  {
+   "headline": "'Blue tsunami' in US midterms 'pummels GOP out of power'",
+   "rep_outlet": "France24",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "France24"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "France24: 'Blue tsunami' in US midterms 'pummels GOP out of power'"
+   ],
+   "theme": "'Blue tsunami' in US midterms 'pummels GOP out of power'"
+  },
+  {
+   "headline": "Yemeni government forces claim control of strategic al-Jawf mountain range",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Yemeni government forces claim control of strategic al-Jawf mountain range"
+   ],
+   "theme": "Yemeni government forces claim control of strategic al-Jawf mountain range"
+  },
+  {
+   "headline": "How big is the Republican midterms loss, and is there a silver lining?",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: How big is the Republican midterms loss, and is there a silver lining?"
+   ],
+   "theme": "How big is the Republican midterms loss, and is there a silver lining?"
+  },
+  {
+   "headline": "Hebron’s Israeli rooftop settlers threaten the city’s Palestinian identity",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Hebron’s Israeli rooftop settlers threaten the city’s Palestinian identity"
+   ],
+   "theme": "Hebron’s Israeli rooftop settlers threaten the city’s Palestinian identity"
+  },
+  {
+   "headline": "Gaza volunteer Adam Hamawy wins historic US Congress seat",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Gaza volunteer Adam Hamawy wins historic US Congress seat"
+   ],
+   "theme": "Gaza volunteer Adam Hamawy wins historic US Congress seat"
+  },
+  {
+   "headline": "Jerusalem Daily: Mass arrests across occupied West Bank",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Jerusalem Daily: Mass arrests across occupied West Bank"
+   ],
+   "theme": "Jerusalem Daily: Mass arrests across occupied West Bank"
+  },
+  {
+   "headline": "Iran hails US voters rejecting war while Khamenei warns hostility won’t end",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Iran hails US voters rejecting war while Khamenei warns hostility won’t end"
+   ],
+   "theme": "Iran hails US voters rejecting war while Khamenei warns hostility won’t end"
+  },
+  {
+   "headline": "Why are Europe’s governments struggling to respond to growing protests?",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Why are Europe’s governments struggling to respond to growing protests?"
+   ],
+   "theme": "Why are Europe’s governments struggling to respond to growing protests?"
+  },
+  {
+   "headline": "Tennis great Rafael Nadal set to join Real Madrid board",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Tennis great Rafael Nadal set to join Real Madrid board"
+   ],
+   "theme": "Tennis great Rafael Nadal set to join Real Madrid board"
+  },
+  {
+   "headline": "Trump admits Iran war hurt Republican vote, vows to veto ‘insane’ bills",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Trump admits Iran war hurt Republican vote, vows to veto ‘insane’ bills"
+   ],
+   "theme": "Trump admits Iran war hurt Republican vote, vows to veto ‘insane’ bills"
+  },
+  {
+   "headline": "Tenerife’s Jesus de Miguel remembered in moving tributes by football world",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Tenerife’s Jesus de Miguel remembered in moving tributes by football world"
+   ],
+   "theme": "Tenerife’s Jesus de Miguel remembered in moving tributes by football world"
+  },
+  {
+   "headline": "America is heading for two years of constitutional brinkmanship",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: America is heading for two years of constitutional brinkmanship"
+   ],
+   "theme": "America is heading for two years of constitutional brinkmanship"
+  },
+  {
+   "headline": "Musk makes light of defeats after record spend on Republican candidates",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Musk makes light of defeats after record spend on Republican candidates"
+   ],
+   "theme": "Musk makes light of defeats after record spend on Republican candidates"
+  },
+  {
+   "headline": "Voters honour Renee Good and Alex Pretti at Minnesota memorials",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Voters honour Renee Good and Alex Pretti at Minnesota memorials"
+   ],
+   "theme": "Voters honour Renee Good and Alex Pretti at Minnesota memorials"
+  },
+  {
+   "headline": "Can Russia compete with the US, China and the EU in Africa?",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Can Russia compete with the US, China and the EU in Africa?"
+   ],
+   "theme": "Can Russia compete with the US, China and the EU in Africa?"
+  },
+  {
+   "headline": "‘I will not delete my posts’: Inside Uganda’s crackdown on online critics",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: ‘I will not delete my posts’: Inside Uganda’s crackdown on online critics"
+   ],
+   "theme": "‘I will not delete my posts’: Inside Uganda’s crackdown on online critics"
+  },
+  {
+   "headline": "Houthis’ monthlong siege on Taiz creating misery for trapped Yemenis",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Houthis’ monthlong siege on Taiz creating misery for trapped Yemenis"
+   ],
+   "theme": "Houthis’ monthlong siege on Taiz creating misery for trapped Yemenis"
+  },
+  {
+   "headline": "Who holds the power today? Governments or corporations?",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Who holds the power today? Governments or corporations?"
+   ],
+   "theme": "Who holds the power today? Governments or corporations?"
+  },
+  {
+   "headline": "Republicans face prospect of ‘civil war’ as Trump’s air of invincibility starts to fade",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Republicans face prospect of ‘civil war’ as Trump’s air of invincibility starts to fade"
+   ],
+   "theme": "Republicans face prospect of ‘civil war’ as Trump’s air of invincibility starts to fade"
+  },
+  {
+   "headline": "What will the US midterms mean for trade policy on China?",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: What will the US midterms mean for trade policy on China?"
+   ],
+   "theme": "What will the US midterms mean for trade policy on China?"
+  },
+  {
+   "headline": "Can or not? 2 migrant workers in Singapore using recycling machine sparks debate",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Can or not? 2 migrant workers in Singapore using recycling machine sparks debate"
+   ],
+   "theme": "Can or not? 2 migrant workers in Singapore using recycling machine sparks debate"
+  },
+  {
+   "headline": "India vows to dig its way out of China machinery curbs",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: India vows to dig its way out of China machinery curbs"
+   ],
+   "theme": "India vows to dig its way out of China machinery curbs"
+  },
+  {
+   "headline": "Bad to worse? Europe’s relief over US midterms tempered by prospect of Trump backlash",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Bad to worse? Europe’s relief over US midterms tempered by prospect of Trump backlash"
+   ],
+   "theme": "Bad to worse? Europe’s relief over US midterms tempered by prospect of Trump backlash"
+  },
+  {
+   "headline": "What is the one big thing that could stop Xi, Putin and Trump meeting at Apec?",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: What is the one big thing that could stop Xi, Putin and Trump meeting at Apec?"
+   ],
+   "theme": "What is the one big thing that could stop Xi, Putin and Trump meeting at Apec?"
+  },
+  {
+   "headline": "Singapore passes tougher anti-haze laws, fines to increase 10 times against offenders",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Singapore passes tougher anti-haze laws, fines to increase 10 times against offenders"
+   ],
+   "theme": "Singapore passes tougher anti-haze laws, fines to increase 10 times against offenders"
+  },
+  {
+   "headline": "UK foreign minister hints at formal slavery apology but says payouts ‘not feasible’",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: UK foreign minister hints at formal slavery apology but says payouts ‘not feasible’"
+   ],
+   "theme": "UK foreign minister hints at formal slavery apology but says payouts ‘not feasible’"
+  },
+  {
+   "headline": "Hong Kong’s No 2 official credits government for success in university rankings",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Hong Kong’s No 2 official credits government for success in university rankings"
+   ],
+   "theme": "Hong Kong’s No 2 official credits government for success in university rankings"
+  },
+  {
+   "headline": "DeepSeek engineer defends push for open-source AGI despite higher risks",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: DeepSeek engineer defends push for open-source AGI despite higher risks"
+   ],
+   "theme": "DeepSeek engineer defends push for open-source AGI despite higher risks"
+  },
+  {
+   "headline": "Medical watchdog member quits to represent Tin-yu’s father at her death inquest",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Medical watchdog member quits to represent Tin-yu’s father at her death inquest"
+   ],
+   "theme": "Medical watchdog member quits to represent Tin-yu’s father at her death inquest"
+  },
+  {
+   "headline": "Indonesia says Asean diplomacy ‘must not stop’ despite Singapore row",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Indonesia says Asean diplomacy ‘must not stop’ despite Singapore row"
+   ],
+   "theme": "Indonesia says Asean diplomacy ‘must not stop’ despite Singapore row"
+  },
+  {
+   "headline": "In Asia, midterms spark worries about diplomatic uncertainty, economic pressure",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: In Asia, midterms spark worries about diplomatic uncertainty, economic pressure"
+   ],
+   "theme": "In Asia, midterms spark worries about diplomatic uncertainty, economic pressure"
+  },
+  {
+   "headline": "Education chief dismisses push for final-year university internships amid AI threat",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Education chief dismisses push for final-year university internships amid AI threat"
+   ],
+   "theme": "Education chief dismisses push for final-year university internships amid AI threat"
+  },
+  {
+   "headline": "Lawyer dismisses rumours of Malaysia’s Najib settling US$12.3 million fine",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Lawyer dismisses rumours of Malaysia’s Najib settling US$12.3 million fine"
+   ],
+   "theme": "Lawyer dismisses rumours of Malaysia’s Najib settling US$12.3 million fine"
+  },
+  {
+   "headline": "Roll-out of HK$5m anti-terrorism bollards in Causeway Bay draws mixed reactions",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Roll-out of HK$5m anti-terrorism bollards in Causeway Bay draws mixed reactions"
+   ],
+   "theme": "Roll-out of HK$5m anti-terrorism bollards in Causeway Bay draws mixed reactions"
+  },
+  {
+   "headline": "Hongkongers to draft end-of-life treatment refusals online from next year",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Hongkongers to draft end-of-life treatment refusals online from next year"
+   ],
+   "theme": "Hongkongers to draft end-of-life treatment refusals online from next year"
+  },
+  {
+   "headline": "Legal body’s new office boosts Hong Kong’s role as exchange hub, ex-minister says",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Legal body’s new office boosts Hong Kong’s role as exchange hub, ex-minister says"
+   ],
+   "theme": "Legal body’s new office boosts Hong Kong’s role as exchange hub, ex-minister says"
+  },
+  {
+   "headline": "Yachts, jewels and jets: Hong Kong’s luxury expo connects brands with new customers",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Yachts, jewels and jets: Hong Kong’s luxury expo connects brands with new customers"
+   ],
+   "theme": "Yachts, jewels and jets: Hong Kong’s luxury expo connects brands with new customers"
+  },
+  {
+   "headline": "Jakarta wants Russia not to recruit Indonesians in its war. Should Prabowo call Putin?",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Jakarta wants Russia not to recruit Indonesians in its war. Should Prabowo call Putin?"
+   ],
+   "theme": "Jakarta wants Russia not to recruit Indonesians in its war. Should Prabowo call Putin?"
+  },
+  {
+   "headline": "Indonesian military helicopter on wildfire mission crashes off Borneo, killing 1",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Indonesian military helicopter on wildfire mission crashes off Borneo, killing 1"
+   ],
+   "theme": "Indonesian military helicopter on wildfire mission crashes off Borneo, killing 1"
+  },
+  {
+   "headline": "US midterm takeaways: Trump’s blame game, Elon’s space lasers and the rest of the world",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: US midterm takeaways: Trump’s blame game, Elon’s space lasers and the rest of the world"
+   ],
+   "theme": "US midterm takeaways: Trump’s blame game, Elon’s space lasers and the rest of the world"
+  },
+  {
+   "headline": "Abandoned by parents after cancer diagnosis, Chinese woman dies after solo battle",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Abandoned by parents after cancer diagnosis, Chinese woman dies after solo battle"
+   ],
+   "theme": "Abandoned by parents after cancer diagnosis, Chinese woman dies after solo battle"
+  },
+  {
+   "headline": "Trump suffers midterms trouncing weeks before Xi meeting",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Trump suffers midterms trouncing weeks before Xi meeting"
+   ],
+   "theme": "Trump suffers midterms trouncing weeks before Xi meeting"
+  },
+  {
+   "headline": "Ex-HKEX vice-president and mother charged over alleged confidential data access",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Ex-HKEX vice-president and mother charged over alleged confidential data access"
+   ],
+   "theme": "Ex-HKEX vice-president and mother charged over alleged confidential data access"
+  },
+  {
+   "headline": "Australian PM Albanese takes swipe at ex-UK leader Liz Truss over backpacker visa rules",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Australian PM Albanese takes swipe at ex-UK leader Liz Truss over backpacker visa rules"
+   ],
+   "theme": "Australian PM Albanese takes swipe at ex-UK leader Liz Truss over backpacker visa rules"
+  },
+  {
+   "headline": "As US-Iran war shows, China’s influence can’t secure its line to Gulf oil",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: As US-Iran war shows, China’s influence can’t secure its line to Gulf oil"
+   ],
+   "theme": "As US-Iran war shows, China’s influence can’t secure its line to Gulf oil"
+  },
+  {
+   "headline": "Taiwan flags massive PLA naval mobilisation, spike in air sorties",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Taiwan flags massive PLA naval mobilisation, spike in air sorties"
+   ],
+   "theme": "Taiwan flags massive PLA naval mobilisation, spike in air sorties"
+  },
+  {
+   "headline": "‘Fake democracy’ or a plus for Beijing? Chinese internet users on the US midterms",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: ‘Fake democracy’ or a plus for Beijing? Chinese internet users on the US midterms"
+   ],
+   "theme": "‘Fake democracy’ or a plus for Beijing? Chinese internet users on the US midterms"
+  },
+  {
+   "headline": "Indonesia’s Prabowo sacks chief of staff as wiretap scandal tests alliance with Widodo",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Indonesia’s Prabowo sacks chief of staff as wiretap scandal tests alliance with Widodo"
+   ],
+   "theme": "Indonesia’s Prabowo sacks chief of staff as wiretap scandal tests alliance with Widodo"
+  },
+  {
+   "headline": "Tencent unveils Hy4 as open-weight AI race with DeepSeek, Z.ai, Alibaba heats up",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Tencent unveils Hy4 as open-weight AI race with DeepSeek, Z.ai, Alibaba heats up"
+   ],
+   "theme": "Tencent unveils Hy4 as open-weight AI race with DeepSeek, Z.ai, Alibaba heats up"
+  },
+  {
+   "headline": "US midterm shift could squeeze China on AI, but bring clarity to bilateral talks",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: US midterm shift could squeeze China on AI, but bring clarity to bilateral talks"
+   ],
+   "theme": "US midterm shift could squeeze China on AI, but bring clarity to bilateral talks"
+  },
+  {
+   "headline": "Malaysia’s debut Hyrox fitness event in beer sponsorship row",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Malaysia’s debut Hyrox fitness event in beer sponsorship row"
+   ],
+   "theme": "Malaysia’s debut Hyrox fitness event in beer sponsorship row"
+  },
+  {
+   "headline": "Operator should lose tender marks in future over meter glitch, experts say",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Operator should lose tender marks in future over meter glitch, experts say"
+   ],
+   "theme": "Operator should lose tender marks in future over meter glitch, experts say"
+  },
+  {
+   "headline": "John Lee begins Beijing, Shanghai trip to deepen mainland economic ties",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: John Lee begins Beijing, Shanghai trip to deepen mainland economic ties"
+   ],
+   "theme": "John Lee begins Beijing, Shanghai trip to deepen mainland economic ties"
+  },
+  {
+   "headline": "US voters unleash blue wave, handing Congress to Democrats in rebuke to Trump",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: US voters unleash blue wave, handing Congress to Democrats in rebuke to Trump"
+   ],
+   "theme": "US voters unleash blue wave, handing Congress to Democrats in rebuke to Trump"
+  },
+  {
+   "headline": "Chinese firms’ third-quarter dividend growth lags global average amid market slump",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Chinese firms’ third-quarter dividend growth lags global average amid market slump"
+   ],
+   "theme": "Chinese firms’ third-quarter dividend growth lags global average amid market slump"
+  },
+  {
+   "headline": "Why North Korea’s Kim sees no need for another Trump ‘photo-op summit’",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Why North Korea’s Kim sees no need for another Trump ‘photo-op summit’"
+   ],
+   "theme": "Why North Korea’s Kim sees no need for another Trump ‘photo-op summit’"
+  },
+  {
+   "headline": "Crash landing for K-dramas? Waning output threatens genre’s future",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Crash landing for K-dramas? Waning output threatens genre’s future"
+   ],
+   "theme": "Crash landing for K-dramas? Waning output threatens genre’s future"
+  },
+  {
+   "headline": "Frequently labelled as communists, who are the Democratic Socialists of America?",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Frequently labelled as communists, who are the Democratic Socialists of America?"
+   ],
+   "theme": "Frequently labelled as communists, who are the Democratic Socialists of America?"
+  },
+  {
+   "headline": "Malaysian police arrest woman over viral shopping mall brawl",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Malaysian police arrest woman over viral shopping mall brawl"
+   ],
+   "theme": "Malaysian police arrest woman over viral shopping mall brawl"
+  },
+  {
+   "headline": "Chinese woman invites late ex-husband’s mother to live with her 12 years after divorce",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Chinese woman invites late ex-husband’s mother to live with her 12 years after divorce"
+   ],
+   "theme": "Chinese woman invites late ex-husband’s mother to live with her 12 years after divorce"
+  },
+  {
+   "headline": "Chinese scientists discover thickening ground ice in parts of warming Tibet",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Chinese scientists discover thickening ground ice in parts of warming Tibet"
+   ],
+   "theme": "Chinese scientists discover thickening ground ice in parts of warming Tibet"
+  },
+  {
+   "headline": "Will US midterm results lead to disruption in Washington’s ties with China?",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Will US midterm results lead to disruption in Washington’s ties with China?"
+   ],
+   "theme": "Will US midterm results lead to disruption in Washington’s ties with China?"
+  },
+  {
+   "headline": "Baidu’s new AI simulator gives robotaxis a crash course in rare road hazards",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Baidu’s new AI simulator gives robotaxis a crash course in rare road hazards"
+   ],
+   "theme": "Baidu’s new AI simulator gives robotaxis a crash course in rare road hazards"
+  },
+  {
+   "headline": "Praised as heroes, stung by criticism: firefighters torn over Tai Po blaze report",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Praised as heroes, stung by criticism: firefighters torn over Tai Po blaze report"
+   ],
+   "theme": "Praised as heroes, stung by criticism: firefighters torn over Tai Po blaze report"
+  },
+  {
+   "headline": "H-1B, immigration and Trump: Why Indian-American voters are reconsidering Republicans",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: H-1B, immigration and Trump: Why Indian-American voters are reconsidering Republicans"
+   ],
+   "theme": "H-1B, immigration and Trump: Why Indian-American voters are reconsidering Republicans"
+  },
+  {
+   "headline": "Man who inherited £50m Cornwall estate after DNA test found guilty in pub fight",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Man who inherited £50m Cornwall estate after DNA test found guilty in pub fight"
+   ],
+   "theme": "Man who inherited £50m Cornwall estate after DNA test found guilty in pub fight"
+  },
+  {
+   "headline": "Georgia court revives tenants' claims after mistaken 2022 apartment raid and detention",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Georgia court revives tenants' claims after mistaken 2022 apartment raid and detention"
+   ],
+   "theme": "Georgia court revives tenants' claims after mistaken 2022 apartment raid and detention"
+  },
+  {
+   "headline": "French blood plasma storage hit by hackers in widening cyberattack campaign",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: French blood plasma storage hit by hackers in widening cyberattack campaign"
+   ],
+   "theme": "French blood plasma storage hit by hackers in widening cyberattack campaign"
+  },
+  {
+   "headline": "Oregon couple turn lawn into garden, deliver 10 tons of free food",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Oregon couple turn lawn into garden, deliver 10 tons of free food"
+   ],
+   "theme": "Oregon couple turn lawn into garden, deliver 10 tons of free food"
+  },
+  {
+   "headline": "Paris Jackson asks court to move $600 million into Michael Jackson's trust 17 years after his death",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Paris Jackson asks court to move $600 million into Michael Jackson's trust 17 years after his death"
+   ],
+   "theme": "Paris Jackson asks court to move $600 million into Michael Jackson's trust 17 years after his death"
+  },
+  {
+   "headline": "They couldn't read or write, now these African grandmothers are solar engineers bringing electricity to 75,000 homes",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: They couldn't read or write, now these African grandmothers are solar engineers bringing electricity to 75,000 homes"
+   ],
+   "theme": "They couldn't read or write, now these African grandmothers are solar engineers bringing electricity to 75,000 homes"
+  },
+  {
+   "headline": "Peaky Blinders boosts Birmingham tourism as screen links bring £66.97 million",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Peaky Blinders boosts Birmingham tourism as screen links bring £66.97 million"
+   ],
+   "theme": "Peaky Blinders boosts Birmingham tourism as screen links bring £66.97 million"
+  },
+  {
+   "headline": "Otis Redding's family opens $11.2 million arts centre for young musicians",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Otis Redding's family opens $11.2 million arts centre for young musicians"
+   ],
+   "theme": "Otis Redding's family opens $11.2 million arts centre for young musicians"
+  },
+  {
+   "headline": "Georgia thrift shop turns into a $9.5 million community initiative",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Georgia thrift shop turns into a $9.5 million community initiative"
+   ],
+   "theme": "Georgia thrift shop turns into a $9.5 million community initiative"
+  },
+  {
+   "headline": "Two Atlanta friends turn Christmas tree sales into a $230,000 scholarship business",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Two Atlanta friends turn Christmas tree sales into a $230,000 scholarship business"
+   ],
+   "theme": "Two Atlanta friends turn Christmas tree sales into a $230,000 scholarship business"
+  },
+  {
+   "headline": "Former police federation treasurer jailed for 27 months over 100 fake claims",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Former police federation treasurer jailed for 27 months over 100 fake claims"
+   ],
+   "theme": "Former police federation treasurer jailed for 27 months over 100 fake claims"
+  },
+  {
+   "headline": "88-year-old widow’s $45 million inheritance battle against daughter revived by court",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: 88-year-old widow’s $45 million inheritance battle against daughter revived by court"
+   ],
+   "theme": "88-year-old widow’s $45 million inheritance battle against daughter revived by court"
+  },
+  {
+   "headline": "Georgia court overturns $7.5M award over man's fatal walk from hospital ER",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Georgia court overturns $7.5M award over man's fatal walk from hospital ER"
+   ],
+   "theme": "Georgia court overturns $7.5M award over man's fatal walk from hospital ER"
+  },
+  {
+   "headline": "Zelenskyy honours Melania Trump for helping secure ceasefire in Russian-occupied Oleshky",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Zelenskyy honours Melania Trump for helping secure ceasefire in Russian-occupied Oleshky"
+   ],
+   "theme": "Zelenskyy honours Melania Trump for helping secure ceasefire in Russian-occupied Oleshky"
+  },
+  {
+   "headline": "James Bond star Daniel Craig calls inheritance 'distasteful', donates Bond bikes to charity",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: James Bond star Daniel Craig calls inheritance 'distasteful', donates Bond bikes to charity"
+   ],
+   "theme": "James Bond star Daniel Craig calls inheritance 'distasteful', donates Bond bikes to charity"
+  },
+  {
+   "headline": "King Charles sold racehorse months before it won Melbourne Cup for new owners",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: King Charles sold racehorse months before it won Melbourne Cup for new owners"
+   ],
+   "theme": "King Charles sold racehorse months before it won Melbourne Cup for new owners"
+  },
+  {
+   "headline": "A teenager tending livestock near DeadSea threw a stone into a cave; discovering DeadSeaScrolls",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: A teenager tending livestock near DeadSea threw a stone into a cave; discovering DeadSeaScrolls"
+   ],
+   "theme": "A teenager tending livestock near DeadSea threw a stone into a cave; discovering DeadSeaScrolls"
+  },
+  {
+   "headline": "Armenian security officers detain opposition leader Karapetyan",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Armenian security officers detain opposition leader Karapetyan"
+   ],
+   "theme": "Armenian security officers detain opposition leader Karapetyan"
+  },
+  {
+   "headline": "Gold prices rise by 3%",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Gold prices rise by 3%"
+   ],
+   "theme": "Gold prices rise by 3%"
+  },
+  {
+   "headline": "Virtually all US elites seek to isolate Russia, contain China, expand NATO — expert",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Virtually all US elites seek to isolate Russia, contain China, expand NATO — expert"
+   ],
+   "theme": "Virtually all US elites seek to isolate Russia, contain China, expand NATO — expert"
+  },
+  {
+   "headline": "CSTO may weigh invoking Article 25 of its charter against Armenia — chief",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: CSTO may weigh invoking Article 25 of its charter against Armenia — chief"
+   ],
+   "theme": "CSTO may weigh invoking Article 25 of its charter against Armenia — chief"
+  },
+  {
+   "headline": "Kremlin says hopefully Trump will continue his Ukraine peace push post election",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Kremlin says hopefully Trump will continue his Ukraine peace push post election"
+   ],
+   "theme": "Kremlin says hopefully Trump will continue his Ukraine peace push post election"
+  },
+  {
+   "headline": "Trump says no need to use nukes against Iran",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Trump says no need to use nukes against Iran"
+   ],
+   "theme": "Trump says no need to use nukes against Iran"
+  },
+  {
+   "headline": "Outcome of US midterms unlikely to affect situation around Ukraine — analyst",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Outcome of US midterms unlikely to affect situation around Ukraine — analyst"
+   ],
+   "theme": "Outcome of US midterms unlikely to affect situation around Ukraine — analyst"
+  },
+  {
+   "headline": "Baltic states, Poland urge EU members to terminate investment treaties with Russia",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Baltic states, Poland urge EU members to terminate investment treaties with Russia"
+   ],
+   "theme": "Baltic states, Poland urge EU members to terminate investment treaties with Russia"
+  },
+  {
+   "headline": "Russian forces strike transport infrastructure facilities used by Ukrainian army",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Russian forces strike transport infrastructure facilities used by Ukrainian army"
+   ],
+   "theme": "Russian forces strike transport infrastructure facilities used by Ukrainian army"
+  },
+  {
+   "headline": "Russian, Kazakh defense ministers sign cooperation plan for 2027",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Russian, Kazakh defense ministers sign cooperation plan for 2027"
+   ],
+   "theme": "Russian, Kazakh defense ministers sign cooperation plan for 2027"
+  },
+  {
+   "headline": "Bus driver killed in yesterday’s enemy drone attack on gas station in DPR",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Bus driver killed in yesterday’s enemy drone attack on gas station in DPR"
+   ],
+   "theme": "Bus driver killed in yesterday’s enemy drone attack on gas station in DPR"
+  },
+  {
+   "headline": "Trump says no plans to change cabinet in wake of Republican loss",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Trump says no plans to change cabinet in wake of Republican loss"
+   ],
+   "theme": "Trump says no plans to change cabinet in wake of Republican loss"
+  },
+  {
+   "headline": "Canadians support return of Russian national team to ice — envoy",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Canadians support return of Russian national team to ice — envoy"
+   ],
+   "theme": "Canadians support return of Russian national team to ice — envoy"
+  },
+  {
+   "headline": "Ottawa getting rid of serious rivals by sidelining hockey players from Russia — envoy",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Ottawa getting rid of serious rivals by sidelining hockey players from Russia — envoy"
+   ],
+   "theme": "Ottawa getting rid of serious rivals by sidelining hockey players from Russia — envoy"
+  },
+  {
+   "headline": "War with Iran could inflict devastating political damage on Republicans — expert",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: War with Iran could inflict devastating political damage on Republicans — expert"
+   ],
+   "theme": "War with Iran could inflict devastating political damage on Republicans — expert"
+  },
+  {
+   "headline": "EC to revise Ukraine’s EU accession plan following failure to meet targets — Politico",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: EC to revise Ukraine’s EU accession plan following failure to meet targets — Politico"
+   ],
+   "theme": "EC to revise Ukraine’s EU accession plan following failure to meet targets — Politico"
+  },
+  {
+   "headline": "Europeans who seek to prolong crisis in Ukraine unpopular at home — expert",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Europeans who seek to prolong crisis in Ukraine unpopular at home — expert"
+   ],
+   "theme": "Europeans who seek to prolong crisis in Ukraine unpopular at home — expert"
+  },
+  {
+   "headline": "Trump believes Russia, Ukraine close to reaching peace agreement",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Trump believes Russia, Ukraine close to reaching peace agreement"
+   ],
+   "theme": "Trump believes Russia, Ukraine close to reaching peace agreement"
+  },
+  {
+   "headline": "Expert says Kiev began building unofficial prisons as early as 2014",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Expert says Kiev began building unofficial prisons as early as 2014"
+   ],
+   "theme": "Expert says Kiev began building unofficial prisons as early as 2014"
+  },
+  {
+   "headline": "US, Iran have approached \"edge of abyss\" — expert",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: US, Iran have approached \"edge of abyss\" — expert"
+   ],
+   "theme": "US, Iran have approached \"edge of abyss\" — expert"
+  },
+  {
+   "headline": "About 60% of voters in US dissatisfied with Trump’s work — CNN poll",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: About 60% of voters in US dissatisfied with Trump’s work — CNN poll"
+   ],
+   "theme": "About 60% of voters in US dissatisfied with Trump’s work — CNN poll"
+  },
+  {
+   "headline": "Canada to deny visas to Russian hockey players — PM Carney",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Canada to deny visas to Russian hockey players — PM Carney"
+   ],
+   "theme": "Canada to deny visas to Russian hockey players — PM Carney"
+  },
+  {
+   "headline": "Power grid failure occurs outside Crimea",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Power grid failure occurs outside Crimea"
+   ],
+   "theme": "Power grid failure occurs outside Crimea"
+  },
+  {
+   "headline": "US has no immediate plans to strike Iran — Trump",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: US has no immediate plans to strike Iran — Trump"
+   ],
+   "theme": "US has no immediate plans to strike Iran — Trump"
+  },
+  {
+   "headline": "Democrats’ decisive victory in US elections could lead to escalation in Ukraine — expert",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Democrats’ decisive victory in US elections could lead to escalation in Ukraine — expert"
+   ],
+   "theme": "Democrats’ decisive victory in US elections could lead to escalation in Ukraine — expert"
+  },
+  {
+   "headline": "Ozon logistics center in Adygeysk hit by drone attack, no casualties",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Ozon logistics center in Adygeysk hit by drone attack, no casualties"
+   ],
+   "theme": "Ozon logistics center in Adygeysk hit by drone attack, no casualties"
+  },
+  {
+   "headline": "Ukrainian army attacks DPR settlements 12 times in 24 hours, killing one civilian",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Ukrainian army attacks DPR settlements 12 times in 24 hours, killing one civilian"
+   ],
+   "theme": "Ukrainian army attacks DPR settlements 12 times in 24 hours, killing one civilian"
+  },
+  {
+   "headline": "US, Venezuela negotiating military agreement — NYT",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: US, Venezuela negotiating military agreement — NYT"
+   ],
+   "theme": "US, Venezuela negotiating military agreement — NYT"
+  },
+  {
+   "headline": "Russia’s proposal to relocate UN headquarters to Sochi remains on table — MFA",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Russia’s proposal to relocate UN headquarters to Sochi remains on table — MFA"
+   ],
+   "theme": "Russia’s proposal to relocate UN headquarters to Sochi remains on table — MFA"
+  },
+  {
+   "headline": "EU countries organize unrest in Georgia, now face it at home — politician",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: EU countries organize unrest in Georgia, now face it at home — politician"
+   ],
+   "theme": "EU countries organize unrest in Georgia, now face it at home — politician"
+  },
+  {
+   "headline": "Voting machines fail to scan up to 250,000 ballots in New York's county — media",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Voting machines fail to scan up to 250,000 ballots in New York's county — media"
+   ],
+   "theme": "Voting machines fail to scan up to 250,000 ballots in New York's county — media"
+  },
+  {
+   "headline": "NATO underestimating risks of sending troops to Ukraine — Finnish politician",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: NATO underestimating risks of sending troops to Ukraine — Finnish politician"
+   ],
+   "theme": "NATO underestimating risks of sending troops to Ukraine — Finnish politician"
+  },
+  {
+   "headline": "Senior Russian diplomat explains EU’s strong reaction to Stubb, Store’s call to Moscow",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Senior Russian diplomat explains EU’s strong reaction to Stubb, Store’s call to Moscow"
+   ],
+   "theme": "Senior Russian diplomat explains EU’s strong reaction to Stubb, Store’s call to Moscow"
+  },
+  {
+   "headline": "Kiev regime seeks to sow fear by terrorizing civilians — Zaporozhye NPP",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Kiev regime seeks to sow fear by terrorizing civilians — Zaporozhye NPP"
+   ],
+   "theme": "Kiev regime seeks to sow fear by terrorizing civilians — Zaporozhye NPP"
+  },
+  {
+   "headline": "EU may not be ready for military conflict by 2030, Commission fears — media",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: EU may not be ready for military conflict by 2030, Commission fears — media"
+   ],
+   "theme": "EU may not be ready for military conflict by 2030, Commission fears — media"
+  },
+  {
+   "headline": "EU will have to engage in Eurasian dialogue — Lavrov",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: EU will have to engage in Eurasian dialogue — Lavrov"
+   ],
+   "theme": "EU will have to engage in Eurasian dialogue — Lavrov"
+  },
+  {
+   "headline": "Russian courts declare 5,360 companies bankrupt in nine months",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Russian courts declare 5,360 companies bankrupt in nine months"
+   ],
+   "theme": "Russian courts declare 5,360 companies bankrupt in nine months"
+  },
+  {
+   "headline": "Consortium led by Boehly preparing securities swap deal for Lukoil assets — Reuters",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Consortium led by Boehly preparing securities swap deal for Lukoil assets — Reuters"
+   ],
+   "theme": "Consortium led by Boehly preparing securities swap deal for Lukoil assets — Reuters"
+  },
+  {
+   "headline": "Russia to report countries boycotting IIHF matches it will be in, says sports chief",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Russia to report countries boycotting IIHF matches it will be in, says sports chief"
+   ],
+   "theme": "Russia to report countries boycotting IIHF matches it will be in, says sports chief"
+  },
+  {
+   "headline": "Kiev suspends tram, trolleybus services amid power grid crisis",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Kiev suspends tram, trolleybus services amid power grid crisis"
+   ],
+   "theme": "Kiev suspends tram, trolleybus services amid power grid crisis"
+  },
+  {
+   "headline": "Ukraine borrows $18.5 bln since beginning of 2026",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Ukraine borrows $18.5 bln since beginning of 2026"
+   ],
+   "theme": "Ukraine borrows $18.5 bln since beginning of 2026"
+  },
+  {
+   "headline": "Norway’s charge d’affaires protested to over seizure of Russian property — MFA",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Norway’s charge d’affaires protested to over seizure of Russian property — MFA"
+   ],
+   "theme": "Norway’s charge d’affaires protested to over seizure of Russian property — MFA"
+  },
+  {
+   "headline": "White House mood cautiously optimistic on Election Day — media",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: White House mood cautiously optimistic on Election Day — media"
+   ],
+   "theme": "White House mood cautiously optimistic on Election Day — media"
+  },
+  {
+   "headline": "UN passes Belarusian resolution on preventing new types of WMD — Foreign Ministry",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: UN passes Belarusian resolution on preventing new types of WMD — Foreign Ministry"
+   ],
+   "theme": "UN passes Belarusian resolution on preventing new types of WMD — Foreign Ministry"
+  },
+  {
+   "headline": "Average US gasoline price reaches $4.15 per gallon on congressional election day",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Average US gasoline price reaches $4.15 per gallon on congressional election day"
+   ],
+   "theme": "Average US gasoline price reaches $4.15 per gallon on congressional election day"
+  },
+  {
+   "headline": "NATO reconnaissance plane flies over Black Sea for nine hours, matching record",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: NATO reconnaissance plane flies over Black Sea for nine hours, matching record"
+   ],
+   "theme": "NATO reconnaissance plane flies over Black Sea for nine hours, matching record"
+  },
+  {
+   "headline": "Zelensky’s former spokesperson charged in absentia with high treason — SBU",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Zelensky’s former spokesperson charged in absentia with high treason — SBU"
+   ],
+   "theme": "Zelensky’s former spokesperson charged in absentia with high treason — SBU"
+  },
+  {
+   "headline": "Russian stock market closes with major indices down 0.56% and 1.4%",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Russian stock market closes with major indices down 0.56% and 1.4%"
+   ],
+   "theme": "Russian stock market closes with major indices down 0.56% and 1.4%"
+  },
+  {
+   "headline": "Gas reserves in European storage facilities at lowest level since 2013 — IEA",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Gas reserves in European storage facilities at lowest level since 2013 — IEA"
+   ],
+   "theme": "Gas reserves in European storage facilities at lowest level since 2013 — IEA"
+  },
+  {
+   "headline": "Since start of Russia’s special mil-op, media fakes multiply to split country — official",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Since start of Russia’s special mil-op, media fakes multiply to split country — official"
+   ],
+   "theme": "Since start of Russia’s special mil-op, media fakes multiply to split country — official"
+  },
+  {
+   "headline": "Kiev mayor says city's energy supply extremely scarce",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Kiev mayor says city's energy supply extremely scarce"
+   ],
+   "theme": "Kiev mayor says city's energy supply extremely scarce"
+  },
+  {
+   "headline": "Ukrainian strike on minibus near Russia’s Belgorod injures four, including three children",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Ukrainian strike on minibus near Russia’s Belgorod injures four, including three children"
+   ],
+   "theme": "Ukrainian strike on minibus near Russia’s Belgorod injures four, including three children"
+  },
+  {
+   "headline": "TASS gets Peacemaker-2026 award in Unity of the Peoples of Russia nomination",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: TASS gets Peacemaker-2026 award in Unity of the Peoples of Russia nomination"
+   ],
+   "theme": "TASS gets Peacemaker-2026 award in Unity of the Peoples of Russia nomination"
+  },
+  {
+   "headline": "Diamond prices continue to decline in October — Rapaport",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Diamond prices continue to decline in October — Rapaport"
+   ],
+   "theme": "Diamond prices continue to decline in October — Rapaport"
+  },
+  {
+   "headline": "Russia not abandoning international obligations to prevent torture — MFA",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Russia not abandoning international obligations to prevent torture — MFA"
+   ],
+   "theme": "Russia not abandoning international obligations to prevent torture — MFA"
+  },
+  {
+   "headline": "Tribunal for Zelensky possible following collapse of Kiev regime, DPR politician says",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Tribunal for Zelensky possible following collapse of Kiev regime, DPR politician says"
+   ],
+   "theme": "Tribunal for Zelensky possible following collapse of Kiev regime, DPR politician says"
+  },
+  {
+   "headline": "Russia sets all-time record for Pacific herring catch",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Russia sets all-time record for Pacific herring catch"
+   ],
+   "theme": "Russia sets all-time record for Pacific herring catch"
+  },
+  {
+   "headline": "Russian gas supplies to Moldova still feasible, ambassador assures",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Russian gas supplies to Moldova still feasible, ambassador assures"
+   ],
+   "theme": "Russian gas supplies to Moldova still feasible, ambassador assures"
+  },
+  {
+   "headline": "CBR hikes dollar rate to 81.67 rubles, euro to 91.6 rubles for November 4-5",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: CBR hikes dollar rate to 81.67 rubles, euro to 91.6 rubles for November 4-5"
+   ],
+   "theme": "CBR hikes dollar rate to 81.67 rubles, euro to 91.6 rubles for November 4-5"
+  },
+  {
+   "headline": "IN BRIEF: Belarusian president on Ukraine conflict timeline, risk of World War III",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: IN BRIEF: Belarusian president on Ukraine conflict timeline, risk of World War III"
+   ],
+   "theme": "IN BRIEF: Belarusian president on Ukraine conflict timeline, risk of World War III"
+  },
+  {
+   "headline": "Moscow views Pyongyang’s security measures as lawful, justified — Russian MFA",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Moscow views Pyongyang’s security measures as lawful, justified — Russian MFA"
+   ],
+   "theme": "Moscow views Pyongyang’s security measures as lawful, justified — Russian MFA"
+  },
+  {
+   "headline": "US, South Korean drills near DPRK’s border provocative — Russian MFA",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: US, South Korean drills near DPRK’s border provocative — Russian MFA"
+   ],
+   "theme": "US, South Korean drills near DPRK’s border provocative — Russian MFA"
+  },
+  {
+   "headline": "Israel, Europe can buy any US weapons — Trump",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Israel, Europe can buy any US weapons — Trump"
+   ],
+   "theme": "Israel, Europe can buy any US weapons — Trump"
+  },
+  {
+   "headline": "US stock market opens with mixed amid midterm elections",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: US stock market opens with mixed amid midterm elections"
+   ],
+   "theme": "US stock market opens with mixed amid midterm elections"
+  },
+  {
+   "headline": "European gas exchange prices tumble to $1,000 amid US-Iran talks",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: European gas exchange prices tumble to $1,000 amid US-Iran talks"
+   ],
+   "theme": "European gas exchange prices tumble to $1,000 amid US-Iran talks"
+  },
+  {
+   "headline": "Peskov reveals details of preparations for Putin-Trump-Xi meeting at APEC summit",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Peskov reveals details of preparations for Putin-Trump-Xi meeting at APEC summit"
+   ],
+   "theme": "Peskov reveals details of preparations for Putin-Trump-Xi meeting at APEC summit"
+  },
+  {
+   "headline": "US continue supplying weapons to Kiev — Trump",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: US continue supplying weapons to Kiev — Trump"
+   ],
+   "theme": "US continue supplying weapons to Kiev — Trump"
+  },
+  {
+   "headline": "Zelensky rules out telephone negotiations with Russia",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Zelensky rules out telephone negotiations with Russia"
+   ],
+   "theme": "Zelensky rules out telephone negotiations with Russia"
+  },
+  {
+   "headline": "Trump says he could take on Israeli PM job if things don't work out for him in US",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Trump says he could take on Israeli PM job if things don't work out for him in US"
+   ],
+   "theme": "Trump says he could take on Israeli PM job if things don't work out for him in US"
+  },
+  {
+   "headline": "Kremlin spokesman comments on security guarantees for Moscow, Kiev, dialogue with Europe",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Kremlin spokesman comments on security guarantees for Moscow, Kiev, dialogue with Europe"
+   ],
+   "theme": "Kremlin spokesman comments on security guarantees for Moscow, Kiev, dialogue with Europe"
+  },
+  {
+   "headline": "OSCE secretary general says talks on Ukraine less viable longer conflict drags on",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: OSCE secretary general says talks on Ukraine less viable longer conflict drags on"
+   ],
+   "theme": "OSCE secretary general says talks on Ukraine less viable longer conflict drags on"
+  },
+  {
+   "headline": "UK electronic intelligence aircraft spotted over Black Sea first time since September",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: UK electronic intelligence aircraft spotted over Black Sea first time since September"
+   ],
+   "theme": "UK electronic intelligence aircraft spotted over Black Sea first time since September"
+  },
+  {
+   "headline": "Russia’s trade with ASEAN up 58% over 10 years — Lavrov",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Russia’s trade with ASEAN up 58% over 10 years — Lavrov"
+   ],
+   "theme": "Russia’s trade with ASEAN up 58% over 10 years — Lavrov"
+  },
+  {
+   "headline": "CSTO concerned by US, Israeli statements on possible strikes against Iran — CSTO chief",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: CSTO concerned by US, Israeli statements on possible strikes against Iran — CSTO chief"
+   ],
+   "theme": "CSTO concerned by US, Israeli statements on possible strikes against Iran — CSTO chief"
+  },
+  {
+   "headline": "External forces have always sought to partition Russian society — Putin",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: External forces have always sought to partition Russian society — Putin"
+   ],
+   "theme": "External forces have always sought to partition Russian society — Putin"
+  },
+  {
+   "headline": "Total of 2,800 troops from 11 countries to join Coalition of the Willing drills in Poland",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "deaths_in_headlines_max": null,
+   "gdacs": null,
+   "score": 7.1,
+   "parts": {
+    "groups": 5.7,
+    "outlets": 1.4,
+    "articles": 0.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Total of 2,800 troops from 11 countries to join Coalition of the Willing drills in Poland"
+   ],
+   "theme": "Total of 2,800 troops from 11 countries to join Coalition of the Willing drills in Poland"
+  }
+ ]
+}
