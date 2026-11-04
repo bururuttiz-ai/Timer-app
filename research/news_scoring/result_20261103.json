@@ -1,0 +1,1143 @@
+{
+ "day": "20261103",
+ "weights": {
+  "spread_domains": 30,
+  "spread_langs": 15,
+  "spike": 15,
+  "views": 10,
+  "damage": 25,
+  "japan": 5
+ },
+ "ranked": [
+  {
+   "src": "wiki-en",
+   "title": "Abdul_El-Sayed",
+   "en_title": "Abdul_El-Sayed",
+   "ja_title": null,
+   "views_d1_en": 271285,
+   "views_d0_en": 243340,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"Abdul El-Sayed\"",
+   "spike_ratio": 1.11,
+   "score_parts": {
+    "spread_domains": 15.4,
+    "spread_langs": 1.5,
+    "spike": 0.6,
+    "views": 9.1,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 26.5,
+   "ent_share": 0.05,
+   "theme": "Abdul_El-Sayed",
+   "gdelt": {
+    "n_articles": 19,
+    "n_domains": 16,
+    "n_langs": 1,
+    "n_countries": 3,
+    "n_japan_src": 0,
+    "capped": false,
+    "sample": [
+     "Democrats divide widens over support for Israel",
+     "Democrats divide widens over support for Israel",
+     "Democrats divide widens over support for Israel"
+    ]
+   }
+  },
+  {
+   "src": "gdacs",
+   "title": "Tropical Cyclone MURASU-26",
+   "eventname": "MURASU-26",
+   "type": "TC",
+   "alert": 3,
+   "country": "India",
+   "severity": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)",
+   "from": "2026-11-01T00:00:00",
+   "to": "2026-11-03T06:00:00",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001346&episodeid=10&eventtype=TC",
+   "gdelt_q": "\"cyclone Murasu-26\"",
+   "spike_ratio": null,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 0,
+    "views": 0,
+    "damage": 25.0,
+    "japan": 0
+   },
+   "score": 25.0,
+   "theme": "Tropical Cyclone MURASU-26"
+  },
+  {
+   "src": "wiki-en",
+   "title": "Jesús_de_Miguel",
+   "en_title": "Jesús_de_Miguel",
+   "ja_title": null,
+   "views_d1_en": 585060,
+   "views_d0_en": null,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"Jesús de Miguel\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 75.91,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 9.6,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 24.6,
+   "theme": "Jesús_de_Miguel"
+  },
+  {
+   "src": "wiki-en",
+   "title": "Jesús_Owono",
+   "en_title": "Jesús_Owono",
+   "ja_title": null,
+   "views_d1_en": 297789,
+   "views_d0_en": null,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"Jesús Owono\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 38.64,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 9.1,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 24.1,
+   "theme": "Jesús_Owono"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "寺西一浩",
+   "en_title": null,
+   "ja_title": "寺西一浩",
+   "views_d1_ja": 85755,
+   "views_d0_ja": 4095,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"寺西一浩\"",
+   "spike_ratio": 20.94,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 8.2,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 23.2,
+   "theme": "寺西一浩"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "山田孝之",
+   "en_title": null,
+   "ja_title": "山田孝之",
+   "views_d1_ja": 53433,
+   "views_d0_ja": 3305,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"山田孝之\"",
+   "spike_ratio": 16.17,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 7.9,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 22.9,
+   "theme": "山田孝之"
+  },
+  {
+   "src": "wiki-en",
+   "title": "Jeffery_Simmons",
+   "en_title": "Jeffery_Simmons",
+   "ja_title": null,
+   "views_d1_en": 111232,
+   "views_d0_en": null,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"Jeffery Simmons\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 14.43,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 14.4,
+    "views": 8.4,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 22.9,
+   "theme": "Jeffery_Simmons"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "吉永秀平",
+   "en_title": null,
+   "ja_title": "吉永秀平",
+   "views_d1_ja": 42535,
+   "views_d0_ja": null,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"吉永秀平\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 27.11,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 7.7,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 22.7,
+   "theme": "吉永秀平"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "春本由香",
+   "en_title": null,
+   "ja_title": "春本由香",
+   "views_d1_ja": 31094,
+   "views_d0_ja": null,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"春本由香\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 19.82,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 7.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 22.5,
+   "theme": "春本由香"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "鳥山明",
+   "en_title": null,
+   "ja_title": "鳥山明",
+   "views_d1_ja": 30495,
+   "views_d0_ja": null,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"鳥山明\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 19.44,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 7.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 22.5,
+   "theme": "鳥山明"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "大政凛",
+   "en_title": null,
+   "ja_title": "大政凛",
+   "views_d1_ja": 28202,
+   "views_d0_ja": null,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"大政凛\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 17.97,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 7.4,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 22.4,
+   "theme": "大政凛"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "倉本聰",
+   "en_title": null,
+   "ja_title": "倉本聰",
+   "views_d1_ja": 25951,
+   "views_d0_ja": null,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"倉本聰\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 16.54,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 7.4,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 22.4,
+   "theme": "倉本聰"
+  },
+  {
+   "src": "wiki-en",
+   "title": "David_Walliams",
+   "en_title": "David_Walliams",
+   "ja_title": null,
+   "views_d1_en": 110365,
+   "views_d0_en": 10910,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"David Walliams\"",
+   "spike_ratio": 10.12,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 12.5,
+    "views": 8.4,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 20.9,
+   "theme": "David_Walliams"
+  },
+  {
+   "src": "wiki-en",
+   "title": "2026_United_States_elections",
+   "en_title": "2026_United_States_elections",
+   "ja_title": null,
+   "views_d1_en": 455194,
+   "views_d0_en": 201102,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"United States elections\"",
+   "spike_ratio": 2.26,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 4.4,
+    "views": 9.4,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 13.8,
+   "theme": "2026_United_States_elections"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "ゴジラ-0.0",
+   "en_title": null,
+   "ja_title": "ゴジラ-0.0",
+   "views_d1_ja": 33376,
+   "views_d0_ja": 11001,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"ゴジラ-0.0\"",
+   "spike_ratio": 3.03,
+   "score_parts": {
+    "spread_domains": 0.0,
+    "spread_langs": 0.0,
+    "spike": 6.0,
+    "views": 7.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 13.5,
+   "theme": "ゴジラ-0.0",
+   "gdelt": {
+    "n_articles": 0,
+    "n_domains": 0,
+    "n_langs": 0,
+    "n_countries": 0,
+    "n_japan_src": 0,
+    "capped": false,
+    "sample": []
+   }
+  },
+  {
+   "src": "wiki-en",
+   "title": "United_States_midterm_election",
+   "en_title": "United_States_midterm_election",
+   "ja_title": null,
+   "views_d1_en": 244478,
+   "views_d0_en": 131229,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"United States midterm election\"",
+   "spike_ratio": 1.86,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 3.4,
+    "views": 9.0,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 12.3,
+   "theme": "2026_United_States_elections"
+  },
+  {
+   "src": "wiki-en",
+   "title": "James_Talarico",
+   "en_title": "James_Talarico",
+   "ja_title": null,
+   "views_d1_en": 105766,
+   "views_d0_en": 62655,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"James Talarico\"",
+   "spike_ratio": 1.69,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 2.8,
+    "views": 8.4,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 11.2,
+   "theme": "James_Talarico"
+  },
+  {
+   "src": "wiki-en",
+   "title": "Haley_Stevens",
+   "en_title": "Haley_Stevens",
+   "ja_title": null,
+   "views_d1_en": 208194,
+   "views_d0_en": 548345,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"Haley Stevens\"",
+   "spike_ratio": 0.38,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 0.0,
+    "views": 8.9,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 8.9,
+   "theme": "Haley_Stevens"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "熊谷正寿",
+   "en_title": null,
+   "ja_title": "熊谷正寿",
+   "views_d1_ja": 159605,
+   "views_d0_ja": 385358,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"熊谷正寿\"",
+   "spike_ratio": 0.41,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 0.0,
+    "views": 8.7,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 8.7,
+   "theme": "熊谷正寿"
+  },
+  {
+   "src": "wiki-en",
+   "title": "Karl_Bushby",
+   "en_title": "Karl_Bushby",
+   "ja_title": null,
+   "views_d1_en": 135687,
+   "views_d0_en": 147561,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"Karl Bushby\"",
+   "spike_ratio": 0.92,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 0.0,
+    "views": 8.6,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 8.6,
+   "theme": "Karl_Bushby"
+  },
+  {
+   "src": "wiki-en",
+   "title": "2026_Palm_Beach_County_Learjet_60_crash",
+   "en_title": "2026_Palm_Beach_County_Learjet_60_crash",
+   "ja_title": null,
+   "views_d1_en": 132447,
+   "views_d0_en": 220959,
+   "d0_floor_en": 7707,
+   "gdelt_q": "Palm Beach County Learjet crash",
+   "spike_ratio": 0.6,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 0.0,
+    "views": 8.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 8.5,
+   "theme": "2026_Palm_Beach_County_Learjet_60_crash"
+  },
+  {
+   "src": "wiki-en",
+   "title": "Learjet_60",
+   "en_title": "Learjet_60",
+   "ja_title": null,
+   "views_d1_en": 121648,
+   "views_d0_en": 263003,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"Learjet 60\"",
+   "spike_ratio": 0.46,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 0.0,
+    "views": 8.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 8.5,
+   "theme": "Learjet_60"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "宇野千代",
+   "en_title": null,
+   "ja_title": "宇野千代",
+   "views_d1_ja": 86179,
+   "views_d0_ja": 86881,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"宇野千代\"",
+   "spike_ratio": 0.99,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 0.0,
+    "views": 8.2,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 8.2,
+   "theme": "宇野千代"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "GMOインターネットグループ",
+   "en_title": null,
+   "ja_title": "GMOインターネットグループ",
+   "views_d1_ja": 39901,
+   "views_d0_ja": 97220,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"GMOインターネットグループ\"",
+   "spike_ratio": 0.41,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 0.0,
+    "views": 7.7,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 7.7,
+   "theme": "GMOインターネットグループ"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "明治大学法学部大量留年事件",
+   "en_title": null,
+   "ja_title": "明治大学法学部大量留年事件",
+   "views_d1_ja": 27126,
+   "views_d0_ja": 85394,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"明治大学法学部大量留年事件\"",
+   "spike_ratio": 0.32,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 0.0,
+    "views": 7.4,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 7.4,
+   "theme": "明治大学法学部大量留年事件"
+  }
+ ],
+ "top10": [
+  {
+   "src": "wiki-en",
+   "title": "Abdul_El-Sayed",
+   "en_title": "Abdul_El-Sayed",
+   "ja_title": null,
+   "views_d1_en": 271285,
+   "views_d0_en": 243340,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"Abdul El-Sayed\"",
+   "spike_ratio": 1.11,
+   "score_parts": {
+    "spread_domains": 15.4,
+    "spread_langs": 1.5,
+    "spike": 0.6,
+    "views": 9.1,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 26.5,
+   "ent_share": 0.05,
+   "theme": "Abdul_El-Sayed",
+   "gdelt": {
+    "n_articles": 19,
+    "n_domains": 16,
+    "n_langs": 1,
+    "n_countries": 3,
+    "n_japan_src": 0,
+    "capped": false,
+    "sample": [
+     "Democrats divide widens over support for Israel",
+     "Democrats divide widens over support for Israel",
+     "Democrats divide widens over support for Israel"
+    ]
+   }
+  },
+  {
+   "src": "gdacs",
+   "title": "Tropical Cyclone MURASU-26",
+   "eventname": "MURASU-26",
+   "type": "TC",
+   "alert": 3,
+   "country": "India",
+   "severity": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)",
+   "from": "2026-11-01T00:00:00",
+   "to": "2026-11-03T06:00:00",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001346&episodeid=10&eventtype=TC",
+   "gdelt_q": "\"cyclone Murasu-26\"",
+   "spike_ratio": null,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 0,
+    "views": 0,
+    "damage": 25.0,
+    "japan": 0
+   },
+   "score": 25.0,
+   "theme": "Tropical Cyclone MURASU-26"
+  },
+  {
+   "src": "wiki-en",
+   "title": "Jesús_de_Miguel",
+   "en_title": "Jesús_de_Miguel",
+   "ja_title": null,
+   "views_d1_en": 585060,
+   "views_d0_en": null,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"Jesús de Miguel\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 75.91,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 9.6,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 24.6,
+   "theme": "Jesús_de_Miguel"
+  },
+  {
+   "src": "wiki-en",
+   "title": "Jesús_Owono",
+   "en_title": "Jesús_Owono",
+   "ja_title": null,
+   "views_d1_en": 297789,
+   "views_d0_en": null,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"Jesús Owono\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 38.64,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 9.1,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 24.1,
+   "theme": "Jesús_Owono"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "寺西一浩",
+   "en_title": null,
+   "ja_title": "寺西一浩",
+   "views_d1_ja": 85755,
+   "views_d0_ja": 4095,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"寺西一浩\"",
+   "spike_ratio": 20.94,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 8.2,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 23.2,
+   "theme": "寺西一浩"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "山田孝之",
+   "en_title": null,
+   "ja_title": "山田孝之",
+   "views_d1_ja": 53433,
+   "views_d0_ja": 3305,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"山田孝之\"",
+   "spike_ratio": 16.17,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 7.9,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 22.9,
+   "theme": "山田孝之"
+  },
+  {
+   "src": "wiki-en",
+   "title": "Jeffery_Simmons",
+   "en_title": "Jeffery_Simmons",
+   "ja_title": null,
+   "views_d1_en": 111232,
+   "views_d0_en": null,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"Jeffery Simmons\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 14.43,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 14.4,
+    "views": 8.4,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 22.9,
+   "theme": "Jeffery_Simmons"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "吉永秀平",
+   "en_title": null,
+   "ja_title": "吉永秀平",
+   "views_d1_ja": 42535,
+   "views_d0_ja": null,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"吉永秀平\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 27.11,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 7.7,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 22.7,
+   "theme": "吉永秀平"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "春本由香",
+   "en_title": null,
+   "ja_title": "春本由香",
+   "views_d1_ja": 31094,
+   "views_d0_ja": null,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"春本由香\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 19.82,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 7.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 22.5,
+   "theme": "春本由香"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "鳥山明",
+   "en_title": null,
+   "ja_title": "鳥山明",
+   "views_d1_ja": 30495,
+   "views_d0_ja": null,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"鳥山明\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 19.44,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 7.5,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 22.5,
+   "theme": "鳥山明"
+  }
+ ],
+ "final5": [
+  {
+   "src": "wiki-en",
+   "title": "Abdul_El-Sayed",
+   "en_title": "Abdul_El-Sayed",
+   "ja_title": null,
+   "views_d1_en": 271285,
+   "views_d0_en": 243340,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"Abdul El-Sayed\"",
+   "spike_ratio": 1.11,
+   "score_parts": {
+    "spread_domains": 15.4,
+    "spread_langs": 1.5,
+    "spike": 0.6,
+    "views": 9.1,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 26.5,
+   "ent_share": 0.05,
+   "theme": "Abdul_El-Sayed",
+   "gdelt": {
+    "n_articles": 19,
+    "n_domains": 16,
+    "n_langs": 1,
+    "n_countries": 3,
+    "n_japan_src": 0,
+    "capped": false,
+    "sample": [
+     "Democrats divide widens over support for Israel",
+     "Democrats divide widens over support for Israel",
+     "Democrats divide widens over support for Israel"
+    ]
+   }
+  },
+  {
+   "src": "gdacs",
+   "title": "Tropical Cyclone MURASU-26",
+   "eventname": "MURASU-26",
+   "type": "TC",
+   "alert": 3,
+   "country": "India",
+   "severity": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)",
+   "from": "2026-11-01T00:00:00",
+   "to": "2026-11-03T06:00:00",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001346&episodeid=10&eventtype=TC",
+   "gdelt_q": "\"cyclone Murasu-26\"",
+   "spike_ratio": null,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 0,
+    "views": 0,
+    "damage": 25.0,
+    "japan": 0
+   },
+   "score": 25.0,
+   "theme": "Tropical Cyclone MURASU-26"
+  },
+  {
+   "src": "wiki-en",
+   "title": "Jesús_de_Miguel",
+   "en_title": "Jesús_de_Miguel",
+   "ja_title": null,
+   "views_d1_en": 585060,
+   "views_d0_en": null,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"Jesús de Miguel\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 75.91,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 9.6,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 24.6,
+   "theme": "Jesús_de_Miguel"
+  },
+  {
+   "src": "wiki-en",
+   "title": "Jesús_Owono",
+   "en_title": "Jesús_Owono",
+   "ja_title": null,
+   "views_d1_en": 297789,
+   "views_d0_en": null,
+   "d0_floor_en": 7707,
+   "gdelt_q": "\"Jesús Owono\"",
+   "spike_is_lower_bound": true,
+   "spike_ratio": 38.64,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 9.1,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 24.1,
+   "theme": "Jesús_Owono"
+  },
+  {
+   "src": "wiki-ja",
+   "title": "寺西一浩",
+   "en_title": null,
+   "ja_title": "寺西一浩",
+   "views_d1_ja": 85755,
+   "views_d0_ja": 4095,
+   "d0_floor_ja": 1569,
+   "gdelt_q": "\"寺西一浩\"",
+   "spike_ratio": 20.94,
+   "score_parts": {
+    "spread_domains": 0,
+    "spread_langs": 0,
+    "spike": 15,
+    "views": 8.2,
+    "damage": 0,
+    "japan": 0
+   },
+   "score": 23.2,
+   "theme": "寺西一浩"
+  }
+ ],
+ "excluded": [
+  {
+   "wiki": "ja",
+   "title": "超特急_(音楽グループ)",
+   "views": 19207,
+   "category": "音楽",
+   "by": "title"
+  },
+  {
+   "wiki": "ja",
+   "title": "VIVANTの登場人物",
+   "views": 11935,
+   "category": "芸能",
+   "by": "title"
+  },
+  {
+   "wiki": "ja",
+   "title": "ゴジラ映画作品の一覧",
+   "views": 10843,
+   "category": "雑音",
+   "by": "title"
+  },
+  {
+   "wiki": "ja",
+   "title": "K_(&TEAM)",
+   "views": 9887,
+   "category": "音楽",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": ".xxx",
+   "views": 255014,
+   "category": "雑音",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "Deaths_in_2026",
+   "views": 140654,
+   "category": "雑音",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "Dancing_with_the_Stars_(American_TV_series)_season_35",
+   "views": 135810,
+   "category": "芸能",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "ChatGPT",
+   "views": 117118,
+   "category": "雑音",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": ".xyz",
+   "views": 104155,
+   "category": "雑音",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "XNXX",
+   "views": 92646,
+   "category": "雑音",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "Archive_of_Our_Own",
+   "views": 85012,
+   "category": "雑音",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "CD_Tenerife",
+   "views": 70752,
+   "category": "スポーツ",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "Resident_Evil_(2026_film)",
+   "views": 61374,
+   "category": "芸能",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "Clayface_(film)",
+   "views": 56783,
+   "category": "芸能",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "Wildwood_(film)",
+   "views": 56175,
+   "category": "芸能",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "XXXX_(beer)",
+   "views": 51094,
+   "category": "雑音",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "XXX_(2002_film)",
+   "views": 44596,
+   "category": "芸能",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "YouTube",
+   "views": 41192,
+   "category": "雑音",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "Anna's_Archive",
+   "views": 39386,
+   "category": "雑音",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "Wicker_(film)",
+   "views": 38913,
+   "category": "芸能",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "FC_Andorra",
+   "views": 38451,
+   "category": "スポーツ",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "Primetime_(film)",
+   "views": 38197,
+   "category": "芸能",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "Obsession_(2025_film)",
+   "views": 37467,
+   "category": "芸能",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "Jack_Campbell_(American_football)",
+   "views": 37186,
+   "category": "スポーツ",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "Verity_(film)",
+   "views": 36047,
+   "category": "芸能",
+   "by": "title"
+  },
+  {
+   "wiki": "en",
+   "title": "2026_Formula_One_World_Championship",
+   "views": 35585,
+   "category": "スポーツ",
+   "by": "title"
+  }
+ ],
+ "log": [
+  "HTTP 404 https://www.gdacs.org/gdacsapi/api/events/geteventlist/MAP?eventtype=VO&alertlevel=Orange;Red",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22%E7%86%8A%E8%B0%B7%E6%AD%A3%E5%AF%BF%22&mode=artlist&maxrecords=250",
+  "HTTP 429 https://api.gdeltproject.org/api/v2/doc/doc?query=%22%E5%AE%87%E9%87%8E%E5%8D%83%E4%BB%A3%22&mode=artlist&maxrecords=250",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22%E5%AF%BA%E8%A5%BF%E4%B8%80%E6%B5%A9%22&mode=artlist&maxrecords=250",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22%E5%B1%B1%E7%94%B0%E5%AD%9D%E4%B9%8B%22&mode=artlist&maxrecords=250",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22%E5%90%89%E6%B0%B8%E7%A7%80%E5%B9%B3%22&mode=artlist&maxrecords=250",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22GMO%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%",
+  "GDELT non-JSON for '\"春本由香\"': b'The specified phrase is too short.\\n'",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22%E9%B3%A5%E5%B1%B1%E6%98%8E%22&mode=artlist&maxrecords=250&format=j",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22%E5%A4%A7%E6%94%BF%E5%87%9B%22&mode=artlist&maxrecords=250&format=j",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6%E6%B3%95%E5%AD%A6%E9%83%A8%E5%",
+  "HTTP 429 https://api.gdeltproject.org/api/v2/doc/doc?query=%22%E5%80%89%E6%9C%AC%E8%81%B0%22&mode=artlist&maxrecords=250&format=j",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22Jes%C3%BAs+de+Miguel%22&mode=artlist&maxrecords=250&format=json&tim",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22United+States+elections%22&mode=artlist&maxrecords=250&format=json&",
+  "HTTP 429 https://api.gdeltproject.org/api/v2/doc/doc?query=%22Jes%C3%BAs+Owono%22&mode=artlist&maxrecords=250&format=json&timespa",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22United+States+midterm+election%22&mode=artlist&maxrecords=250&forma",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22Haley+Stevens%22&mode=artlist&maxrecords=250&format=json&timespan=2",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22Karl+Bushby%22&mode=artlist&maxrecords=250&format=json&timespan=24h",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=Palm+Beach+County+Learjet+crash&mode=artlist&maxrecords=250&format=jso",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22Learjet+60%22&mode=artlist&maxrecords=250&format=json&timespan=24h",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22Jeffery+Simmons%22&mode=artlist&maxrecords=250&format=json&timespan",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22David+Walliams%22&mode=artlist&maxrecords=250&format=json&timespan=",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22James+Talarico%22&mode=artlist&maxrecords=250&format=json&timespan=",
+  "ERR URLError https://api.gdeltproject.org/api/v2/doc/doc?query=%22cyclone+Murasu-26%22&mode=artlist&maxrecords=250&format=json&timesp"
+ ]
+}
