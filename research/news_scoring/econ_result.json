@@ -1,0 +1,497 @@
+{
+ "generated": "2026-11-04T14:53:44.940691+00:00",
+ "weights": {
+  "move": 40,
+  "spread": 25,
+  "event": 15,
+  "japan": 10,
+  "headlines": 10
+ },
+ "meetings_recent": [],
+ "meetings_upcoming": [],
+ "ranked": [
+  {
+   "item": "人民元",
+   "kind": "市場",
+   "moves": [
+    {
+     "label": "ドル人民元(ECB換算)",
+     "date": "2026-11-03",
+     "value": 6.6723,
+     "prev": 6.6483,
+     "change": 0.362,
+     "unit": "%",
+     "z": 6.51,
+     "stale": false
+    }
+   ],
+   "z_max": 6.51,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "headlines": [
+    "SCMP: Chinese exporters see respite as Beijing curbs yuan rise amid looming record surplus"
+   ],
+   "parts": {
+    "move": 40,
+    "spread": 4.2,
+    "event": 0,
+    "japan": 0,
+    "headlines": 1.2
+   },
+   "score": 45.4
+  },
+  {
+   "item": "Trump Media shares rise by over 5% amid US midterm elections",
+   "kind": "見出し",
+   "moves": [],
+   "groups": [
+    "アジア",
+    "ロシア国営",
+    "欧州大陸",
+    "米国・リベラル",
+    "英国"
+   ],
+   "outlets": [
+    "France24",
+    "Guardian",
+    "NYT",
+    "SCMP",
+    "TASS",
+    "TimesOfIndia"
+   ],
+   "headlines": [
+    "NYT: The Business Fallout From a Blue Wave",
+    "NYT: Trump Is Watching Fox News, and He Is Not Thrilled",
+    "Guardian: Dollar falls while gold and US Treasury bonds rally as markets react to Democrats’ midterm election victory – business live",
+    "Guardian: US dollar slides after Democrats’ midterm election win as growth fears rise",
+    "France24: Markets react with caution to Democrats' victory in US midterms",
+    "France24: Trump's tariffs hitting US small businesses"
+   ],
+   "parts": {
+    "move": 0,
+    "spread": 20.8,
+    "event": 0,
+    "japan": 0,
+    "headlines": 10
+   },
+   "score": 30.8
+  },
+  {
+   "item": "ドル相場(対ユーロ)",
+   "kind": "市場",
+   "moves": [
+    {
+     "label": "ユーロドル",
+     "date": "2026-11-03",
+     "value": 1.1179,
+     "prev": 1.1216,
+     "change": -0.33,
+     "unit": "%",
+     "z": -1.16,
+     "stale": false
+    }
+   ],
+   "z_max": 1.16,
+   "groups": [
+    "ロシア国営",
+    "英国"
+   ],
+   "outlets": [
+    "Guardian",
+    "TASS"
+   ],
+   "headlines": [
+    "Guardian: Dollar falls while gold and US Treasury bonds rally as markets react to Democrats’ midterm election victory – business live",
+    "Guardian: US dollar slides after Democrats’ midterm election win as growth fears rise",
+    "TASS: CBR hikes dollar rate to 81.67 rubles, euro to 91.6 rubles for November 4-5"
+   ],
+   "parts": {
+    "move": 15.5,
+    "spread": 8.3,
+    "event": 0,
+    "japan": 0,
+    "headlines": 3.8
+   },
+   "score": 27.6
+  },
+  {
+   "item": "日本株",
+   "kind": "市場",
+   "moves": [
+    {
+     "label": "日経平均",
+     "date": "2026-11-04",
+     "value": 62188.63,
+     "prev": 63081.86,
+     "change": -1.416,
+     "unit": "%",
+     "z": -0.91,
+     "stale": false
+    }
+   ],
+   "z_max": 0.91,
+   "groups": [],
+   "outlets": [],
+   "headlines": [],
+   "parts": {
+    "move": 12.1,
+    "spread": 0.0,
+    "event": 0,
+    "japan": 10,
+    "headlines": 0.0
+   },
+   "score": 22.1
+  },
+  {
+   "item": "ドル円",
+   "kind": "市場",
+   "moves": [
+    {
+     "label": "ドル円(ECB換算)",
+     "date": "2026-11-03",
+     "value": 158.2879,
+     "prev": 157.8994,
+     "change": 0.246,
+     "unit": "%",
+     "z": 0.52,
+     "stale": false
+    }
+   ],
+   "z_max": 0.52,
+   "groups": [],
+   "outlets": [],
+   "headlines": [],
+   "parts": {
+    "move": 6.9,
+    "spread": 0.0,
+    "event": 0,
+    "japan": 10,
+    "headlines": 0.0
+   },
+   "score": 16.9
+  },
+  {
+   "item": "米国株",
+   "kind": "市場",
+   "moves": [
+    {
+     "label": "ダウ平均",
+     "date": "2026-11-03",
+     "value": 51786.72,
+     "prev": 51983.98,
+     "change": -0.379,
+     "unit": "%",
+     "z": -0.61,
+     "stale": false
+    },
+    {
+     "label": "ナスダック総合",
+     "date": "2026-11-03",
+     "value": 25372.01,
+     "prev": 25164.36,
+     "change": 0.825,
+     "unit": "%",
+     "z": 0.82,
+     "stale": false
+    },
+    {
+     "label": "S&P500",
+     "date": "2026-11-02",
+     "value": 7541.4,
+     "prev": 7580.07,
+     "change": -0.51,
+     "unit": "%",
+     "z": -0.81,
+     "stale": false
+    }
+   ],
+   "z_max": 0.82,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "headlines": [
+    "NYT: How the Stock Market Is Reacting to the Midterm Elections"
+   ],
+   "parts": {
+    "move": 10.9,
+    "spread": 4.2,
+    "event": 0,
+    "japan": 0,
+    "headlines": 1.2
+   },
+   "score": 16.4
+  },
+  {
+   "item": "米国債利回り",
+   "kind": "市場",
+   "moves": [
+    {
+     "label": "米2年債",
+     "date": "2026-11-03",
+     "value": 4.61,
+     "prev": 4.59,
+     "change": 2.0,
+     "unit": "bp",
+     "z": 0.36,
+     "stale": false
+    },
+    {
+     "label": "米10年債",
+     "date": "2026-11-03",
+     "value": 4.95,
+     "prev": 4.91,
+     "change": 4.0,
+     "unit": "bp",
+     "z": 0.77,
+     "stale": false
+    }
+   ],
+   "z_max": 0.77,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "headlines": [
+    "Guardian: Dollar falls while gold and US Treasury bonds rally as markets react to Democrats’ midterm election victory – business live"
+   ],
+   "parts": {
+    "move": 10.3,
+    "spread": 4.2,
+    "event": 0,
+    "japan": 0,
+    "headlines": 1.2
+   },
+   "score": 15.7
+  },
+  {
+   "item": "リスク指標",
+   "kind": "市場",
+   "moves": [
+    {
+     "label": "VIX",
+     "date": "2026-11-03",
+     "value": 20.83,
+     "prev": 21.15,
+     "change": -0.32,
+     "unit": "pt",
+     "z": -0.31,
+     "stale": false
+    },
+    {
+     "label": "米ハイイールド債スプレッド",
+     "date": "2026-11-03",
+     "value": 3.4,
+     "prev": 3.43,
+     "change": -3.0,
+     "unit": "bp",
+     "z": -0.5,
+     "stale": false
+    }
+   ],
+   "z_max": 0.5,
+   "groups": [],
+   "outlets": [],
+   "headlines": [],
+   "parts": {
+    "move": 6.7,
+    "spread": 0.0,
+    "event": 0,
+    "japan": 0,
+    "headlines": 0.0
+   },
+   "score": 6.7
+  },
+  {
+   "item": "原油",
+   "kind": "見出しのみ",
+   "moves": [],
+   "groups": [],
+   "outlets": [],
+   "headlines": [],
+   "parts": {
+    "move": 0,
+    "spread": 0.0,
+    "event": 0,
+    "japan": 0,
+    "headlines": 0.0
+   },
+   "score": 0.0
+  }
+ ],
+ "final5": [
+  {
+   "item": "人民元",
+   "kind": "市場",
+   "moves": [
+    {
+     "label": "ドル人民元(ECB換算)",
+     "date": "2026-11-03",
+     "value": 6.6723,
+     "prev": 6.6483,
+     "change": 0.362,
+     "unit": "%",
+     "z": 6.51,
+     "stale": false
+    }
+   ],
+   "z_max": 6.51,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "headlines": [
+    "SCMP: Chinese exporters see respite as Beijing curbs yuan rise amid looming record surplus"
+   ],
+   "parts": {
+    "move": 40,
+    "spread": 4.2,
+    "event": 0,
+    "japan": 0,
+    "headlines": 1.2
+   },
+   "score": 45.4
+  },
+  {
+   "item": "Trump Media shares rise by over 5% amid US midterm elections",
+   "kind": "見出し",
+   "moves": [],
+   "groups": [
+    "アジア",
+    "ロシア国営",
+    "欧州大陸",
+    "米国・リベラル",
+    "英国"
+   ],
+   "outlets": [
+    "France24",
+    "Guardian",
+    "NYT",
+    "SCMP",
+    "TASS",
+    "TimesOfIndia"
+   ],
+   "headlines": [
+    "NYT: The Business Fallout From a Blue Wave",
+    "NYT: Trump Is Watching Fox News, and He Is Not Thrilled",
+    "Guardian: Dollar falls while gold and US Treasury bonds rally as markets react to Democrats’ midterm election victory – business live",
+    "Guardian: US dollar slides after Democrats’ midterm election win as growth fears rise",
+    "France24: Markets react with caution to Democrats' victory in US midterms",
+    "France24: Trump's tariffs hitting US small businesses"
+   ],
+   "parts": {
+    "move": 0,
+    "spread": 20.8,
+    "event": 0,
+    "japan": 0,
+    "headlines": 10
+   },
+   "score": 30.8
+  },
+  {
+   "item": "ドル相場(対ユーロ)",
+   "kind": "市場",
+   "moves": [
+    {
+     "label": "ユーロドル",
+     "date": "2026-11-03",
+     "value": 1.1179,
+     "prev": 1.1216,
+     "change": -0.33,
+     "unit": "%",
+     "z": -1.16,
+     "stale": false
+    }
+   ],
+   "z_max": 1.16,
+   "groups": [
+    "ロシア国営",
+    "英国"
+   ],
+   "outlets": [
+    "Guardian",
+    "TASS"
+   ],
+   "headlines": [
+    "Guardian: Dollar falls while gold and US Treasury bonds rally as markets react to Democrats’ midterm election victory – business live",
+    "Guardian: US dollar slides after Democrats’ midterm election win as growth fears rise",
+    "TASS: CBR hikes dollar rate to 81.67 rubles, euro to 91.6 rubles for November 4-5"
+   ],
+   "parts": {
+    "move": 15.5,
+    "spread": 8.3,
+    "event": 0,
+    "japan": 0,
+    "headlines": 3.8
+   },
+   "score": 27.6
+  },
+  {
+   "item": "日本株",
+   "kind": "市場",
+   "moves": [
+    {
+     "label": "日経平均",
+     "date": "2026-11-04",
+     "value": 62188.63,
+     "prev": 63081.86,
+     "change": -1.416,
+     "unit": "%",
+     "z": -0.91,
+     "stale": false
+    }
+   ],
+   "z_max": 0.91,
+   "groups": [],
+   "outlets": [],
+   "headlines": [],
+   "parts": {
+    "move": 12.1,
+    "spread": 0.0,
+    "event": 0,
+    "japan": 10,
+    "headlines": 0.0
+   },
+   "score": 22.1
+  },
+  {
+   "item": "ドル円",
+   "kind": "市場",
+   "moves": [
+    {
+     "label": "ドル円(ECB換算)",
+     "date": "2026-11-03",
+     "value": 158.2879,
+     "prev": 157.8994,
+     "change": 0.246,
+     "unit": "%",
+     "z": 0.52,
+     "stale": false
+    }
+   ],
+   "z_max": 0.52,
+   "groups": [],
+   "outlets": [],
+   "headlines": [],
+   "parts": {
+    "move": 6.9,
+    "spread": 0.0,
+    "event": 0,
+    "japan": 10,
+    "headlines": 0.0
+   },
+   "score": 16.9
+  }
+ ],
+ "log": []
+}

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-04T14:27:08.582312+00:00",
+ "generated": "2026-11-04T14:40:29.538414+00:00",
  "window_hours": 24,
  "weights": {
   "groups": 45,
@@ -35,7 +35,7 @@
    "outlet": "BBC",
    "group": "英国",
    "items": 44,
-   "used": 13
+   "used": 12
   },
   {
    "outlet": "Guardian",
@@ -76,20 +76,20 @@
   {
    "outlet": "TASS",
    "group": "ロシア国営",
-   "items": 100,
-   "used": 16
+   "items": 96,
+   "used": 15
   }
  ],
  "disabled": {
   "米国・保守": "Fox Business(moxie.foxnews.com/.../business.xml)が HTTP 400、WSJ Markets は RSS 更新停止(最新 2025-01-27)",
   "日本": "NHK の RSS 更新停止(最新 2026-08-08)"
  },
- "n_articles": 97,
+ "n_articles": 95,
  "top10": [
   {
    "headline": "Trump Media shares rise by over 5% amid US midterm elections",
    "rep_outlet": "TASS",
-   "n_articles": 16,
+   "n_articles": 15,
    "n_outlets": 6,
    "n_groups": 5,
    "groups": [
@@ -129,18 +129,17 @@
     2.0
    ],
    "japan_terms": null,
-   "score": 71.5,
+   "score": 71.3,
    "parts": {
     "groups": 37.5,
     "outlets": 9.0,
-    "articles": 10,
+    "articles": 9.8,
     "macro": 15,
     "japan": 0
    },
    "titles": [
     "NYT: The Business Fallout From a Blue Wave",
     "NYT: Trump Is Watching Fox News, and He Is Not Thrilled",
-    "NYT: How The New York Times Is Covering the Midterm Elections",
     "Guardian: Dollar falls while gold and US Treasury bonds rally as markets react to Democrats’ midterm election victory – business live",
     "Guardian: US dollar slides after Democrats’ midterm election win as growth fears rise",
     "France24: Markets react with caution to Democrats' victory in US midterms",
@@ -149,7 +148,8 @@
     "SCMP: Trump suffers midterms trouncing weeks before Xi meeting",
     "TimesOfIndia: How does Trump's defeat in US midterms impact Indian stock market? Explained",
     "TimesOfIndia: SBI net rises 14% to 23k crore, shares slip 1.8%",
-    "TASS: Gold prices rise by 3%"
+    "TASS: Gold prices rise by 3%",
+    "TASS: Trump Media shares rise by over 5% amid US midterm elections"
    ],
    "theme": "Trump Media shares rise by over 5% amid US midterm elections"
   },
@@ -444,7 +444,7 @@
   {
    "headline": "Trump Media shares rise by over 5% amid US midterm elections",
    "rep_outlet": "TASS",
-   "n_articles": 16,
+   "n_articles": 15,
    "n_outlets": 6,
    "n_groups": 5,
    "groups": [
@@ -484,18 +484,17 @@
     2.0
    ],
    "japan_terms": null,
-   "score": 71.5,
+   "score": 71.3,
    "parts": {
     "groups": 37.5,
     "outlets": 9.0,
-    "articles": 10,
+    "articles": 9.8,
     "macro": 15,
     "japan": 0
    },
    "titles": [
     "NYT: The Business Fallout From a Blue Wave",
     "NYT: Trump Is Watching Fox News, and He Is Not Thrilled",
-    "NYT: How The New York Times Is Covering the Midterm Elections",
     "Guardian: Dollar falls while gold and US Treasury bonds rally as markets react to Democrats’ midterm election victory – business live",
     "Guardian: US dollar slides after Democrats’ midterm election win as growth fears rise",
     "France24: Markets react with caution to Democrats' victory in US midterms",
@@ -504,7 +503,8 @@
     "SCMP: Trump suffers midterms trouncing weeks before Xi meeting",
     "TimesOfIndia: How does Trump's defeat in US midterms impact Indian stock market? Explained",
     "TimesOfIndia: SBI net rises 14% to 23k crore, shares slip 1.8%",
-    "TASS: Gold prices rise by 3%"
+    "TASS: Gold prices rise by 3%",
+    "TASS: Trump Media shares rise by over 5% amid US midterm elections"
    ],
    "theme": "Trump Media shares rise by over 5% amid US midterm elections"
   }
@@ -513,7 +513,7 @@
   {
    "headline": "Trump Media shares rise by over 5% amid US midterm elections",
    "rep_outlet": "TASS",
-   "n_articles": 16,
+   "n_articles": 15,
    "n_outlets": 6,
    "n_groups": 5,
    "groups": [
@@ -553,18 +553,17 @@
     2.0
    ],
    "japan_terms": null,
-   "score": 71.5,
+   "score": 71.3,
    "parts": {
     "groups": 37.5,
     "outlets": 9.0,
-    "articles": 10,
+    "articles": 9.8,
     "macro": 15,
     "japan": 0
    },
    "titles": [
     "NYT: The Business Fallout From a Blue Wave",
     "NYT: Trump Is Watching Fox News, and He Is Not Thrilled",
-    "NYT: How The New York Times Is Covering the Midterm Elections",
     "Guardian: Dollar falls while gold and US Treasury bonds rally as markets react to Democrats’ midterm election victory – business live",
     "Guardian: US dollar slides after Democrats’ midterm election win as growth fears rise",
     "France24: Markets react with caution to Democrats' victory in US midterms",
@@ -573,7 +572,8 @@
     "SCMP: Trump suffers midterms trouncing weeks before Xi meeting",
     "TimesOfIndia: How does Trump's defeat in US midterms impact Indian stock market? Explained",
     "TimesOfIndia: SBI net rises 14% to 23k crore, shares slip 1.8%",
-    "TASS: Gold prices rise by 3%"
+    "TASS: Gold prices rise by 3%",
+    "TASS: Trump Media shares rise by over 5% amid US midterm elections"
    ],
    "theme": "Trump Media shares rise by over 5% amid US midterm elections"
   },
@@ -1592,6 +1592,34 @@
    "theme": "William Nordhaus Dies; Nobel Winner Influenced Climate Policy."
   },
   {
+   "headline": "How The New York Times Is Covering the Midterm Elections",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: How The New York Times Is Covering the Midterm Elections"
+   ],
+   "theme": "How The New York Times Is Covering the Midterm Elections"
+  },
+  {
    "headline": "Elon Musk's millions fail to deliver Texas for the Republicans in fierce midterms",
    "rep_outlet": "BBC",
    "n_articles": 1,
@@ -1870,34 +1898,6 @@
     "BBC: Keeping mortgage interest relief approved"
    ],
    "theme": "Keeping mortgage interest relief approved"
-  },
-  {
-   "headline": "What in the World",
-   "rep_outlet": "BBC",
-   "n_articles": 1,
-   "n_outlets": 1,
-   "n_groups": 1,
-   "groups": [
-    "英国"
-   ],
-   "outlets": [
-    "BBC"
-   ],
-   "macro_terms": [],
-   "pct_in_headlines": null,
-   "japan_terms": null,
-   "score": 9.0,
-   "parts": {
-    "groups": 7.5,
-    "outlets": 1.5,
-    "articles": 0.0,
-    "macro": 0.0,
-    "japan": 0
-   },
-   "titles": [
-    "BBC: What in the World"
-   ],
-   "theme": "What in the World"
   },
   {
    "headline": "Trump blamed Fox News for Republican losses even as network’s hosts went easy on him",
@@ -2738,36 +2738,6 @@
     "TASS: European gas exchange prices tumble to $1,000 amid US-Iran talks"
    ],
    "theme": "European gas exchange prices tumble to $1,000 amid US-Iran talks"
-  },
-  {
-   "headline": "Russia’s trade with ASEAN up 58% over 10 years — Lavrov",
-   "rep_outlet": "TASS",
-   "n_articles": 1,
-   "n_outlets": 1,
-   "n_groups": 1,
-   "groups": [
-    "ロシア国営"
-   ],
-   "outlets": [
-    "TASS"
-   ],
-   "macro_terms": [],
-   "pct_in_headlines": [
-    58.0
-   ],
-   "japan_terms": null,
-   "score": 9.0,
-   "parts": {
-    "groups": 7.5,
-    "outlets": 1.5,
-    "articles": 0.0,
-    "macro": 0.0,
-    "japan": 0
-   },
-   "titles": [
-    "TASS: Russia’s trade with ASEAN up 58% over 10 years — Lavrov"
-   ],
-   "theme": "Russia’s trade with ASEAN up 58% over 10 years — Lavrov"
   }
  ]
 }
