@@ -63,7 +63,7 @@ def nikkei():
     return sorted(out)
 
 def ecb_fx():
-    b = curl("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml")
+    b = curl("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml")
     if not b: return {}
     ns = {"e": "http://www.ecb.int/vocabulary/2002-08-01/eurofxref"}
     s = {"USDJPY": [], "EURUSD": [], "USDCNY": []}
@@ -76,18 +76,24 @@ def ecb_fx():
     return {k: sorted(v) for k, v in s.items()}
 
 def move(series, kind):
-    """最新値の前回比と、直近60回の変化の標準偏差で割った z。kind: pct(%) / bp(差×100) / pt(差)"""
-    if len(series) < 30: return None
+    """最新値の前回比と、直近250回(約1年)の変化の標準偏差で割った z。kind: pct(%) / bp(差×100) / pt(差)"""
+    if len(series) < 60: return None
     ch = []
     for (d0, v0), (d1, v1) in zip(series, series[1:]):
         ch.append((d1, (v1 / v0 - 1) * 100 if kind == "pct" else (v1 - v0) * (100 if kind == "bp" else 1)))
     last_d, last = ch[-1]
-    sd = statistics.pstdev([c for _, c in ch[-61:-1]])
+    sd = statistics.pstdev([c for _, c in ch[-251:-1]])
     return {"date": last_d.isoformat(), "value": round(series[-1][1], 4), "prev": round(series[-2][1], 4),
             "change": round(last, 3), "unit": {"pct": "%", "bp": "bp", "pt": "pt"}[kind],
             "z": round(last / sd, 2) if sd else None, "stale": (TODAY - last_d).days > STALE_DAYS}
 
 tsy = treasury(); fx = ecb_fx()
+# 「ニュースになる」最低限の変動幅。z だけだと普段動かない資産(人民元など)が過大評価されるため併用する
+FLOOR = {"ダウ平均": 1.0, "ナスダック総合": 1.0, "S&P500": 1.0, "日経平均": 1.0,   # 株: ±1%
+         "米2年債": 5, "米10年債": 5,                                           # 金利: ±5bp
+         "ドル円(ECB換算)": 0.5, "ユーロドル": 0.5, "ドル人民元(ECB換算)": 0.5,       # 為替: ±0.5%
+         "VIX": 2, "米ハイイールド債スプレッド": 10}                               # VIX ±2pt, HY ±10bp
+Z_MIN = 1.5   # 市場項目を候補に残す最低 z(かつ FLOOR 以上)。満たさず報道も2組未満なら除外
 MARKETS = {   # 項目名: [(表示名, 系列, 単位)], 関連見出しのキーワード, 日本関連か
  "米国株": ([("ダウ平均", fred("DJIA"), "pct"), ("ナスダック総合", fred("NASDAQCOM"), "pct"), ("S&P500", fred("SP500"), "pct")],
            r"wall street|\bdow\b|nasdaq|s&p|\bu\.?s\.? (?:stocks|shares|equities)|(?<!indian )(?<!chinese )(?<!china's )stock market", False),
@@ -95,7 +101,7 @@ MARKETS = {   # 項目名: [(表示名, 系列, 単位)], 関連見出しのキ�
  "米国債利回り": ([("米2年債", tsy.get("2Y", []), "bp"), ("米10年債", tsy.get("10Y", []), "bp")],
               r"treasur|bond yields?|\bbonds?\b|\byields?\b", False),
  "ドル円": ([("ドル円(ECB換算)", fx.get("USDJPY", []), "pct")], r"\byen\b", True),
- "ドル相場(対ユーロ)": ([("ユーロドル", fx.get("EURUSD", []), "pct")], r"\beuro\b|\bdollar\b", False),
+ "ドル相場(対ユーロ)": ([("ユーロドル", fx.get("EURUSD", []), "pct")], r"\beuro\b|(?<!rouble )(?<!ruble )\bdollar\b(?!.*\bru?ou?bles?\b)", False),
  "人民元": ([("ドル人民元(ECB換算)", fx.get("USDCNY", []), "pct")], r"\byuan\b|renminbi", False),
  "リスク指標": ([("VIX", fred("VIXCLS"), "pt"), ("米ハイイールド債スプレッド", fred("BAMLH0A0HYM2"), "bp")],
            r"\bvix\b|volatility|junk bonds?|credit spreads?", False),
@@ -163,27 +169,45 @@ W = {"move": 40,      # 市場の動きの大きさ(z=3σで満点)。経済ニ�
 CB_RX = {"FOMC(米)": r"\bfed\b|federal reserve|fomc|powell", "日銀会合": r"\bboj\b|bank of japan|ueda",
          "ECB理事会": r"\becb\b|european central bank|lagarde"}
 
+STOPW = set("the a an and of to in on for at by with from as is are was were after amid over into what how why who will its it this that us".split())
+def rep_headline(titles):
+    """他の媒体の見出しと語(2語以上)を共有する媒体数が最多の見出し。同数なら共有語数の合計が多いもの"""
+    def tok(x):
+        ws = re.findall(r"[a-z]+", x.split(": ", 1)[1].lower())
+        return {w[:-1] if len(w) > 4 and w.endswith("s") else w for w in ws if len(w) > 2 and w not in STOPW}
+    def score(x):
+        o, tx = x.split(": ", 1)[0], tok(x)
+        sh = [len(tx & tok(y)) for y in titles if y.split(": ", 1)[0] != o]
+        return (len({y.split(": ", 1)[0] for y in titles if y.split(": ", 1)[0] != o and len(tx & tok(y)) >= 2}), sum(sh))
+    return max(titles, key=score).split(": ", 1)[1]
+
 cands = []
 for name, (series, rx, jp) in MARKETS.items():
     mv = [dict(label=l, **m) for l, s, k in series if (m := move(s, k))]
     fresh = [m for m in mv if not m["stale"] and m["z"] is not None]
+    for m in fresh:
+        m["floor"] = FLOOR[m["label"]]
+        m["strength"] = round(min(1, abs(m["z"]) / 3) * min(1, abs(m["change"]) / m["floor"]), 3)
+        m["notable"] = abs(m["z"]) >= Z_MIN and abs(m["change"]) >= m["floor"]
     zmax = max((abs(m["z"]) for m in fresh), default=0)
+    strength = max((m["strength"] for m in fresh), default=0)
+    notable = any(m["notable"] for m in fresh)
     g, o, h = linked(rx)
-    s = {"move": W["move"] * min(1, zmax / 3), "spread": W["spread"] * len(g) / NG, "event": 0,
+    s = {"move": W["move"] * strength, "spread": W["spread"] * len(g) / NG, "event": 0,
          "japan": W["japan"] if jp else 0, "headlines": W["headlines"] * min(1, len(h) / 8)}
-    cands.append({"item": name, "kind": "市場", "moves": mv, "z_max": zmax, "groups": g, "outlets": o, "headlines": h[:6],
+    cands.append({"item": name, "kind": "市場", "notable": notable, "keep": notable or len(g) >= 2, "moves": mv, "z_max": zmax, "groups": g, "outlets": o, "headlines": h[:6],
                   "parts": {k: round(v, 1) for k, v in s.items()}, "score": round(sum(s.values()), 1)})
 for name, (rx, jp) in HEADLINE_ONLY.items():
     g, o, h = linked(rx)
     s = {"move": 0, "spread": W["spread"] * len(g) / NG, "event": 0, "japan": W["japan"] if jp else 0,
          "headlines": W["headlines"] * min(1, len(h) / 8)}
-    cands.append({"item": name, "kind": "見出しのみ", "moves": [], "groups": g, "outlets": o, "headlines": h[:6],
+    cands.append({"item": name, "kind": "見出しのみ", "keep": len(g) >= 2, "moves": [], "groups": g, "outlets": o, "headlines": h[:6],
                   "parts": {k: round(v, 1) for k, v in s.items()}, "score": round(sum(s.values()), 1)})
 for name, d in recent:
     g, o, h = linked(CB_RX[name])
     s = {"move": 0, "spread": W["spread"] * len(g) / NG, "event": W["event"], "japan": W["japan"] if name == "日銀会合" else 0,
          "headlines": W["headlines"] * min(1, len(h) / 8)}
-    cands.append({"item": f"{name} 結果({d})", "kind": "中銀", "moves": [], "groups": g, "outlets": o, "headlines": h[:6],
+    cands.append({"item": f"{name} 結果({d})", "kind": "中銀", "keep": True, "moves": [], "groups": g, "outlets": o, "headlines": h[:6],
                   "parts": {k: round(v, 1) for k, v in s.items()}, "score": round(sum(s.values()), 1)})
 # 市場項目に結び付かない見出しの話題(2組以上)も候補に
 used_heads = {x for c in cands for x in c["headlines"]}
@@ -191,17 +215,51 @@ for t in topics:
     if t["n_groups"] < 2 or all(x in used_heads for x in t["titles"]): continue
     s = {"move": 0, "spread": W["spread"] * t["n_groups"] / NG, "event": 0, "japan": W["japan"] if t.get("japan_terms") else 0,
          "headlines": W["headlines"] * min(1, t["n_articles"] / 8)}
-    cands.append({"item": t["headline"], "kind": "見出し", "moves": [], "groups": t["groups"], "outlets": t["outlets"],
+    rep = rep_headline(t["titles"])
+    cands.append({"item": rep, "kind": "見出し", "keep": True, "moves": [], "groups": t["groups"], "outlets": t["outlets"],
                   "headlines": t["titles"][:6], "parts": {k: round(v, 1) for k, v in s.items()}, "score": round(sum(s.values()), 1)})
 
 ranked = sorted(cands, key=lambda c: -c["score"])
-final = ranked[:5]
+pool = [c for c in ranked if c["keep"]]
+final, themes = [], []
+for c in pool:
+    hs = set(c["headlines"])
+    th = next((t for t in themes if hs and t["heads"] & hs), None)   # 関連見出しを共有する候補は同一テーマ
+    if th and th["n"] >= 2: c["skipped"] = "同一テーマ上限"; continue
+    if th: th["n"] += 1; th["heads"] |= hs
+    else: themes.append({"heads": hs, "n": 1})
+    final.append(c)
+    if len(final) == 5: break
+dropped = [c for c in ranked if not c["keep"]]
 json.dump({"generated": datetime.now(timezone.utc).isoformat(), "weights": W, "meetings_recent": recent,
-           "meetings_upcoming": upcoming, "ranked": ranked, "final5": final, "log": LOG},
+           "meetings_upcoming": upcoming, "ranked": ranked, "final5": final, "dropped_small": [c["item"] for c in dropped], "log": LOG},
           open(f"{OUT}/econ_result.json", "w"), ensure_ascii=False, indent=1, default=str)
 print("recent meetings:", recent, "| upcoming:", upcoming)
 print("all meetings parsed:", [(n, str(d)) for n, d in meetings if d.year == TODAY.year])
 for c in ranked:
     print(f'{c["score"]:5} {c["kind"]:5} {c["item"][:60]} | z={c.get("z_max")} groups={len(c["groups"])} heads={len(c["headlines"])} {c["parts"]}')
     for m in c["moves"]: print("        ", m)
+print("FINAL:", [c["item"][:60] for c in final], "| dropped:", [c["item"] for c in dropped])
 print("LOG:", LOG)
+
+# ---------- 朝のメモ形式の出力 ----------
+def fmt(m):
+    sign = "+" if m["change"] > 0 else ""
+    v = (f'{m["value"]:.2f}%' if m["unit"] == "bp" else f'{m["value"]:,.2f}' if m["value"] >= 10 else f'{m["value"]:.4f}')
+    return f'{m["label"]} {v}({sign}{m["change"]:.2f}{m["unit"]}、{m["date"]}、z={m["z"]})'
+L = [f"## B. 世界の主な経済ニュース({TODAY})", ""]
+for i, c in enumerate(final, 1):
+    L.append(f"{i}. **{c['item']}**({c['score']}点)")
+    if c["moves"]: L.append("   - 数値: " + " / ".join(fmt(m) for m in c["moves"] if not m["stale"]))
+    L.append("   - 報じた媒体: " + (", ".join(c["outlets"]) if c["outlets"] else "報道なし"))
+    hs = sorted(c["headlines"], key=lambda h: h.split(": ", 1)[1] != c["item"])
+    for h in hs[:2]: L.append(f"   - {h}")
+if len(final) < 5: L.append(f"\n(他に大きな動きなし: |z|≥{Z_MIN}かつ変動幅の下限以上、または2組以上の報道、を満たす項目が{len(final)}件のみ)")
+mk = [m for c in ranked if c["kind"] == "市場" for m in c["moves"] if not m["stale"]]
+L += ["", "**主要指標(参考)**: " + " / ".join(fmt(m) for m in mk)]
+L.append("**中銀の予定(7日以内)**: " + (", ".join(f"{n} {d}" for n, d in upcoming) or "なし") +
+         " / 次回: " + ", ".join(f"{n} {min(d for n2, d in meetings if n2 == n and d >= TODAY)}"
+                                 for n in sorted({n for n, _ in meetings}) if any(n2 == n and d >= TODAY for n2, d in meetings)))
+L.append("**取得できなかった項目**: 原油価格(数値の公開取得元なし。見出しのみで扱う)、米経済統計の公表日程(BLS が自動取得を拒否)"
+         + ("" if not LOG else f"、取得エラー {len(LOG)} 件"))
+open(f"{OUT}/econ_brief.md", "w").write("\n".join(L) + "\n")
