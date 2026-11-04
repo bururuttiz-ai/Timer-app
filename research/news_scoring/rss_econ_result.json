@@ -1,0 +1,2773 @@
+{
+ "generated": "2026-11-04T14:27:08.582312+00:00",
+ "window_hours": 24,
+ "weights": {
+  "groups": 45,
+  "outlets": 15,
+  "articles": 10,
+  "macro": 15,
+  "japan": 15
+ },
+ "feeds": [
+  {
+   "outlet": "NYT",
+   "group": "米国・リベラル",
+   "items": 67,
+   "used": 17
+  },
+  {
+   "outlet": "NPR",
+   "url": "https://feeds.npr.org/1006/rss.xml",
+   "status": "ERR HTTPError 403"
+  },
+  {
+   "outlet": "NPR",
+   "url": "https://feeds.npr.org/1017/rss.xml",
+   "status": "ERR HTTPError 403"
+  },
+  {
+   "outlet": "NPR",
+   "group": "米国・リベラル",
+   "items": 0,
+   "used": 0
+  },
+  {
+   "outlet": "BBC",
+   "group": "英国",
+   "items": 44,
+   "used": 13
+  },
+  {
+   "outlet": "Guardian",
+   "group": "英国",
+   "items": 38,
+   "used": 9
+  },
+  {
+   "outlet": "DW",
+   "group": "欧州大陸",
+   "items": 20,
+   "used": 1
+  },
+  {
+   "outlet": "France24",
+   "group": "欧州大陸",
+   "items": 30,
+   "used": 2
+  },
+  {
+   "outlet": "AlJazeera",
+   "group": "中東",
+   "items": 25,
+   "used": 2
+  },
+  {
+   "outlet": "SCMP",
+   "group": "アジア",
+   "items": 90,
+   "used": 17
+  },
+  {
+   "outlet": "TimesOfIndia",
+   "group": "アジア",
+   "items": 20,
+   "used": 20
+  },
+  {
+   "outlet": "TASS",
+   "group": "ロシア国営",
+   "items": 100,
+   "used": 16
+  }
+ ],
+ "disabled": {
+  "米国・保守": "Fox Business(moxie.foxnews.com/.../business.xml)が HTTP 400、WSJ Markets は RSS 更新停止(最新 2025-01-27)",
+  "日本": "NHK の RSS 更新停止(最新 2026-08-08)"
+ },
+ "n_articles": 97,
+ "top10": [
+  {
+   "headline": "Trump Media shares rise by over 5% amid US midterm elections",
+   "rep_outlet": "TASS",
+   "n_articles": 16,
+   "n_outlets": 6,
+   "n_groups": 5,
+   "groups": [
+    "アジア",
+    "ロシア国営",
+    "欧州大陸",
+    "米国・リベラル",
+    "英国"
+   ],
+   "outlets": [
+    "France24",
+    "Guardian",
+    "NYT",
+    "SCMP",
+    "TASS",
+    "TimesOfIndia"
+   ],
+   "macro_terms": [
+    "bond yields",
+    "dollar",
+    "inflation",
+    "market",
+    "markets",
+    "oil prices",
+    "tariff",
+    "tariffs",
+    "treasuries",
+    "treasury"
+   ],
+   "pct_in_headlines": [
+    14.0,
+    1.8,
+    3.0,
+    5.0,
+    0.56,
+    1.4,
+    2.0
+   ],
+   "japan_terms": null,
+   "score": 71.5,
+   "parts": {
+    "groups": 37.5,
+    "outlets": 9.0,
+    "articles": 10,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: The Business Fallout From a Blue Wave",
+    "NYT: Trump Is Watching Fox News, and He Is Not Thrilled",
+    "NYT: How The New York Times Is Covering the Midterm Elections",
+    "Guardian: Dollar falls while gold and US Treasury bonds rally as markets react to Democrats’ midterm election victory – business live",
+    "Guardian: US dollar slides after Democrats’ midterm election win as growth fears rise",
+    "France24: Markets react with caution to Democrats' victory in US midterms",
+    "France24: Trump's tariffs hitting US small businesses",
+    "SCMP: US midterm blue tsunami jolts Asian markets as tighter AI, fiscal scrutiny looms",
+    "SCMP: Trump suffers midterms trouncing weeks before Xi meeting",
+    "TimesOfIndia: How does Trump's defeat in US midterms impact Indian stock market? Explained",
+    "TimesOfIndia: SBI net rises 14% to 23k crore, shares slip 1.8%",
+    "TASS: Gold prices rise by 3%"
+   ],
+   "theme": "Trump Media shares rise by over 5% amid US midterm elections"
+  },
+  {
+   "headline": "What's happening to UK interest rates and what does it mean for mortgages?",
+   "rep_outlet": "BBC",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC",
+    "Guardian"
+   ],
+   "macro_terms": [
+    "bank of england",
+    "interest rate",
+    "interest rates"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 28.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 3.0,
+    "articles": 2.5,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: What's happening to UK interest rates and what does it mean for mortgages?",
+    "Guardian: UK interest rates increase expected after services sector activity accelerates"
+   ],
+   "theme": "What's happening to UK interest rates and what does it mean for mortgages?"
+  },
+  {
+   "headline": "America’s Trade Deficit Remained Elevated in September",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [
+    "deficit",
+    "tariffs"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 24.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: America’s Trade Deficit Remained Elevated in September"
+   ],
+   "theme": "America’s Trade Deficit Remained Elevated in September"
+  },
+  {
+   "headline": "How the Stock Market Is Reacting to the Midterm Elections",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [
+    "market",
+    "markets"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 24.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: How the Stock Market Is Reacting to the Midterm Elections"
+   ],
+   "theme": "How the Stock Market Is Reacting to the Midterm Elections"
+  },
+  {
+   "headline": "The RBA says there is ‘excess demand’ in the economy. Households doing it tough might disagree | Greg Jericho",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "macro_terms": [
+    "inflation",
+    "interest rate"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 24.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: The RBA says there is ‘excess demand’ in the economy. Households doing it tough might disagree | Greg Jericho"
+   ],
+   "theme": "The RBA says there is ‘excess demand’ in the economy. Households doing it tough might disagree | Greg Jericho"
+  },
+  {
+   "headline": "‘Wait-and-see’: Hong Kong’s private home sales drop as interest rates are tipped to rise",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "macro_terms": [
+    "interest rate",
+    "interest rates",
+    "market"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 24.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: ‘Wait-and-see’: Hong Kong’s private home sales drop as interest rates are tipped to rise"
+   ],
+   "theme": "‘Wait-and-see’: Hong Kong’s private home sales drop as interest rates are tipped to rise"
+  },
+  {
+   "headline": "At China’s annual import fair, EU firms test Beijing’s promise to open up its markets",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "macro_terms": [
+    "market",
+    "markets"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 24.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: At China’s annual import fair, EU firms test Beijing’s promise to open up its markets"
+   ],
+   "theme": "At China’s annual import fair, EU firms test Beijing’s promise to open up its markets"
+  },
+  {
+   "headline": "What is the gold price prediction for the Diwali week? Check November 4, 2026 outlook",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "macro_terms": [
+    "deficit",
+    "dollar",
+    "markets",
+    "treasury"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 24.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: What is the gold price prediction for the Diwali week? Check November 4, 2026 outlook"
+   ],
+   "theme": "What is the gold price prediction for the Diwali week? Check November 4, 2026 outlook"
+  },
+  {
+   "headline": "CBR hikes dollar rate to 81.67 rubles, euro to 91.6 rubles for November 4-5",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "macro_terms": [
+    "dollar",
+    "yuan"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 24.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: CBR hikes dollar rate to 81.67 rubles, euro to 91.6 rubles for November 4-5"
+   ],
+   "theme": "CBR hikes dollar rate to 81.67 rubles, euro to 91.6 rubles for November 4-5"
+  },
+  {
+   "headline": "What will the US midterms mean for trade policy on China?",
+   "rep_outlet": "SCMP",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP",
+    "TimesOfIndia"
+   ],
+   "macro_terms": [
+    "trade deal"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 20.5,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 3.0,
+    "articles": 2.5,
+    "macro": 7.5,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: What will the US midterms mean for trade policy on China?",
+    "TimesOfIndia: Will Trump's midterm defeat push him to finalise India-US trade deal?"
+   ],
+   "theme": "What will the US midterms mean for trade policy on China?"
+  }
+ ],
+ "final5": [
+  {
+   "headline": "Trump Media shares rise by over 5% amid US midterm elections",
+   "rep_outlet": "TASS",
+   "n_articles": 16,
+   "n_outlets": 6,
+   "n_groups": 5,
+   "groups": [
+    "アジア",
+    "ロシア国営",
+    "欧州大陸",
+    "米国・リベラル",
+    "英国"
+   ],
+   "outlets": [
+    "France24",
+    "Guardian",
+    "NYT",
+    "SCMP",
+    "TASS",
+    "TimesOfIndia"
+   ],
+   "macro_terms": [
+    "bond yields",
+    "dollar",
+    "inflation",
+    "market",
+    "markets",
+    "oil prices",
+    "tariff",
+    "tariffs",
+    "treasuries",
+    "treasury"
+   ],
+   "pct_in_headlines": [
+    14.0,
+    1.8,
+    3.0,
+    5.0,
+    0.56,
+    1.4,
+    2.0
+   ],
+   "japan_terms": null,
+   "score": 71.5,
+   "parts": {
+    "groups": 37.5,
+    "outlets": 9.0,
+    "articles": 10,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: The Business Fallout From a Blue Wave",
+    "NYT: Trump Is Watching Fox News, and He Is Not Thrilled",
+    "NYT: How The New York Times Is Covering the Midterm Elections",
+    "Guardian: Dollar falls while gold and US Treasury bonds rally as markets react to Democrats’ midterm election victory – business live",
+    "Guardian: US dollar slides after Democrats’ midterm election win as growth fears rise",
+    "France24: Markets react with caution to Democrats' victory in US midterms",
+    "France24: Trump's tariffs hitting US small businesses",
+    "SCMP: US midterm blue tsunami jolts Asian markets as tighter AI, fiscal scrutiny looms",
+    "SCMP: Trump suffers midterms trouncing weeks before Xi meeting",
+    "TimesOfIndia: How does Trump's defeat in US midterms impact Indian stock market? Explained",
+    "TimesOfIndia: SBI net rises 14% to 23k crore, shares slip 1.8%",
+    "TASS: Gold prices rise by 3%"
+   ],
+   "theme": "Trump Media shares rise by over 5% amid US midterm elections"
+  }
+ ],
+ "all": [
+  {
+   "headline": "Trump Media shares rise by over 5% amid US midterm elections",
+   "rep_outlet": "TASS",
+   "n_articles": 16,
+   "n_outlets": 6,
+   "n_groups": 5,
+   "groups": [
+    "アジア",
+    "ロシア国営",
+    "欧州大陸",
+    "米国・リベラル",
+    "英国"
+   ],
+   "outlets": [
+    "France24",
+    "Guardian",
+    "NYT",
+    "SCMP",
+    "TASS",
+    "TimesOfIndia"
+   ],
+   "macro_terms": [
+    "bond yields",
+    "dollar",
+    "inflation",
+    "market",
+    "markets",
+    "oil prices",
+    "tariff",
+    "tariffs",
+    "treasuries",
+    "treasury"
+   ],
+   "pct_in_headlines": [
+    14.0,
+    1.8,
+    3.0,
+    5.0,
+    0.56,
+    1.4,
+    2.0
+   ],
+   "japan_terms": null,
+   "score": 71.5,
+   "parts": {
+    "groups": 37.5,
+    "outlets": 9.0,
+    "articles": 10,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: The Business Fallout From a Blue Wave",
+    "NYT: Trump Is Watching Fox News, and He Is Not Thrilled",
+    "NYT: How The New York Times Is Covering the Midterm Elections",
+    "Guardian: Dollar falls while gold and US Treasury bonds rally as markets react to Democrats’ midterm election victory – business live",
+    "Guardian: US dollar slides after Democrats’ midterm election win as growth fears rise",
+    "France24: Markets react with caution to Democrats' victory in US midterms",
+    "France24: Trump's tariffs hitting US small businesses",
+    "SCMP: US midterm blue tsunami jolts Asian markets as tighter AI, fiscal scrutiny looms",
+    "SCMP: Trump suffers midterms trouncing weeks before Xi meeting",
+    "TimesOfIndia: How does Trump's defeat in US midterms impact Indian stock market? Explained",
+    "TimesOfIndia: SBI net rises 14% to 23k crore, shares slip 1.8%",
+    "TASS: Gold prices rise by 3%"
+   ],
+   "theme": "Trump Media shares rise by over 5% amid US midterm elections"
+  },
+  {
+   "headline": "What's happening to UK interest rates and what does it mean for mortgages?",
+   "rep_outlet": "BBC",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC",
+    "Guardian"
+   ],
+   "macro_terms": [
+    "bank of england",
+    "interest rate",
+    "interest rates"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 28.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 3.0,
+    "articles": 2.5,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: What's happening to UK interest rates and what does it mean for mortgages?",
+    "Guardian: UK interest rates increase expected after services sector activity accelerates"
+   ],
+   "theme": "What's happening to UK interest rates and what does it mean for mortgages?"
+  },
+  {
+   "headline": "America’s Trade Deficit Remained Elevated in September",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [
+    "deficit",
+    "tariffs"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 24.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: America’s Trade Deficit Remained Elevated in September"
+   ],
+   "theme": "America’s Trade Deficit Remained Elevated in September"
+  },
+  {
+   "headline": "How the Stock Market Is Reacting to the Midterm Elections",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [
+    "market",
+    "markets"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 24.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: How the Stock Market Is Reacting to the Midterm Elections"
+   ],
+   "theme": "How the Stock Market Is Reacting to the Midterm Elections"
+  },
+  {
+   "headline": "The RBA says there is ‘excess demand’ in the economy. Households doing it tough might disagree | Greg Jericho",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "macro_terms": [
+    "inflation",
+    "interest rate"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 24.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: The RBA says there is ‘excess demand’ in the economy. Households doing it tough might disagree | Greg Jericho"
+   ],
+   "theme": "The RBA says there is ‘excess demand’ in the economy. Households doing it tough might disagree | Greg Jericho"
+  },
+  {
+   "headline": "‘Wait-and-see’: Hong Kong’s private home sales drop as interest rates are tipped to rise",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "macro_terms": [
+    "interest rate",
+    "interest rates",
+    "market"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 24.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: ‘Wait-and-see’: Hong Kong’s private home sales drop as interest rates are tipped to rise"
+   ],
+   "theme": "‘Wait-and-see’: Hong Kong’s private home sales drop as interest rates are tipped to rise"
+  },
+  {
+   "headline": "At China’s annual import fair, EU firms test Beijing’s promise to open up its markets",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "macro_terms": [
+    "market",
+    "markets"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 24.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: At China’s annual import fair, EU firms test Beijing’s promise to open up its markets"
+   ],
+   "theme": "At China’s annual import fair, EU firms test Beijing’s promise to open up its markets"
+  },
+  {
+   "headline": "What is the gold price prediction for the Diwali week? Check November 4, 2026 outlook",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "macro_terms": [
+    "deficit",
+    "dollar",
+    "markets",
+    "treasury"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 24.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: What is the gold price prediction for the Diwali week? Check November 4, 2026 outlook"
+   ],
+   "theme": "What is the gold price prediction for the Diwali week? Check November 4, 2026 outlook"
+  },
+  {
+   "headline": "CBR hikes dollar rate to 81.67 rubles, euro to 91.6 rubles for November 4-5",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "macro_terms": [
+    "dollar",
+    "yuan"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 24.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 15,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: CBR hikes dollar rate to 81.67 rubles, euro to 91.6 rubles for November 4-5"
+   ],
+   "theme": "CBR hikes dollar rate to 81.67 rubles, euro to 91.6 rubles for November 4-5"
+  },
+  {
+   "headline": "What will the US midterms mean for trade policy on China?",
+   "rep_outlet": "SCMP",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP",
+    "TimesOfIndia"
+   ],
+   "macro_terms": [
+    "trade deal"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 20.5,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 3.0,
+    "articles": 2.5,
+    "macro": 7.5,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: What will the US midterms mean for trade policy on China?",
+    "TimesOfIndia: Will Trump's midterm defeat push him to finalise India-US trade deal?"
+   ],
+   "theme": "What will the US midterms mean for trade policy on China?"
+  },
+  {
+   "headline": "Flouting Consumer Law, Insurers Refuse to Pay Medical Bills for Emergency Care",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [
+    "dollar"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 16.5,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 7.5,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Flouting Consumer Law, Insurers Refuse to Pay Medical Bills for Emergency Care"
+   ],
+   "theme": "Flouting Consumer Law, Insurers Refuse to Pay Medical Bills for Emergency Care"
+  },
+  {
+   "headline": "Swim and gym prices set to rise above inflation",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "macro_terms": [
+    "inflation"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 16.5,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 7.5,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Swim and gym prices set to rise above inflation"
+   ],
+   "theme": "Swim and gym prices set to rise above inflation"
+  },
+  {
+   "headline": "The Guardian view on Labour’s growth obsession: a different economics is possible | Editorial",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "macro_terms": [
+    "treasury"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 16.5,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 7.5,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: The Guardian view on Labour’s growth obsession: a different economics is possible | Editorial"
+   ],
+   "theme": "The Guardian view on Labour’s growth obsession: a different economics is possible | Editorial"
+  },
+  {
+   "headline": "Can Democrats stop Iran war, reverse Trump’s tariffs after midterms win?",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "macro_terms": [
+    "tariffs"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 16.5,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 7.5,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Can Democrats stop Iran war, reverse Trump’s tariffs after midterms win?"
+   ],
+   "theme": "Can Democrats stop Iran war, reverse Trump’s tariffs after midterms win?"
+  },
+  {
+   "headline": "Chinese exporters see respite as Beijing curbs yuan rise amid looming record surplus",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "macro_terms": [
+    "yuan"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 16.5,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 7.5,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Chinese exporters see respite as Beijing curbs yuan rise amid looming record surplus"
+   ],
+   "theme": "Chinese exporters see respite as Beijing curbs yuan rise amid looming record surplus"
+  },
+  {
+   "headline": "Chinese firms’ third-quarter dividend growth lags global average amid market slump",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "macro_terms": [
+    "market"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 16.5,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 7.5,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Chinese firms’ third-quarter dividend growth lags global average amid market slump"
+   ],
+   "theme": "Chinese firms’ third-quarter dividend growth lags global average amid market slump"
+  },
+  {
+   "headline": "Chinese stock investors stay on the sidelines even as state intervention gathers pace",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "macro_terms": [
+    "market"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 16.5,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 7.5,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Chinese stock investors stay on the sidelines even as state intervention gathers pace"
+   ],
+   "theme": "Chinese stock investors stay on the sidelines even as state intervention gathers pace"
+  },
+  {
+   "headline": "Debt fears swirling around state giant shine a light on China’s post-property reality",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "macro_terms": [
+    "market"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 16.5,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 7.5,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Debt fears swirling around state giant shine a light on China’s post-property reality"
+   ],
+   "theme": "Debt fears swirling around state giant shine a light on China’s post-property reality"
+  },
+  {
+   "headline": "Gold smuggling hits 50 tonnes in India as 15% import duty widens price gap",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "macro_terms": [
+    "market"
+   ],
+   "pct_in_headlines": [
+    15.0
+   ],
+   "japan_terms": null,
+   "score": 16.5,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 7.5,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Gold smuggling hits 50 tonnes in India as 15% import duty widens price gap"
+   ],
+   "theme": "Gold smuggling hits 50 tonnes in India as 15% import duty widens price gap"
+  },
+  {
+   "headline": "What are the top stocks to buy on November 4, 2026? Check list",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "macro_terms": [
+    "market"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 16.5,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 7.5,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: What are the top stocks to buy on November 4, 2026? Check list"
+   ],
+   "theme": "What are the top stocks to buy on November 4, 2026? Check list"
+  },
+  {
+   "headline": "Industry bodies debate LTCG pitch ahead of pre-budget discussions",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "macro_terms": [
+    "budget"
+   ],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 16.5,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 7.5,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Industry bodies debate LTCG pitch ahead of pre-budget discussions"
+   ],
+   "theme": "Industry bodies debate LTCG pitch ahead of pre-budget discussions"
+  },
+  {
+   "headline": "Banks must be ‘responsible’ as industry races to deploy AI agents: State Street",
+   "rep_outlet": "SCMP",
+   "n_articles": 2,
+   "n_outlets": 2,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP",
+    "TimesOfIndia"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 13.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 3.0,
+    "articles": 2.5,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Banks must be ‘responsible’ as industry races to deploy AI agents: State Street",
+    "TimesOfIndia: Cyber risks: Banks working on coordinated response"
+   ],
+   "theme": "Banks must be ‘responsible’ as industry races to deploy AI agents: State Street"
+  },
+  {
+   "headline": "Sensex climbs 288 points, Nifty rises nearly 77 points in early trade",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 2,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 11.5,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 2.5,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Sensex climbs 288 points, Nifty rises nearly 77 points in early trade",
+    "TimesOfIndia: Pre-Diwali fireworks: Sensex up over 2.4k points in two days"
+   ],
+   "theme": "Sensex climbs 288 points, Nifty rises nearly 77 points in early trade"
+  },
+  {
+   "headline": "Government eyes 15k crore from PSU land monetisation",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 2,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 11.5,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 2.5,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Government eyes 15k crore from PSU land monetisation",
+    "TimesOfIndia: ED attaches 2 planes, land, windmills worth Rs 510 crore of Anil Ambani's group"
+   ],
+   "theme": "Government eyes 15k crore from PSU land monetisation"
+  },
+  {
+   "headline": "The New York Times Adds 420,000 Digital Subscribers",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: The New York Times Adds 420,000 Digital Subscribers"
+   ],
+   "theme": "The New York Times Adds 420,000 Digital Subscribers"
+  },
+  {
+   "headline": "CVS to Split Off Pharmacy Business, Ending the Healthcare Conglomerate Era",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: CVS to Split Off Pharmacy Business, Ending the Healthcare Conglomerate Era"
+   ],
+   "theme": "CVS to Split Off Pharmacy Business, Ending the Healthcare Conglomerate Era"
+  },
+  {
+   "headline": "Musk Faces Setback as SpaceX and Tesla Stocks Tumble on Midterm Election Results",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Musk Faces Setback as SpaceX and Tesla Stocks Tumble on Midterm Election Results"
+   ],
+   "theme": "Musk Faces Setback as SpaceX and Tesla Stocks Tumble on Midterm Election Results"
+  },
+  {
+   "headline": "Candy and Smiles on MS NOW, and Some Regrets on Fox News",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Candy and Smiles on MS NOW, and Some Regrets on Fox News"
+   ],
+   "theme": "Candy and Smiles on MS NOW, and Some Regrets on Fox News"
+  },
+  {
+   "headline": "Drone Boat Maker Saildrone Wins Protest Over Navy Contract",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Drone Boat Maker Saildrone Wins Protest Over Navy Contract"
+   ],
+   "theme": "Drone Boat Maker Saildrone Wins Protest Over Navy Contract"
+  },
+  {
+   "headline": "OpenAI and Anthropic Set Up ‘War Rooms’ to Fight Disinfo About Midterm Elections",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: OpenAI and Anthropic Set Up ‘War Rooms’ to Fight Disinfo About Midterm Elections"
+   ],
+   "theme": "OpenAI and Anthropic Set Up ‘War Rooms’ to Fight Disinfo About Midterm Elections"
+  },
+  {
+   "headline": "Gaming Out the Prospect of a Blue Wave",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Gaming Out the Prospect of a Blue Wave"
+   ],
+   "theme": "Gaming Out the Prospect of a Blue Wave"
+  },
+  {
+   "headline": "How Broadcast, Cable and Late-Night Shows Plan to Cover the Midterm Elections",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: How Broadcast, Cable and Late-Night Shows Plan to Cover the Midterm Elections"
+   ],
+   "theme": "How Broadcast, Cable and Late-Night Shows Plan to Cover the Midterm Elections"
+  },
+  {
+   "headline": "The Soaring Cost of Diesel Is Bankrupting Small Trucking Companies",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: The Soaring Cost of Diesel Is Bankrupting Small Trucking Companies"
+   ],
+   "theme": "The Soaring Cost of Diesel Is Bankrupting Small Trucking Companies"
+  },
+  {
+   "headline": "Saudi Aramco Profit Jumps Despite Damaging Attacks on Pipelines and Refineries",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: Saudi Aramco Profit Jumps Despite Damaging Attacks on Pipelines and Refineries"
+   ],
+   "theme": "Saudi Aramco Profit Jumps Despite Damaging Attacks on Pipelines and Refineries"
+  },
+  {
+   "headline": "William Nordhaus Dies; Nobel Winner Influenced Climate Policy.",
+   "rep_outlet": "NYT",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "米国・リベラル"
+   ],
+   "outlets": [
+    "NYT"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "NYT: William Nordhaus Dies; Nobel Winner Influenced Climate Policy."
+   ],
+   "theme": "William Nordhaus Dies; Nobel Winner Influenced Climate Policy."
+  },
+  {
+   "headline": "Elon Musk's millions fail to deliver Texas for the Republicans in fierce midterms",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Elon Musk's millions fail to deliver Texas for the Republicans in fierce midterms"
+   ],
+   "theme": "Elon Musk's millions fail to deliver Texas for the Republicans in fierce midterms"
+  },
+  {
+   "headline": "Poundland owner in crunch talks as retailer's collapse looms",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Poundland owner in crunch talks as retailer's collapse looms"
+   ],
+   "theme": "Poundland owner in crunch talks as retailer's collapse looms"
+  },
+  {
+   "headline": "UK and EU agree draft deal to scrap Brexit red tape over food exports",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: UK and EU agree draft deal to scrap Brexit red tape over food exports"
+   ],
+   "theme": "UK and EU agree draft deal to scrap Brexit red tape over food exports"
+  },
+  {
+   "headline": "Kellogg's admits snap, crackle and pop is quieter after uproar over Rice Krispies recipe change",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Kellogg's admits snap, crackle and pop is quieter after uproar over Rice Krispies recipe change"
+   ],
+   "theme": "Kellogg's admits snap, crackle and pop is quieter after uproar over Rice Krispies recipe change"
+  },
+  {
+   "headline": "Binance says fake job interviews used as part of $6.3bn crypto hack",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Binance says fake job interviews used as part of $6.3bn crypto hack"
+   ],
+   "theme": "Binance says fake job interviews used as part of $6.3bn crypto hack"
+  },
+  {
+   "headline": "Graduates are managing AI - but are they learning much else?",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Graduates are managing AI - but are they learning much else?"
+   ],
+   "theme": "Graduates are managing AI - but are they learning much else?"
+  },
+  {
+   "headline": "Canva announces major job cuts after 'our hardest year yet'",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Canva announces major job cuts after 'our hardest year yet'"
+   ],
+   "theme": "Canva announces major job cuts after 'our hardest year yet'"
+  },
+  {
+   "headline": "Asda hires ex-Morrisons boss in bid to grow firm",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Asda hires ex-Morrisons boss in bid to grow firm"
+   ],
+   "theme": "Asda hires ex-Morrisons boss in bid to grow firm"
+  },
+  {
+   "headline": "Mining giant joins fight to stop killer toad march across Australia",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Mining giant joins fight to stop killer toad march across Australia"
+   ],
+   "theme": "Mining giant joins fight to stop killer toad march across Australia"
+  },
+  {
+   "headline": "Keeping mortgage interest relief approved",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: Keeping mortgage interest relief approved"
+   ],
+   "theme": "Keeping mortgage interest relief approved"
+  },
+  {
+   "headline": "What in the World",
+   "rep_outlet": "BBC",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "BBC"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "BBC: What in the World"
+   ],
+   "theme": "What in the World"
+  },
+  {
+   "headline": "Trump blamed Fox News for Republican losses even as network’s hosts went easy on him",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Trump blamed Fox News for Republican losses even as network’s hosts went easy on him"
+   ],
+   "theme": "Trump blamed Fox News for Republican losses even as network’s hosts went easy on him"
+  },
+  {
+   "headline": "US tech stocks recover after selloff spooks investors over AI spending",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: US tech stocks recover after selloff spooks investors over AI spending"
+   ],
+   "theme": "US tech stocks recover after selloff spooks investors over AI spending"
+  },
+  {
+   "headline": "On Brexit, Andy Burnham could do worse than follow the lead of Pericles | Letter",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: On Brexit, Andy Burnham could do worse than follow the lead of Pericles | Letter"
+   ],
+   "theme": "On Brexit, Andy Burnham could do worse than follow the lead of Pericles | Letter"
+  },
+  {
+   "headline": "Give us all a share of  Rolls-Royce’s profits | Brief letters",
+   "rep_outlet": "Guardian",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "英国"
+   ],
+   "outlets": [
+    "Guardian"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "Guardian: Give us all a share of  Rolls-Royce’s profits | Brief letters"
+   ],
+   "theme": "Give us all a share of  Rolls-Royce’s profits | Brief letters"
+  },
+  {
+   "headline": "BMW reports lower Q3 earnings as China woes mount",
+   "rep_outlet": "DW",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "欧州大陸"
+   ],
+   "outlets": [
+    "DW"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "DW: BMW reports lower Q3 earnings as China woes mount"
+   ],
+   "theme": "BMW reports lower Q3 earnings as China woes mount"
+  },
+  {
+   "headline": "Jerusalem Daily: Mass arrests across occupied West Bank",
+   "rep_outlet": "AlJazeera",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "中東"
+   ],
+   "outlets": [
+    "AlJazeera"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "AlJazeera: Jerusalem Daily: Mass arrests across occupied West Bank"
+   ],
+   "theme": "Jerusalem Daily: Mass arrests across occupied West Bank"
+  },
+  {
+   "headline": "‘The race is on’: Swiss bankers nod to Hong Kong’s prowess as wealth hub",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: ‘The race is on’: Swiss bankers nod to Hong Kong’s prowess as wealth hub"
+   ],
+   "theme": "‘The race is on’: Swiss bankers nod to Hong Kong’s prowess as wealth hub"
+  },
+  {
+   "headline": "Wingtech rejects Nexperia restructuring, cites ‘discrimination’ towards Chinese investors",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Wingtech rejects Nexperia restructuring, cites ‘discrimination’ towards Chinese investors"
+   ],
+   "theme": "Wingtech rejects Nexperia restructuring, cites ‘discrimination’ towards Chinese investors"
+  },
+  {
+   "headline": "2 cancer drugs from Li Ka-shing-backed Sequencio garner global attention",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: 2 cancer drugs from Li Ka-shing-backed Sequencio garner global attention"
+   ],
+   "theme": "2 cancer drugs from Li Ka-shing-backed Sequencio garner global attention"
+  },
+  {
+   "headline": "Tencent unveils Hy4 as open-weight AI race with DeepSeek, Z.ai, Alibaba heats up",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Tencent unveils Hy4 as open-weight AI race with DeepSeek, Z.ai, Alibaba heats up"
+   ],
+   "theme": "Tencent unveils Hy4 as open-weight AI race with DeepSeek, Z.ai, Alibaba heats up"
+  },
+  {
+   "headline": "Asia to drive growth for Julius Baer as investors diversify amid US AI risks: CEO",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Asia to drive growth for Julius Baer as investors diversify amid US AI risks: CEO"
+   ],
+   "theme": "Asia to drive growth for Julius Baer as investors diversify amid US AI risks: CEO"
+  },
+  {
+   "headline": "Guangdong pins consumption revival hopes on tourism, health, care for children and elderly",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: Guangdong pins consumption revival hopes on tourism, health, care for children and elderly"
+   ],
+   "theme": "Guangdong pins consumption revival hopes on tourism, health, care for children and elderly"
+  },
+  {
+   "headline": "China’s scrap dealers are scrambling for waste. So why is the recycling sector booming?",
+   "rep_outlet": "SCMP",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "SCMP"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "SCMP: China’s scrap dealers are scrambling for waste. So why is the recycling sector booming?"
+   ],
+   "theme": "China’s scrap dealers are scrambling for waste. So why is the recycling sector booming?"
+  },
+  {
+   "headline": "Why you could an income tax notice & how you should handle it",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Why you could an income tax notice & how you should handle it"
+   ],
+   "theme": "Why you could an income tax notice & how you should handle it"
+  },
+  {
+   "headline": "IRDAI directs insurers to offer four-layer motor cover in compliance with SC order",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: IRDAI directs insurers to offer four-layer motor cover in compliance with SC order"
+   ],
+   "theme": "IRDAI directs insurers to offer four-layer motor cover in compliance with SC order"
+  },
+  {
+   "headline": "Gaana, Noise join hands for cobranded buds",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Gaana, Noise join hands for cobranded buds"
+   ],
+   "theme": "Gaana, Noise join hands for cobranded buds"
+  },
+  {
+   "headline": "LTCG tax abolition may cost Rs 40k-50k crore",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: LTCG tax abolition may cost Rs 40k-50k crore"
+   ],
+   "theme": "LTCG tax abolition may cost Rs 40k-50k crore"
+  },
+  {
+   "headline": "TaMo looks at manufacturing Iveco in India",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: TaMo looks at manufacturing Iveco in India"
+   ],
+   "theme": "TaMo looks at manufacturing Iveco in India"
+  },
+  {
+   "headline": "Won't open up dairy sector or let in genetically modified products: Piyush Goyal",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: Won't open up dairy sector or let in genetically modified products: Piyush Goyal"
+   ],
+   "theme": "Won't open up dairy sector or let in genetically modified products: Piyush Goyal"
+  },
+  {
+   "headline": "AI weighs ordering more wide body aircraft: Air India CEO",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: AI weighs ordering more wide body aircraft: Air India CEO"
+   ],
+   "theme": "AI weighs ordering more wide body aircraft: Air India CEO"
+  },
+  {
+   "headline": "iPhone and Mac power Apple India's September-quarter record revenue",
+   "rep_outlet": "TimesOfIndia",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "アジア"
+   ],
+   "outlets": [
+    "TimesOfIndia"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TimesOfIndia: iPhone and Mac power Apple India's September-quarter record revenue"
+   ],
+   "theme": "iPhone and Mac power Apple India's September-quarter record revenue"
+  },
+  {
+   "headline": "Baltic states, Poland urge EU members to terminate investment treaties with Russia",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Baltic states, Poland urge EU members to terminate investment treaties with Russia"
+   ],
+   "theme": "Baltic states, Poland urge EU members to terminate investment treaties with Russia"
+  },
+  {
+   "headline": "Russian courts declare 5,360 companies bankrupt in nine months",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Russian courts declare 5,360 companies bankrupt in nine months"
+   ],
+   "theme": "Russian courts declare 5,360 companies bankrupt in nine months"
+  },
+  {
+   "headline": "Consortium led by Boehly preparing securities swap deal for Lukoil assets — Reuters",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Consortium led by Boehly preparing securities swap deal for Lukoil assets — Reuters"
+   ],
+   "theme": "Consortium led by Boehly preparing securities swap deal for Lukoil assets — Reuters"
+  },
+  {
+   "headline": "Average US gasoline price reaches $4.15 per gallon on congressional election day",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Average US gasoline price reaches $4.15 per gallon on congressional election day"
+   ],
+   "theme": "Average US gasoline price reaches $4.15 per gallon on congressional election day"
+  },
+  {
+   "headline": "Gas reserves in European storage facilities at lowest level since 2013 — IEA",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Gas reserves in European storage facilities at lowest level since 2013 — IEA"
+   ],
+   "theme": "Gas reserves in European storage facilities at lowest level since 2013 — IEA"
+  },
+  {
+   "headline": "Diamond prices continue to decline in October — Rapaport",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Diamond prices continue to decline in October — Rapaport"
+   ],
+   "theme": "Diamond prices continue to decline in October — Rapaport"
+  },
+  {
+   "headline": "Russia sets all-time record for Pacific herring catch",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Russia sets all-time record for Pacific herring catch"
+   ],
+   "theme": "Russia sets all-time record for Pacific herring catch"
+  },
+  {
+   "headline": "Russian gas supplies to Moldova still feasible, ambassador assures",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Russian gas supplies to Moldova still feasible, ambassador assures"
+   ],
+   "theme": "Russian gas supplies to Moldova still feasible, ambassador assures"
+  },
+  {
+   "headline": "European gas exchange prices tumble to $1,000 amid US-Iran talks",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": null,
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: European gas exchange prices tumble to $1,000 amid US-Iran talks"
+   ],
+   "theme": "European gas exchange prices tumble to $1,000 amid US-Iran talks"
+  },
+  {
+   "headline": "Russia’s trade with ASEAN up 58% over 10 years — Lavrov",
+   "rep_outlet": "TASS",
+   "n_articles": 1,
+   "n_outlets": 1,
+   "n_groups": 1,
+   "groups": [
+    "ロシア国営"
+   ],
+   "outlets": [
+    "TASS"
+   ],
+   "macro_terms": [],
+   "pct_in_headlines": [
+    58.0
+   ],
+   "japan_terms": null,
+   "score": 9.0,
+   "parts": {
+    "groups": 7.5,
+    "outlets": 1.5,
+    "articles": 0.0,
+    "macro": 0.0,
+    "japan": 0
+   },
+   "titles": [
+    "TASS: Russia’s trade with ASEAN up 58% over 10 years — Lavrov"
+   ],
+   "theme": "Russia’s trade with ASEAN up 58% over 10 years — Lavrov"
+  }
+ ]
+}
