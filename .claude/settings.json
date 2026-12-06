@@ -1,0 +1,39 @@
+{
+  "extraKnownMarketplaces": {
+    "imozuru": {
+      "source": {
+        "source": "github",
+        "repo": "MaryCache/imozuru"
+      },
+      "autoUpdate": false
+    }
+  },
+  "enabledPlugins": {
+    "imozuru@imozuru": true
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Skill",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/imozuru_version_check.py\" --hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/imozuru_version_check.py\" --hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
