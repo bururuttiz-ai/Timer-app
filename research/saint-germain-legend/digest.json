@@ -1,0 +1,595 @@
+{
+ "title": "サンジェルマン伯爵の伝説",
+ "question": "サンジェルマン伯爵の「不老不死」などの伝説は、どんな一次資料から生まれ、誰がどう膨らませてきたのか。史実の人物像と伝説はどこで分かれるのか。",
+ "stopped": "ログインか有料で止まった（残った論点6『日本での広まり』の原典が著作権の残る有料本のみ）",
+ "claims": [
+  {
+   "claim": "知見の集まり場所（媒体・言語圏）",
+   "status": "根拠あり"
+  },
+  {
+   "claim": "同時代の一次証言と「何百年も生きている」話の出どころ",
+   "status": "根拠あり"
+  },
+  {
+   "claim": "伝説の膨らみ方（替え玉・偽書・神智学・I AM）",
+   "status": "根拠あり"
+  },
+  {
+   "claim": "史実側（活動・死去・不確かな点）",
+   "status": "一部のみ"
+  },
+  {
+   "claim": "伝説の元になった原典が残っているか",
+   "status": "一部のみ"
+  },
+  {
+   "claim": "日本語圏での広まりと元ネタ",
+   "status": "根拠なし"
+  }
+ ],
+ "levels": {
+  "lv1": {
+   "summary": [
+    {
+     "text": "サンジェルマン伯爵は18世紀半ばにパリの宮廷に出入りした実在の人物で、ポンパドゥール夫人の侍女は彼が「何世紀も生きてきたと信じさせたがっていた」と書いている。",
+     "quotes": [
+      {
+       "file": "hausset-1895-memoirs-court-louis-xv.md",
+       "line": 2061,
+       "text": "This was the Comte de St. Germain, who wished to have it believed that he had lived several centuries.",
+       "end": 2062
+      }
+     ]
+    },
+    {
+     "text": "友人だったデンマーク公使グライヒェンによると、本人は「パリの愚か者たちは私が500歳だと信じている。私はそれを裏づけてやっている」と語った。",
+     "quotes": [
+      {
+       "file": "gleichen-1868-souvenirs.md",
+       "line": 3699,
+       "text": "Ces bêtes de Parisiens, me dit-il un jour, croient que j'ai cinq cents ans, et je les confirme dans cette idée",
+       "end": 3700
+      }
+     ]
+    },
+    {
+     "text": "グライヒェンは、キリストと知り合いだったという極端な話は、本人ではなく「ミロード・ガワー」という替え玉が演じたものだと書いている。",
+     "quotes": [
+      {
+       "file": "gleichen-1868-souvenirs.md",
+       "line": 3712,
+       "text": "ce fut ce milord Gower que des mauvais plaisants menèrent dans le Marais sous le nom de M. de Saint-Germain",
+       "end": 3714
+      }
+     ]
+    },
+    {
+     "text": "教会の死亡記録によれば、彼は1784年2月27日にエッケルンフェルデで死んでいる。",
+     "quotes": [
+      {
+       "file": "volz-1923-graf-von-saint-germain.md",
+       "line": 10118,
+       "text": "Gestorben am 27. Februar 1784. Am 2. März der sich so nennende Graf von _St. Germain_ und _Welldone_",
+       "end": 10119
+      }
+     ]
+    },
+    {
+     "text": "19世紀末以降、神智学のブラヴァツキーが彼を「最大の東洋の達人」として持ち上げ、1930年にはガイ・バラードがシャスタ山で彼に会ったと主張した。",
+     "quotes": [
+      {
+       "file": "wikipedia-en-2026-count-of-st-germain.md",
+       "line": 712,
+       "text": "the greatest Oriental Adept Europe has seen during the last centuries"
+      },
+      {
+       "file": "wikipedia-en-2026-count-of-st-germain.md",
+       "line": 721,
+       "text": "claimed that, in August 1930, he met the Count of Saint Germain on"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "一次証言",
+     "sentences": [
+      {
+       "text": "伯爵に直接会った人の記録で、たとえばカサノヴァは、伯爵が人を驚かせることを狙い、しばしば成功したと書いている。",
+       "quotes": [
+        {
+         "file": "casanova-1894-memoirs-complete.md",
+         "line": 17314,
+         "text": "St. Germain gave himself out for a marvel and always aimed at exciting amazement, which he often succeeded in doing."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "term": "偽書",
+     "sentences": [
+      {
+       "text": "実在の人物の回想録を装って後から作られた本のことで、フランス語版 Wikipedia は、伯爵が登場する1836年の『マリー＝アントワネットの思い出』を偽作者の本としている。",
+       "quotes": [
+        {
+         "file": "wikipedia-fr-2026-comte-de-saint-germain.md",
+         "line": 290,
+         "text": "livre publié en 1836 par le faussaire"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "term": "神智学",
+     "sentences": [
+      {
+       "text": "19世紀末に始まった宗教思想で、その中心人物ブラヴァツキーは伯爵を予言者として描いた。",
+       "quotes": [
+        {
+         "file": "blavatsky-1892-theosophical-glossary.md",
+         "line": 15524,
+         "text": "It is he who j)roj)hesied before the Kiufrs Louis XV. and XVL, and the unfoi-tunate Marie Antoinette.",
+         "end": 15525
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "answers": [
+    {
+     "claim": "「不死」の話はどこから来たか",
+     "sentences": [
+      {
+       "text": "ヴォルテールは1760年の手紙で伯爵を「死なず、何でも知っている男」と書いたが、これは公会議の神父と夕食をしたという冗談と並んでいる。",
+       "quotes": [
+        {
+         "file": "voltaire-1760-lettre-4094.md",
+         "line": 131,
+         "text": "C’est un homme qui ne meurt point, et qui sait tout."
+        },
+        {
+         "file": "voltaire-1760-lettre-4094.md",
+         "line": 131,
+         "text": "qui a soupé autrefois dans la ville de Trente avec les Pères du concile"
+        }
+       ]
+      },
+      {
+       "text": "グライヒェンは、パリで真面目に繰り返された替え玉の冗談が「若返りと不死の薬を持つ」という評判を生んだと書いている。",
+       "quotes": [
+        {
+         "file": "gleichen-1868-souvenirs.md",
+         "line": 3733,
+         "text": "C'est cette facétie si absurde et répétée à Paris assez sérieusement, qui a valu à M. de Saint-Germain le renom de posséder une médecine qui rajeunissait et rendait immortel",
+         "end": 3736
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "claim": "実際の晩年",
+     "sentences": [
+      {
+       "text": "ヘッセン＝カッセル方伯カールは、伯爵がエッケルンフェルデに染料工場を作りたがり、自分がその建物を用意したと回想している。",
+       "quotes": [
+        {
+         "file": "karl-hessen-1861-memoires-de-mon-temps.md",
+         "line": 5084,
+         "text": "St. Germain voulait établir la fabrique des couleurs dans ce pays.",
+         "end": 5085
+        }
+       ]
+      },
+      {
+       "text": "方伯カールによれば、伯爵は湿った部屋に住んでひどいリウマチにかかった。",
+       "quotes": [
+        {
+         "file": "karl-hessen-1861-memoires-de-mon-temps.md",
+         "line": 5096,
+         "text": "y demeurât en bas dans une chambre humide, où il prit un rhumatisme très-fort",
+         "end": 5097
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "「500歳」と言われていることについて、本人はグライヒェンにどう語ったとされるか？",
+     "answer": [
+      {
+       "text": "パリの人々が500歳だと信じているので、それを裏づけてやっている、と語ったとされる。",
+       "quotes": [
+        {
+         "file": "gleichen-1868-souvenirs.md",
+         "line": 3699,
+         "text": "Ces bêtes de Parisiens, me dit-il un jour, croient que j'ai cinq cents ans, et je les confirme dans cette idée",
+         "end": 3700
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "q": "伯爵はいつ、どこで死んだと記録されているか？",
+     "answer": [
+      {
+       "text": "エッケルンフェルデの教会の死亡記録は、1784年2月27日の死去としている。",
+       "quotes": [
+        {
+         "file": "volz-1923-graf-von-saint-germain.md",
+         "line": 10118,
+         "text": "Gestorben am 27. Februar 1784. Am 2. März der sich so nennende Graf von _St. Germain_ und _Welldone_",
+         "end": 10119
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "lv2": {
+   "summary": [
+    {
+     "text": "伝説の材料は、同時代人の回想録・書簡と、それらを後から編んだ本の注釈が重なってできているので、誰がどの層で書いたかを分けて読む必要がある。",
+     "quotes": [
+      {
+       "file": "wikipedia-de-2026-graf-von-saint-germain.md",
+       "line": 244,
+       "text": "Die meisten Originaldokumente zu Saint Germain sind in dem Buch von Volz abgedruckt."
+      },
+      {
+       "file": "hausset-1895-memoirs-court-louis-xv.md",
+       "line": 2064,
+       "text": "[St. Germain was an adept--a worthy predecessor of Cagliostro, who expected to live five hundred years.",
+       "end": 2065
+      }
+     ]
+    },
+    {
+     "text": "たとえばデュ・オーセ回想録の英訳では、本文は「何世紀も生きた」と言わせたがっていたと書くだけだが、角括弧の編者注は「すでに2000年生きたと称していた」と話を大きくしている。",
+     "quotes": [
+      {
+       "file": "hausset-1895-memoirs-court-louis-xv.md",
+       "line": 2061,
+       "text": "This was the Comte de St. Germain, who wished to have it believed that he had lived several centuries.",
+       "end": 2062
+      },
+      {
+       "file": "hausset-1895-memoirs-court-louis-xv.md",
+       "line": 2065,
+       "text": "The Count de St. Germain pretended to have already lived two thousand",
+       "end": 2066
+      }
+     ]
+    },
+    {
+     "text": "同じ編者注は死去を「1784年、Plewig」としており、本文ではなく後から付いた情報である。",
+     "quotes": [
+      {
+       "file": "hausset-1895-memoirs-court-louis-xv.md",
+       "line": 2084,
+       "text": "St. Germain passed his latter days at the Court of the Prince of Hesse Cassel, and died at Plewig, in 1784",
+       "end": 2085
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "Volz 1923",
+     "sentences": [
+      {
+       "text": "ドイツ語版 Wikipedia は、伯爵に関する原文書の大半が Volz の本に収録されているとしている。",
+       "quotes": [
+        {
+         "file": "wikipedia-de-2026-graf-von-saint-germain.md",
+         "line": 244,
+         "text": "Die meisten Originaldokumente zu Saint Germain sind in dem Buch von Volz abgedruckt."
+        }
+       ]
+      },
+      {
+       "text": "Volz の本は、エッケルンフェルデの教会の死亡記録を翻刻しており、そこでは伯爵は「自称」サン・ジェルマン伯ならびにウェルダンとされている。",
+       "quotes": [
+        {
+         "file": "volz-1923-graf-von-saint-germain.md",
+         "line": 10118,
+         "text": "Gestorben am 27. Februar 1784. Am 2. März der sich so nennende Graf von _St. Germain_ und _Welldone_",
+         "end": 10119
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "term": "同名の別人",
+     "sentences": [
+      {
+       "text": "ラングは、同時代に同名のフランス軍人・大臣（1707–1778）がいたことを断っており、資料を読むときに混同に注意がいる。",
+       "quotes": [
+        {
+         "file": "lang-1904-historical-mysteries.md",
+         "line": 6233,
+         "text": "not, of course, the contemporary and normal French soldier and minister, of 1707-1778, who bore the same name.",
+         "end": 6235
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "answers": [
+    {
+     "claim": "伝説はどう増幅されたか",
+     "sentences": [
+      {
+       "text": "1836年の偽書には、伯爵が革命の不幸を王に警告しに来る場面がある。",
+       "quotes": [
+        {
+         "file": "wikipedia-fr-2026-comte-de-saint-germain.md",
+         "line": 292,
+         "text": "qui veut prévenir le roi"
+        }
+       ]
+      },
+      {
+       "text": "ブラヴァツキーの用語集（1892）も、伯爵がルイ15世・16世とマリー＝アントワネットの前で予言したと書いている。",
+       "quotes": [
+        {
+         "file": "blavatsky-1892-theosophical-glossary.md",
+         "line": 15524,
+         "text": "It is he who j)roj)hesied before the Kiufrs Louis XV. and XVL, and the unfoi-tunate Marie Antoinette.",
+         "end": 15525
+        }
+       ]
+      },
+      {
+       "text": "その偽書を出したラモット＝ランゴンは、ほかに出した16点の回想録類も偽作とされている。",
+       "quotes": [
+        {
+         "file": "wikipedia-fr-2026-lamothe-langon.md",
+         "line": 180,
+         "text": "sont également des forgeries"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "claim": "文学への流れ",
+     "sentences": [
+      {
+       "text": "アンドルー・ラング（1904）は、リットンやサッカレーの小説に出てくる時代を超えて生きる人物の原型は伯爵だと考えた。",
+       "quotes": [
+        {
+         "file": "lang-1904-historical-mysteries.md",
+         "line": 6232,
+         "text": "It appears to me that the historic original of these romantic characters is no other than the mysterious Comte de Saint-Germain",
+         "end": 6233
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "デュ・オーセ回想録の英訳で「2000年生きた」と書いているのは本文か、編者注か？",
+     "answer": [
+      {
+       "text": "角括弧の編者注が「すでに2000年生きたと称していた」と書いている。",
+       "quotes": [
+        {
+         "file": "hausset-1895-memoirs-court-louis-xv.md",
+         "line": 2065,
+         "text": "The Count de St. Germain pretended to have already lived two thousand",
+         "end": 2066
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "q": "資料を読むとき、どの同名の人物と混同しやすいか？",
+     "answer": [
+      {
+       "text": "同時代のフランス軍人・大臣で、1707年から1778年まで生きた同名の人物である。",
+       "quotes": [
+        {
+         "file": "lang-1904-historical-mysteries.md",
+         "line": 6233,
+         "text": "not, of course, the contemporary and normal French soldier and minister, of 1707-1778, who bore the same name.",
+         "end": 6235
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "lv3": {
+   "summary": [
+    {
+     "text": "死去の年は、グライヒェンが記憶違いを断りつつ1780年と書くのに対し、教会の死亡記録の翻刻は1784年2月27日としている。",
+     "quotes": [
+      {
+       "file": "gleichen-1868-souvenirs.md",
+       "line": 3754,
+       "text": "jusqu'à sa mort, arrivée à Schleswig en 1780, si je ne me trompe",
+       "end": 3755
+      },
+      {
+       "file": "volz-1923-graf-von-saint-germain.md",
+       "line": 10118,
+       "text": "Gestorben am 27. Februar 1784. Am 2. März der sich so nennende Graf von _St. Germain_ und _Welldone_",
+       "end": 10119
+      }
+     ]
+    },
+    {
+     "text": "グライヒェンは、ラモーらが1710年のヴェネツィアで伯爵を50歳くらいに見たと伝えたと書いており、この伝聞が「老けない男」の話の核になっている。",
+     "quotes": [
+      {
+       "file": "gleichen-1868-souvenirs.md",
+       "line": 3747,
+       "text": "assurer y avoir connu M. de Saint-Germain en 1710, ayant l'air d'un homme de cinquante ans.",
+       "end": 3749
+      }
+     ]
+    },
+    {
+     "text": "生年について、ドイツ語版 Wikipedia は何も分かっていないとしている。",
+     "quotes": [
+      {
+       "file": "wikipedia-de-2026-graf-von-saint-germain.md",
+       "line": 188,
+       "text": "Über sein Geburtsdatum ist nichts bekannt."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "I AM Activity",
+     "sentences": [
+      {
+       "text": "英語版 Wikipedia によれば、創始者ガイ・バラードは「サン・ジェルマン」と名乗る男に会い、教えを受けたと主張した。",
+       "quotes": [
+        {
+         "file": "wikipedia-en-2026-i-am-activity.md",
+         "line": 138,
+         "text": "he claimed to have met and been instructed by a man who introduced himself as \"Saint Germain\""
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "answers": [
+    {
+     "claim": "未決着の点",
+     "sentences": [
+      {
+       "text": "墓所について、Volz は教会内のどこにあるかもう突き止められないと書いている。",
+       "quotes": [
+        {
+         "file": "volz-1923-graf-von-saint-germain.md",
+         "line": 1026,
+         "text": "doch ist nicht mehr zu ermitteln, an welcher Stelle in der Kirche sich seine Grabstätte befindet.",
+         "end": 1027
+        }
+       ]
+      },
+      {
+       "text": "英語版 Wikipedia は、Fuller が1988年に、伯爵の遺産が支払い済みの請求書や領収書の束だったことを見出したとしている。",
+       "quotes": [
+        {
+         "file": "wikipedia-en-2026-count-of-st-germain.md",
+         "line": 698,
+         "text": "found that the count's estate upon his death was a packet of paid bills, receipts, and quittances"
+        }
+       ]
+      },
+      {
+       "text": "ラング自身は、伯爵の秘密について新たに示せる材料は無いと書いている。",
+       "quotes": [
+        {
+         "file": "lang-1904-historical-mysteries.md",
+         "line": 6239,
+         "text": "the deathless one, I have no new light to throw"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "claim": "神智学での描かれ方",
+     "sentences": [
+      {
+       "text": "ブラヴァツキーは、伯爵が37〜49時間、死んだような昏睡に入るのが常だったと書いているが、出典は示していない。",
+       "quotes": [
+        {
+         "file": "blavatsky-1892-theosophical-glossary.md",
+         "line": 15521,
+         "text": "He used to pa.ss into a dead trance from thirty-seven to forty-nine hours",
+         "end": 15522
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "死去の年について、グライヒェンと教会の記録はどう食い違うか？",
+     "answer": [
+      {
+       "text": "グライヒェンは記憶違いでなければ1780年としているが、教会の記録は1784年2月27日としている。",
+       "quotes": [
+        {
+         "file": "gleichen-1868-souvenirs.md",
+         "line": 3754,
+         "text": "jusqu'à sa mort, arrivée à Schleswig en 1780, si je ne me trompe",
+         "end": 3755
+        },
+        {
+         "file": "volz-1923-graf-von-saint-germain.md",
+         "line": 10118,
+         "text": "Gestorben am 27. Februar 1784. Am 2. März der sich so nennende Graf von _St. Germain_ und _Welldone_",
+         "end": 10119
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "people_places": [
+  {
+   "text": "ドイツ語圏では Volz が1923年に原文書を集めた本を出しており、ドイツ語版 Wikipedia がこれを名指ししている。",
+   "quotes": [
+    {
+     "file": "wikipedia-de-2026-graf-von-saint-germain.md",
+     "line": 244,
+     "text": "Die meisten Originaldokumente zu Saint Germain sind in dem Buch von Volz abgedruckt."
+    }
+   ]
+  },
+  {
+   "text": "日本語版 Wikipedia は、日本語の関連資料として澁澤龍彦の『不死の人サン・ジェルマン伯』と、森貴史らの『ドイツ奇人街道』を挙げている。",
+   "quotes": [
+    {
+     "file": "wikipedia-ja-2026-saint-germain.md",
+     "line": 224,
+     "text": "『妖人奇人館』収録『不死の人サン・ジェルマン伯』"
+    },
+    {
+     "file": "wikipedia-ja-2026-saint-germain.md",
+     "line": 228,
+     "text": "『ドイツ奇人街道』「サン・ジェルマン伯爵」森貴史 細川裕史"
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  "Isabel Cooper-Oakley『The Comte de St. Germain』1912（sacred-texts.com が Cloudflare の確認画面で止まった）",
+  "澁澤龍彦『妖人奇人館』（著作権が残る有料本）",
+  "森貴史ほか『ドイツ奇人街道』関西大学出版部 2014（有料本）",
+  "Paul Chacornac『Le Comte de Saint-Germain』1947（arbredor.com の 2004年復刻 PDF は許可した宛先の外）",
+  "Jean Overton Fuller『The Comte de Saint-Germain』1988（有料本）",
+  "David Hunter「The Great Pretender」Musical Times 2003（JSTOR・有料）",
+  "Walpole 書簡（Yale 版・有料。Volz の pp.119– に独訳の抜粋あり）",
+  "エッケルンフェルデ聖ニコライ教会の記録簿の原本（Archion・要ログイン）",
+  "Gallica（BnF）のフランス語原本群（許可後も 403）",
+  "アデマール夫人名義『Souvenirs sur Marie-Antoinette』1836 の本文（Google Books を試していない）",
+  "日本で伝説が広まった経路（澁澤龍彦の文章がどの欧文資料に拠ったか）は確かめられていない"
+ ]
+}
