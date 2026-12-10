@@ -1,0 +1,11 @@
+; Engine configuration file for the ring-engagement spike.
+config_version=5
+
+[application]
+
+config/name="RingEngageSpike"
+config/features=PackedStringArray("4.4")
+
+[physics]
+
+common/physics_ticks_per_second=120
